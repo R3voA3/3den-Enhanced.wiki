@@ -1,3 +1,7 @@
+_**Number of added entries: 14**_
+___
+
+
 ## Log Faction Names to Clipboard
 Action: ```call ENH_fnc_logFactions```
 
