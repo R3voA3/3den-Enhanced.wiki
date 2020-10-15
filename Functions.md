@@ -1,6 +1,6 @@
 
 ENH_fnc_3DENRadio_onLoad
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -11,9 +11,9 @@ ENH_fnc_3DENRadio_onLoad
 
 	Returns:
 	BOOLEAN: true
-*/
+*/```
 ENH_fnc_3DENRadio_onUnload
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -24,9 +24,9 @@ ENH_fnc_3DENRadio_onUnload
 
 	Returns:
 	BOOLEAN: true
-*/
+*/```
 ENH_fnc_3DENRadio_exportClassname
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -37,9 +37,9 @@ ENH_fnc_3DENRadio_exportClassname
 
 	Returns:
 	BOOLEAN: true
-*/
+*/```
 ENH_fnc_3DENRadio_playMusic
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -50,9 +50,9 @@ ENH_fnc_3DENRadio_playMusic
 
 	Returns:
 	BOOLEAN: true
-*/
+*/```
 ENH_fnc_3DENRadio_toggleRadio
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -63,9 +63,9 @@ ENH_fnc_3DENRadio_toggleRadio
 
 	Returns:
 	BOOLEAN: true
-*/
+*/```
 ENH_fnc_3DENRadio_handlePlaylist
-/* 
+```/* 
 	Author: Revo
 
 	Description:
@@ -84,9 +84,9 @@ ENH_fnc_3DENRadio_handlePlaylist
 
 	Returns:
 	BOOLEAN: true
- */
+ */```
 ENH_fnc_3DENRadio_sortBy
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -97,9 +97,9 @@ ENH_fnc_3DENRadio_sortBy
 
 	Returns:
 	BOOLEAN: true
-*/
+*/```
 ENH_fnc_3DENRadio_searchList
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -110,9 +110,9 @@ ENH_fnc_3DENRadio_searchList
 
 	Returns:
 	BOOLEAN: true
-*/
+*/```
 ENH_fnc_3DENRadio_selectNewSong
-/*
+```/*
    Author: R3vo
 
    Date: 2019-05-30
@@ -125,9 +125,9 @@ ENH_fnc_3DENRadio_selectNewSong
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_garrison_onLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-08-03
@@ -140,9 +140,9 @@ ENH_fnc_garrison_onLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_garrison_garrison
-/*
+```/*
    Author: R3vo
 
    Date: 2019-08-03
@@ -155,9 +155,9 @@ ENH_fnc_garrison_garrison
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_extraction_onLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-09-06
@@ -170,9 +170,9 @@ ENH_fnc_extraction_onLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_extraction_onCheckedChanged
-/*
+```/*
    Author: R3vo
 
    Date: 2019-09-13
@@ -186,9 +186,9 @@ ENH_fnc_extraction_onCheckedChanged
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_extraction_setup
-/*
+```/*
    Author: R3vo
 
    Date: 2019-09-06
@@ -201,9 +201,9 @@ ENH_fnc_extraction_setup
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_textureFinder_updateProgressbar
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -214,9 +214,9 @@ ENH_fnc_textureFinder_updateProgressbar
 
 	Returns:
 	BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_textureFinder_findTextures
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -227,9 +227,9 @@ ENH_fnc_textureFinder_findTextures
 
 	Returns:
 	BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_textureFinder_exportTexturePath
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -240,9 +240,9 @@ ENH_fnc_textureFinder_exportTexturePath
 
 	Returns:
 	BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_textureFinder_fillTextureLB
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -253,9 +253,9 @@ ENH_fnc_textureFinder_fillTextureLB
 
 	Returns:
 	BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_textureFinder_search
-/*
+```/*
    Author: R3vo
 
    Date: 2020-01-21
@@ -268,9 +268,9 @@ ENH_fnc_textureFinder_search
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_textureFinder_showTexture
-/*
+```/*
    Author: R3vo
 
    Date: 2020-01-24
@@ -284,9 +284,9 @@ ENH_fnc_textureFinder_showTexture
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_batchReplace_createDisplay
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-30
@@ -299,9 +299,9 @@ ENH_fnc_batchReplace_createDisplay
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_batchReplace
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -312,9 +312,9 @@ ENH_fnc_batchReplace
 
 	Returns:
 	BOOLEAN:  true / false
-*/
+*/```
 ENH_fnc_functionsViewer_onLoad
-/*
+```/*
    Author: Revo
 
    Description:
@@ -325,9 +325,9 @@ ENH_fnc_functionsViewer_onLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_functionsViewer_onTreeSelChanged
-/*
+```/*
    Author: Revo
 
    Description:
@@ -339,9 +339,9 @@ ENH_fnc_functionsViewer_onTreeSelChanged
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_functionsViewer_recompileSelected
-/*
+```/*
    Author: Revo
 
    Description:
@@ -352,9 +352,9 @@ ENH_fnc_functionsViewer_recompileSelected
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_functionsViewer_copy
-/*
+```/*
    Author: Revo
 
    Description:
@@ -365,9 +365,9 @@ ENH_fnc_functionsViewer_copy
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_functionsViewer_getFunctionsData
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-22
@@ -380,9 +380,9 @@ ENH_fnc_functionsViewer_getFunctionsData
 
    Returns:
    ARRAY: Array containing arrays in format [_configStr,_addon,_tag,_category,_fncShort,_fncLong,_path,_preInit,_preStart,_postInit,_recompile,_logo]
-*/
+*/```
 ENH_fnc_functionsViewer_fillCtrlTV
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-22
@@ -403,13 +403,13 @@ ENH_fnc_functionsViewer_fillCtrlTV
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_functionsViewer_incrementKey
-
+``````
 ENH_fnc_functionsViewer_searchkey
-
+``````
 ENH_fnc_actionCreator_onLoad
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -420,9 +420,9 @@ ENH_fnc_actionCreator_onLoad
 
 	Returns:
 	BOOLEAN: true
-*/
+*/```
 ENH_fnc_actionCreator_export
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -433,9 +433,9 @@ ENH_fnc_actionCreator_export
 
 	Returns:
 	BOOLEAN: true
-*/
+*/```
 ENH_fnc_briefingEditor_onLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-06-21
@@ -448,9 +448,9 @@ ENH_fnc_briefingEditor_onLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_briefingEditor_onUnload
-/*
+```/*
    Author: R3vo
 
    Date: 2019-06-21
@@ -463,9 +463,9 @@ ENH_fnc_briefingEditor_onUnload
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_briefingEditor_export
-/*
+```/*
    Author: Revo
 
    Description:
@@ -476,9 +476,9 @@ ENH_fnc_briefingEditor_export
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_briefingEditor_createTemplate
-/*
+```/*
    Author: R3vo
 
    Date: 2019-06-21
@@ -491,9 +491,9 @@ ENH_fnc_briefingEditor_createTemplate
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_briefingEditor_getTemplate
-/*  Author: Revo
+```/*  Author: Revo
 
    Description:
    Retrieves the template information and fills the editor with its data.
@@ -503,9 +503,9 @@ ENH_fnc_briefingEditor_getTemplate
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_briefingEditor_onLBSelChanged
-/*
+```/*
    Author: R3vo
 
    Date: 2019-06-20
@@ -519,9 +519,9 @@ ENH_fnc_briefingEditor_onLBSelChanged
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_briefingEditor_addTAG
-/*
+```/*
    Author: R3vo
 
    Date: 2019-06-20
@@ -534,9 +534,9 @@ ENH_fnc_briefingEditor_addTAG
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_placementTools_onLoad
-/*
+```/*
    Author: Revo
 
    Description:
@@ -547,9 +547,9 @@ ENH_fnc_placementTools_onLoad
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_placementTools_onUnload
-/*
+```/*
    Author: Revo
 
    Description:
@@ -560,9 +560,9 @@ ENH_fnc_placementTools_onUnload
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_placementTools_createDisplay
-/*
+```/*
    Author: R3vo
 
    Date: 2019-06-11
@@ -575,9 +575,9 @@ ENH_fnc_placementTools_createDisplay
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_placementTools_centralAngle
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -588,9 +588,9 @@ ENH_fnc_placementTools_centralAngle
 
 	Returns:
 	BOOLEAN: true
-*/
+*/```
 ENH_fnc_placementTools_fillArea
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -601,9 +601,9 @@ ENH_fnc_placementTools_fillArea
 
 	Returns:
 	BOOLEAN: true
-*/
+*/```
 ENH_fnc_placementTools_grid
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -614,9 +614,9 @@ ENH_fnc_placementTools_grid
 
 	Returns:
 	BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_placementTools_radius
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -627,9 +627,9 @@ ENH_fnc_placementTools_radius
 
 	Returns:
 	BOOLEAN: true
-*/
+*/```
 ENH_fnc_placementTools_initialAngle
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -640,9 +640,9 @@ ENH_fnc_placementTools_initialAngle
 
 	Returns:
 	BOOLEAN: true
-*/
+*/```
 ENH_fnc_placementTools_spacing
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -653,9 +653,9 @@ ENH_fnc_placementTools_spacing
 
 	Returns:
 	BOOLEAN: true
-*/
+*/```
 ENH_fnc_placementTools_onToolBoxSelChanged
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-29
@@ -668,9 +668,9 @@ ENH_fnc_placementTools_onToolBoxSelChanged
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_scenarioAttributesManager_onLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-05-25
@@ -684,9 +684,9 @@ ENH_fnc_scenarioAttributesManager_onLoad
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_scenarioAttributesManager_onUnload
-/*
+```/*
    Author: R3vo
 
    Date: 2019-05-24
@@ -700,9 +700,9 @@ ENH_fnc_scenarioAttributesManager_onUnload
    
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_scenarioAttributesManager_loadTemplate
-/*
+```/*
    Author: R3vo
 
    Date: 2019-05-24
@@ -717,9 +717,9 @@ ENH_fnc_scenarioAttributesManager_loadTemplate
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_scenarioAttributesManager_deleteTemplate
-/*
+```/*
    Author: R3vo
 
    Date: 2019-05-24
@@ -733,9 +733,9 @@ ENH_fnc_scenarioAttributesManager_deleteTemplate
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_scenarioAttributesManager_applyTemplate
-/*
+```/*
    Author: R3vo
 
    Date: 2019-05-25
@@ -749,9 +749,9 @@ ENH_fnc_scenarioAttributesManager_applyTemplate
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_scenarioAttributesManager_createTemplate
-/*
+```/*
    Author: R3vo
 
    Date: 2019-05-24
@@ -765,9 +765,9 @@ ENH_fnc_scenarioAttributesManager_createTemplate
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_scenarioAttributesManager_applyAttribute
-/*
+```/*
    Author: R3vo
 
    Date: 2019-05-24
@@ -781,9 +781,9 @@ ENH_fnc_scenarioAttributesManager_applyAttribute
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_scenarioAttributesManager_getScenarioAttributes
-/*
+```/*
    Author: R3vo
 
    Date: 2019-05-27
@@ -797,9 +797,9 @@ ENH_fnc_scenarioAttributesManager_getScenarioAttributes
 
    Returns:
    ARRAY: Array in format [["section","attributeName",attributeValue]]
-*/
+*/```
 ENH_fnc_scenarioAttributesManager_exportToClipboard
-/*
+```/*
    Author: R3vo
 
    Date: 2019-05-24
@@ -812,11 +812,11 @@ ENH_fnc_scenarioAttributesManager_exportToClipboard
 
    Returns:
    ARRAY: Array with attribute values, if not templates was selected it returns an empty array
-*/
+*/```
 ENH_fnc_nameObjects_onLoad
-
+``````
 ENH_fnc_nameObjects_name
-/*
+```/*
    Author: Revo
 
    Description:
@@ -827,9 +827,9 @@ ENH_fnc_nameObjects_name
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_credits_onLoad
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -840,9 +840,9 @@ ENH_fnc_credits_onLoad
 
 	Returns:
 	BOOLEAN: true
-*/
+*/```
 ENH_fnc_moduleInformation_onLoad
-/*
+```/*
    Author: Revo
 
    Description:
@@ -853,9 +853,9 @@ ENH_fnc_moduleInformation_onLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_3DENCam_updateList
-/*
+```/*
    Author: R3vo
 
    Date: 2020-01-16
@@ -868,9 +868,9 @@ ENH_fnc_3DENCam_updateList
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_3DENCam_deleteEntry
-/*
+```/*
    Author: R3vo
 
    Date: 2020-01-16
@@ -883,9 +883,9 @@ ENH_fnc_3DENCam_deleteEntry
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_3DENCam_get3DENCameraParameters
-/*
+```/*
    Author: R3vo
 
    Date: 2020-01-16
@@ -898,9 +898,9 @@ ENH_fnc_3DENCam_get3DENCameraParameters
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_3DENCam_set3DENCameraParameters
-/*
+```/*
    Author: R3vo
 
    Date: 2020-01-16
@@ -914,9 +914,9 @@ ENH_fnc_3DENCam_set3DENCameraParameters
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_3DENCam_onKillFocus
-/*
+```/*
    Author: R3vo
 
    Date: 2020-01-16
@@ -929,9 +929,9 @@ ENH_fnc_3DENCam_onKillFocus
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_3DENCam_onSetFocus
-/*
+```/*
    Author: R3vo
 
    Date: 2020-01-16
@@ -944,9 +944,9 @@ ENH_fnc_3DENCam_onSetFocus
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_3DENCam_saveList
-/*
+```/*
    Author: R3vo
 
    Date: 2020-01-16
@@ -959,9 +959,9 @@ ENH_fnc_3DENCam_saveList
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_variableViewer_onLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2020-02-11
@@ -974,9 +974,9 @@ ENH_fnc_variableViewer_onLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_variableViewer_fillLNB
-/*
+```/*
    Author: R3vo
 
    Date: 2020-02-11
@@ -989,9 +989,9 @@ ENH_fnc_variableViewer_fillLNB
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_variableViewer_hideFunctions
-/*
+```/*
    Author: R3vo
 
    Date: 2020-02-11
@@ -1005,9 +1005,9 @@ ENH_fnc_variableViewer_hideFunctions
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_variableViewer_messageConfirm
-/*
+```/*
    Author: R3vo
 
    Date: 2020-02-11
@@ -1020,9 +1020,9 @@ ENH_fnc_variableViewer_messageConfirm
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_variableViewer_onFilterChanged
-/*
+```/*
    Author: R3vo
 
    Date: 2020-02-11
@@ -1036,9 +1036,9 @@ ENH_fnc_variableViewer_onFilterChanged
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_variableViewer_onLNBSelChanged
-/*
+```/*
    Author: R3vo
 
    Date: 2020-02-11
@@ -1052,9 +1052,9 @@ ENH_fnc_variableViewer_onLNBSelChanged
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_variableViewer_onSearch
-/*
+```/*
    Author: R3vo
 
    Date: 2020-02-11
@@ -1067,9 +1067,9 @@ ENH_fnc_variableViewer_onSearch
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_variableViewer_setOrCreate
-/*
+```/*
    Author: R3vo
 
    Date: 2020-02-11
@@ -1082,9 +1082,9 @@ ENH_fnc_variableViewer_setOrCreate
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_variableViewer_delete
-/*
+```/*
    Author: R3vo
 
    Date: 2020-02-11
@@ -1097,9 +1097,9 @@ ENH_fnc_variableViewer_delete
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_variableViewer_getNamespace
-/*
+```/*
    Author: R3vo
 
    Date: 2020-02-11
@@ -1112,9 +1112,9 @@ ENH_fnc_variableViewer_getNamespace
 
    Returns:
    NAMESPACE
-*/
+*/```
 ENH_fnc_IM_open
-/*
+```/*
    Author: R3vo
 
    Date: 2020-06-14
@@ -1127,9 +1127,9 @@ ENH_fnc_IM_open
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_IM_addItem
-/*
+```/*
    Author: R3vo
 
    Date: 2020-06-14
@@ -1142,9 +1142,9 @@ ENH_fnc_IM_addItem
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_IM_applyAttribute
-/*
+```/*
    Author: R3vo
 
    Date: 2020-06-14
@@ -1157,9 +1157,9 @@ ENH_fnc_IM_applyAttribute
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_IM_applyTemplate
-/*
+```/*
    Author: R3vo
 
    Date: 2020-06-14
@@ -1172,9 +1172,9 @@ ENH_fnc_IM_applyTemplate
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_IM_clearInventory
-/*
+```/*
    Author: R3vo
 
    Date: 2020-06-14
@@ -1187,9 +1187,9 @@ ENH_fnc_IM_clearInventory
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_IM_createTemplate
-/*
+```/*
    Author: R3vo
 
    Date: 2020-06-14
@@ -1202,9 +1202,9 @@ ENH_fnc_IM_createTemplate
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_IM_deleteTemplate
-/*
+```/*
    Author: R3vo
 
    Date: 2020-06-14
@@ -1217,9 +1217,9 @@ ENH_fnc_IM_deleteTemplate
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_IM_filterList
-/*
+```/*
    Author: R3vo
 
    Date: 2020-06-14
@@ -1233,9 +1233,9 @@ ENH_fnc_IM_filterList
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_IM_lbAdd
-/*
+```/*
    Author: R3vo
 
    Date: 2020-06-14
@@ -1253,9 +1253,9 @@ ENH_fnc_IM_lbAdd
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_IM_lnbAddItem
-/*
+```/*
    Author: R3vo
 
    Date: 2020-06-14
@@ -1274,9 +1274,9 @@ ENH_fnc_IM_lnbAddItem
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_IM_loadAttributeValue
-/*
+```/*
    Author: R3vo
 
    Date: 2020-06-14
@@ -1289,9 +1289,9 @@ ENH_fnc_IM_loadAttributeValue
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_IM_previewItem
-/*
+```/*
    Author: R3vo
 
    Date: 2020-06-14
@@ -1305,9 +1305,9 @@ ENH_fnc_IM_previewItem
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_IM_removeItem
-/*
+```/*
    Author: R3vo
 
    Date: 2020-06-14
@@ -1321,9 +1321,9 @@ ENH_fnc_IM_removeItem
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_IM_search
-/*
+```/*
    Author: R3vo
 
    Date: 2020-06-14
@@ -1336,9 +1336,9 @@ ENH_fnc_IM_search
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_IM_showTemplates
-/*
+```/*
    Author: R3vo
 
    Date: 2020-06-14
@@ -1351,9 +1351,9 @@ ENH_fnc_IM_showTemplates
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_IM_toggleVirtual
-/*
+```/*
    Author: R3vo
 
    Date: 2020-06-14
@@ -1367,9 +1367,9 @@ ENH_fnc_IM_toggleVirtual
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_IM_updateTemplateList
-/*
+```/*
    Author: R3vo
 
    Date: 2020-06-14
@@ -1382,13 +1382,13 @@ ENH_fnc_IM_updateTemplateList
    
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_IM_onModFilterChanged
-
+``````
 ENH_fnc_IM_resetSearch
-
+``````
 ENH_fnc_IM_resetStorage
-/*
+```/*
    Author: R3vo
 
    Date: 2020-09-09
@@ -1401,23 +1401,23 @@ ENH_fnc_IM_resetStorage
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_CFGS_onLoad
-
+``````
 ENH_fnc_CFGS_changePage
-
+``````
 ENH_fnc_CFGS_changeFilter
-
+``````
 ENH_fnc_CFGS_getCfgSentences
-
+``````
 ENH_fnc_CFGS_getSentenceDataFromConfig
-
+``````
 ENH_fnc_CFGS_handleFavorites
-
+``````
 ENH_fnc_CFGS_playOrCopy
-
+``````
 ENH_fnc_twoDigitsStr
-/*
+```/*
    Author: R3vo
 
    Date: 2020-07-18
@@ -1430,9 +1430,9 @@ ENH_fnc_twoDigitsStr
 
    Returns:
    STRING: Either the number just as string, or the number as string with an added 0 in front of it.
-*/
+*/```
 ENH_fnc_loadoutTool
-/*
+```/*
    Author: Revo
 
    Description:
@@ -1443,9 +1443,9 @@ ENH_fnc_loadoutTool
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_exportLoadout
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -1456,9 +1456,9 @@ ENH_fnc_exportLoadout
 
 	Returns:
 	BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_measureDistance
-/*
+```/*
    Author: Revo
 
    Description:
@@ -1469,9 +1469,9 @@ ENH_fnc_measureDistance
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_switchTime
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -1482,9 +1482,9 @@ ENH_fnc_switchTime
 
 	Returns:
 	BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_toggleGrass
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -1495,9 +1495,9 @@ ENH_fnc_toggleGrass
 
 	Returns:
 	BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_deleteCrew
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -1508,9 +1508,9 @@ ENH_fnc_deleteCrew
 
 	Returns:
 	BOOLEAN: true
-*/
+*/```
 ENH_fnc_deleteEmptyLayers
-/*
+```/*
    Author: Revo
 
    Description:
@@ -1521,9 +1521,9 @@ ENH_fnc_deleteEmptyLayers
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_removeGear
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -1542,9 +1542,9 @@ ENH_fnc_removeGear
 
 	Returns:
 	BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_setOrientation
-/*
+```/*
 	Author: Revo, improved by dixon13
 
 	Description:
@@ -1557,9 +1557,9 @@ ENH_fnc_setOrientation
 
 	Returns:
 	BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_all3DENSelected
-/*
+```/*
    Author: Revo
 
    Description:
@@ -1571,9 +1571,9 @@ ENH_fnc_all3DENSelected
 
    Returns:
    ARRAY - List of selected entities
-*/
+*/```
 ENH_fnc_statusbar_entityCounter
-/*
+```/*
    Author: Revo
 
    Description:
@@ -1584,9 +1584,9 @@ ENH_fnc_statusbar_entityCounter
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_exportWithLB
-/*
+```/*
    Author: Revo
 
    Description:
@@ -1603,9 +1603,9 @@ ENH_fnc_exportWithLB
 
    Returns:
    STRING - Modified array as string
-*/
+*/```
 ENH_fnc_generateSteamMissionDescription
-/*
+```/*
   Author: Revo
 
   Description:
@@ -1616,9 +1616,9 @@ ENH_fnc_generateSteamMissionDescription
 
   Returns:
   BOOLEAN: true
-*/
+*/```
 ENH_fnc_3denNotificationNoSound
-/*
+```/*
 	Author: Karel Moricky, modified by R3vo
 
 	Description:
@@ -1634,9 +1634,9 @@ ENH_fnc_3denNotificationNoSound
 
 	Returns:
 	NUMBER - selected mode
-*/
+*/```
 ENH_fnc_locationList
-/*
+```/*
    Author: Revo
 
    Description:
@@ -1647,9 +1647,9 @@ ENH_fnc_locationList
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_initAmbientAnimationsInEditor
-/*
+```/*
    Author: R3vo
 
    Date: 2019-08-18
@@ -1662,9 +1662,9 @@ ENH_fnc_initAmbientAnimationsInEditor
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_toggleDrawBuildingPositions
-/*
+```/*
    Author: R3vo
 
    Date: 2019-08-30
@@ -1677,9 +1677,9 @@ ENH_fnc_toggleDrawBuildingPositions
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_toggleDrawDLCIcons
-/*
+```/*
    Author: R3vo
 
    Date: 2019-08-30
@@ -1691,9 +1691,9 @@ ENH_fnc_toggleDrawDLCIcons
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_toggleAttribute
-/*
+```/*
 	Author: Revo
 
 	Description:
@@ -1705,9 +1705,9 @@ ENH_fnc_toggleAttribute
 
 	Returns:
 	BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_toggleAIFeatures
-/*
+```/*
    Author: R3vo
 
    Date: 2020-02-03
@@ -1720,9 +1720,9 @@ ENH_fnc_toggleAIFeatures
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_floatToTime
-/*
+```/*
    Author: R3vo
 
    Date: 2019-09-15
@@ -1735,9 +1735,9 @@ ENH_fnc_floatToTime
 
    Returns:
    STRING: Time in format "Minutes:Seconds"
-*/
+*/```
 ENH_fnc_firstPerson
-/*
+```/*
    Author: R3vo
 
    Date: 2020-01-18
@@ -1750,9 +1750,9 @@ ENH_fnc_firstPerson
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_3DENCollapseAssetBrowser
-/*
+```/*
    Author: R3vo
 
    Date: 2020-02-20
@@ -1765,9 +1765,9 @@ ENH_fnc_3DENCollapseAssetBrowser
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_hasStorage
-/*
+```/*
    Author: R3vo
 
    Date: 2020-09-07
@@ -1780,11 +1780,11 @@ ENH_fnc_hasStorage
 
    Returns:
    BOOLEAN: true if it has storage, false if not
-*/
+*/```
 ENH_fnc_magazinesTurret_defaultValue
-
+``````
 ENH_fnc_logPositions3D
-/*
+```/*
    Author: Revo
 
    Description:
@@ -1795,9 +1795,9 @@ ENH_fnc_logPositions3D
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_logPositions2D
-/*
+```/*
    Author: Revo
 
    Description:
@@ -1808,9 +1808,9 @@ ENH_fnc_logPositions2D
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_logObjectInfo
-/*
+```/*
    Author: R3vo
 
    Date: 2019-08-20
@@ -1823,9 +1823,9 @@ ENH_fnc_logObjectInfo
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_logFactions
-/*
+```/*
    Author: R3vo
 
    Date: 2019-08-20
@@ -1838,9 +1838,9 @@ ENH_fnc_logFactions
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_logGridPosition
-/*
+```/*
    Author: R3vo
 
    Date: 2019-08-20
@@ -1853,9 +1853,9 @@ ENH_fnc_logGridPosition
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_log3DENIDs
-/*
+```/*
    Author: Revo
 
    Description:
@@ -1866,9 +1866,9 @@ ENH_fnc_log3DENIDs
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_logClassesString
-/*
+```/*
    Author: R3vo
 
    Date: 2019-08-26
@@ -1881,9 +1881,9 @@ ENH_fnc_logClassesString
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_productInfo
-/*
+```/*
    Author: R3vo
 
    Date: 2019-08-20
@@ -1896,9 +1896,9 @@ ENH_fnc_productInfo
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_toggleMapIDs
-/*
+```/*
    Author: R3vo
 
    Date: 2019-08-20
@@ -1911,9 +1911,9 @@ ENH_fnc_toggleMapIDs
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_sessionTimer
-/*
+```/*
    Author: R3vo
 
    Date: 2019-08-20
@@ -1926,9 +1926,9 @@ ENH_fnc_sessionTimer
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_DebugOptions
-/*
+```/*
    Author: Revo
 
    Description:
@@ -1939,9 +1939,9 @@ ENH_fnc_DebugOptions
 
    Returns:
    BOOLEAN: true / false
-*/
+*/```
 ENH_fnc_checkShortCutsDuplicates
-/*
+```/*
    Author: R3vo
 
    Date: 2019-08-31
@@ -1956,9 +1956,9 @@ ENH_fnc_checkShortCutsDuplicates
    ARRAY:	0: BOOLEAN - True if no duplicates in context menu
 			1: BOOLEAN - True if no duplicates in menu strip
 
-*/
+*/```
 ENH_fnc_EH_onMissionLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-06-05
@@ -1971,9 +1971,9 @@ ENH_fnc_EH_onMissionLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_EH_onMissionNew
-/*
+```/*
    Author: R3vo
 
    Date: 2019-06-05
@@ -1986,9 +1986,9 @@ ENH_fnc_EH_onMissionNew
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_EH_onMissionPreview
-/*
+```/*
    Author: R3vo
 
    Date: 2019-06-05
@@ -2001,9 +2001,9 @@ ENH_fnc_EH_onMissionPreview
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_EH_onMissionPreviewEnd
-/*
+```/*
    Author: R3vo
 
    Date: 2019-06-05
@@ -2016,9 +2016,9 @@ ENH_fnc_EH_onMissionPreviewEnd
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_EH_onSelectionChange
-/*
+```/*
    Author: R3vo
 
    Date: 2019-06-05
@@ -2031,9 +2031,9 @@ ENH_fnc_EH_onSelectionChange
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_EH_onTerrainNew
-/*
+```/*
    Author: R3vo
 
    Date: 2019-06-05
@@ -2046,9 +2046,9 @@ ENH_fnc_EH_onTerrainNew
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_groupMarker_onAttributeLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2062,9 +2062,9 @@ ENH_fnc_groupMarker_onAttributeLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_groupMarker_onAttributeSave
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2077,9 +2077,9 @@ ENH_fnc_groupMarker_onAttributeSave
 
    Returns:
    ARRAY: Attribute value
-*/
+*/```
 ENH_fnc_groupMarker_onButtonDown
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2092,9 +2092,9 @@ ENH_fnc_groupMarker_onButtonDown
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_ambientAnimations_onAttributeLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2108,9 +2108,9 @@ ENH_fnc_ambientAnimations_onAttributeLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_ambientAnimations_onAttributeSave
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2123,9 +2123,9 @@ ENH_fnc_ambientAnimations_onAttributeSave
 
    Returns:
    ARRAY: Attribute value
-*/
+*/```
 ENH_fnc_ambientAnimations_onButtonDown
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2138,9 +2138,9 @@ ENH_fnc_ambientAnimations_onButtonDown
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_establishingShot_onAttributeLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2154,9 +2154,9 @@ ENH_fnc_establishingShot_onAttributeLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_establishingShot_onAttributeSave
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2169,9 +2169,9 @@ ENH_fnc_establishingShot_onAttributeSave
 
    Returns:
    ARRAY: Attribute value
-*/
+*/```
 ENH_fnc_establishingShot_onButtonDown
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2184,9 +2184,9 @@ ENH_fnc_establishingShot_onButtonDown
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_featureType_onAttributeLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2200,9 +2200,9 @@ ENH_fnc_featureType_onAttributeLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_featureType_onAttributeSave
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2215,9 +2215,9 @@ ENH_fnc_featureType_onAttributeSave
 
    Returns:
    NUMBER: Attribute value
-*/
+*/```
 ENH_fnc_holdAction_onAttributeLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2231,9 +2231,9 @@ ENH_fnc_holdAction_onAttributeLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_holdAction_onAttributeSave
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2246,9 +2246,9 @@ ENH_fnc_holdAction_onAttributeSave
 
    Returns:
    ARRAY: Attribute value
-*/
+*/```
 ENH_fnc_holdAction_onButtonDown
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2261,9 +2261,9 @@ ENH_fnc_holdAction_onButtonDown
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_introText_onAttributeLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2277,9 +2277,9 @@ ENH_fnc_introText_onAttributeLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_introText_onAttributeSave
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2292,9 +2292,9 @@ ENH_fnc_introText_onAttributeSave
 
    Returns:
    ARRAY: Attribute value
-*/
+*/```
 ENH_fnc_introText_onButtonDown
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2307,9 +2307,9 @@ ENH_fnc_introText_onButtonDown
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_terrainDetail_onAttributeLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2323,9 +2323,9 @@ ENH_fnc_terrainDetail_onAttributeLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_terrainDetail_onAttributeSave
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2338,9 +2338,9 @@ ENH_fnc_terrainDetail_onAttributeSave
 
    Returns:
    NUMBER: Attribute value
-*/
+*/```
 ENH_fnc_timeMultiplier_onAttributeLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2354,9 +2354,9 @@ ENH_fnc_timeMultiplier_onAttributeLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_timeMultiplier_onAttributeSave
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2369,9 +2369,9 @@ ENH_fnc_timeMultiplier_onAttributeSave
 
    Returns:
    NUMBER: Attribute value
-*/
+*/```
 ENH_fnc_airdrop_onAttributeLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2385,9 +2385,9 @@ ENH_fnc_airdrop_onAttributeLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_airdrop_onAttributeSave
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2400,9 +2400,9 @@ ENH_fnc_airdrop_onAttributeSave
 
    Returns:
    ARRAY: Attribute value
-*/
+*/```
 ENH_fnc_airdrop_onButtonDown
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2415,9 +2415,9 @@ ENH_fnc_airdrop_onButtonDown
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_ambientFlyby_onAttributeLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2431,9 +2431,9 @@ ENH_fnc_ambientFlyby_onAttributeLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_ambientFlyby_onAttributeSave
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2446,9 +2446,9 @@ ENH_fnc_ambientFlyby_onAttributeSave
 
    Returns:
    ARRAY: Attribute value
-*/
+*/```
 ENH_fnc_ambientFlyby_onButtonDown
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2461,9 +2461,9 @@ ENH_fnc_ambientFlyby_onButtonDown
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_dynamicSkill_onAttributeLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2477,9 +2477,9 @@ ENH_fnc_dynamicSkill_onAttributeLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_dynamicSkill_onAttributeSave
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2492,9 +2492,9 @@ ENH_fnc_dynamicSkill_onAttributeSave
 
    Returns:
    ARRAY: Attribute value
-*/
+*/```
 ENH_fnc_dynamicSkill_onButtonDown
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2507,9 +2507,9 @@ ENH_fnc_dynamicSkill_onButtonDown
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_mapIndicators_onAttributeLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2523,9 +2523,9 @@ ENH_fnc_mapIndicators_onAttributeLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_mapIndicators_onAttributeSave
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2538,9 +2538,9 @@ ENH_fnc_mapIndicators_onAttributeSave
 
    Returns:
    ARRAY: Array with booleans, attribute value
-*/
+*/```
 ENH_fnc_missionEndingCasualties_onAttributeLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2554,9 +2554,9 @@ ENH_fnc_missionEndingCasualties_onAttributeLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_missionEndingCasualties_onAttributeSave
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2569,9 +2569,9 @@ ENH_fnc_missionEndingCasualties_onAttributeSave
 
    Returns:
    ARRAY: Attribute value
-*/
+*/```
 ENH_fnc_missionEndingCasualties_onButtonDown
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2584,9 +2584,9 @@ ENH_fnc_missionEndingCasualties_onButtonDown
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_missionEnding_onAttributeLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2600,9 +2600,9 @@ ENH_fnc_missionEnding_onAttributeLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_missionEnding_onAttributeSave
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2615,9 +2615,9 @@ ENH_fnc_missionEnding_onAttributeSave
 
    Returns:
    ARRAY: Attribute value
-*/
+*/```
 ENH_fnc_missionEnding_onButtonDown
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2630,9 +2630,9 @@ ENH_fnc_missionEnding_onButtonDown
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_taskPatrol_onAttributeLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2646,9 +2646,9 @@ ENH_fnc_taskPatrol_onAttributeLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_taskPatrol_onAttributeSave
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2661,9 +2661,9 @@ ENH_fnc_taskPatrol_onAttributeSave
 
    Returns:
    NUMBER: Attribute value
-*/
+*/```
 ENH_fnc_debugOptions_onAttributeLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2676,9 +2676,9 @@ ENH_fnc_debugOptions_onAttributeLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_debugOptions_onAttributeSave
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2691,9 +2691,9 @@ ENH_fnc_debugOptions_onAttributeSave
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_debugOptions_onLBSelChanged
-/*
+```/*
    Author: R3vo
 
    Date: 2020-02-04
@@ -2708,9 +2708,9 @@ ENH_fnc_debugOptions_onLBSelChanged
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_debugOptions_onButtonDown
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2723,9 +2723,9 @@ ENH_fnc_debugOptions_onButtonDown
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_SPR_onAttributeLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2739,9 +2739,9 @@ ENH_fnc_SPR_onAttributeLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_SPR_onAttributeSave
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2754,9 +2754,9 @@ ENH_fnc_SPR_onAttributeSave
 
    Returns:
    ARRAY: Attribute value
-*/
+*/```
 ENH_fnc_SPR_onButtonDown
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2769,9 +2769,9 @@ ENH_fnc_SPR_onButtonDown
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_initDebriefingCombo
-/*
+```/*
    Author: R3vo
 
    Date: 2020-03-21
@@ -2785,9 +2785,9 @@ ENH_fnc_initDebriefingCombo
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_hideTerrainObjects_onAttributeLoad
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2800,9 +2800,9 @@ ENH_fnc_hideTerrainObjects_onAttributeLoad
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_hideTerrainObjects_onAttributeSave
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2815,9 +2815,9 @@ ENH_fnc_hideTerrainObjects_onAttributeSave
 
    Returns:
    ARRAY: Attribute value
-*/
+*/```
 ENH_fnc_hideTerrainObjects_onLBSelChanged
-/*
+```/*
    Author: R3vo
 
    Date: 2020-02-04
@@ -2832,9 +2832,9 @@ ENH_fnc_hideTerrainObjects_onLBSelChanged
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_hideTerrainObjects_onButtonDown
-/*
+```/*
    Author: R3vo
 
    Date: 2019-07-15
@@ -2847,9 +2847,9 @@ ENH_fnc_hideTerrainObjects_onButtonDown
 
    Returns:
    BOOLEAN: true
-*/
+*/```
 ENH_fnc_magazineTurrets_onAttributeLoad
-/* if (_value isEqualTo "[]") then // Only get default magazines if value is empty, else just use value
+```/* if (_value isEqualTo "[]") then // Only get default magazines if value is empty, else just use value
 {
 	_mags = magazinesAllTurrets (get3DENSelected "Object" select 0);
 	{
@@ -2861,13 +2861,13 @@ ENH_fnc_magazineTurrets_onAttributeLoad
 			count (_mags select {_x # 0 == _magClass})
 		];
 	} forEach _mags;
-}; */
+}; */```
 ENH_fnc_magazineTurrets_onAttributeSave
-
+``````
 ENH_fnc_magazineTurrets_onButtonDown
-
+``````
 ENHO_fnc_removeItemsFromMenu
-/*
+```/*
    Author: R3vo
 
    Date: 2020-07-03
@@ -2880,4 +2880,4 @@ ENHO_fnc_removeItemsFromMenu
 
    Returns:
    BOOLEAN: true
-*/
+*/```
