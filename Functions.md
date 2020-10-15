@@ -1,3 +1,7 @@
+_**Number of added entries: 206**_
+___
+
+
 
 ## ENH_fnc_3DENCam_deleteEntry
 ```
