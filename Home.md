@@ -5,7 +5,8 @@
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Menu-Strip">Menu Strip</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu">Context Menu</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions">Functions</a> |
-<a href="https://github.com/R3voA3/3den-Enhanced/wiki/FAQ">FAQ</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/FAQ">FAQ</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Credits">Credits</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Translation">Translation</a>
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/ENH_logo.png">
 </p>
