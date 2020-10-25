@@ -25,4 +25,3 @@
 * zagor64bz
 * Mr-Melker
 * Krzyciu
-* ConnorAU
