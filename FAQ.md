@@ -1,3 +1,6 @@
+### Does 3den Enhanced increases the loading times for the attributes window
+Yes, but only slightly. What you are experiencing is most likely the Equipment Storage loading tons of modded content.
+
 ### Is this mod needed on the server to run a mission?
 No, once the mission is saved in the Editor, all settings created with 3den Enhanced are saved to the mission.sqm and are available for every player who downloads the mission file when joining the server.
 
