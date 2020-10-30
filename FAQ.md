@@ -24,5 +24,5 @@ You can either use the BIS Forums thread https://forums.bistudio.com/topic/18831
 ### There was a “Hide Terrain Objects Trigger”, why was it removed?
 Since A3 v1.87 there is a vanilla module to edit and hide terrain objects.
 
-### Ambient Animations are awesome, can you please add more of them?
+### Can you add more animations?
 That's unfortunately not possible. I have already implemented all vanilla Arma 3 animations I can.
