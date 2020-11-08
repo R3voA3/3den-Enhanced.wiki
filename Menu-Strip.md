@@ -1,4 +1,4 @@
-_**Number of added entries: 82**_
+_**Number of added entries: 83**_
 ___
 
 
@@ -15,11 +15,11 @@ Weblink: https://steamcommunity.com/sharedfiles/filedetails/?id=623475643
 ### Help Translating (GitHub)
 Weblink: https://github.com/RevoArma3/3den-Enhanced
 
-### FAQ
-Weblink: https://forums.bohemia.net/forums/topic/188312-3den-enhanced/?do=findComment&comment=2984094
+### Documentation
+Weblink: https://github.com/R3voA3/3den-Enhanced/wiki
 
 ### Credits
-Action: ```findDisplay 313 createDisplay 'ENH_Credits'```
+Weblink: https://github.com/R3voA3/3den-Enhanced/wiki/Credits
 
 # Placement Tools
 ### Placement Tool
@@ -59,6 +59,9 @@ Action: ```call ENH_fnc_toggleMapIDs```
 
 ### Clear Chat
 Action: ```clearRadio```
+
+### View Latest RPT
+Action: ```findDisplay 313 createDisplay 'ENH_RPT'```
 
 # Loadout Tools
 ### Vehicle Inventory Manager
@@ -135,32 +138,34 @@ Action: ```[] execVM 'A3\Functions_F\Debug\Utilities\utility_scriptCommands.sqf'
 ### 3DEN Radio
 Action: ```findDisplay 313 createDisplay 'ENH_3DENRadio'```
 
+### 3DEN Camera Positions
+Action: ```findDisplay 313 createDisplay 'ENH_3DENCamPositions'```
+
+### Scenario Attributes Manager
+Action: ```findDisplay 313 createDisplay 'ENH_ScenarioAttributesManager'```
+
+### CfgSentences Browser
+Action: ```findDisplay 313 createDisplay 'ENH_CfgSentencesBrowser'```
+
+### Texture Finder
+Action: ```findDisplay 313 createDisplay 'ENH_TextureFinder'```
+
+### Variable Viewer
+Action: ```findDisplay 313 createDisplay 'ENH_VariableViewer'```
+
+### 
+
+### Briefing Editor
+Action: ```findDisplay 313 createDisplay 'ENH_briefingEditor'```
+
 ### Action Creator
 Action: ```findDisplay 313 createDisplay 'ENH_ActionCreator'```
 
 ### Batch Replace
 Action: ```call ENH_fnc_batchReplace_createDisplay```
 
-### Briefing Editor
-Action: ```findDisplay 313 createDisplay 'ENH_briefingEditor'```
-
 ### Name Objects
 Action: ```findDisplay 313 createDisplay 'ENH_NameObjects'```
-
-### Scenario Attributes Manager
-Action: ```findDisplay 313 createDisplay 'ENH_ScenarioAttributesManager'```
-
-### Texture Finder
-Action: ```findDisplay 313 createDisplay 'ENH_TextureFinder'```
-
-### 3DEN Camera Positions
-Action: ```findDisplay 313 createDisplay 'ENH_3DENCamPositions'```
-
-### VariableViewer
-Action: ```findDisplay 313 createDisplay 'ENH_VariableViewer'```
-
-### CfgSentences Browser
-Action: ```findDisplay 313 createDisplay 'ENH_CfgSentencesBrowser'```
 
 # Miscellaneous Tools
 ### Delete Empty Layers
