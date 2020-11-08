@@ -1,4 +1,4 @@
-_**Number of added entries: 106**_
+_**Number of added entries: 111**_
 ___
 
 
@@ -13,21 +13,16 @@ DefaultValue: ```0```
 
 # Group Marker
 
+## Subcategory (Used for describing the following attributes)
+Description: Shows the groups position on the map.The position is updated every second. If the group becomes empty, the marker gets deleted. The update process can be paused by setting the variable 'ENH_GroupMarker_Update' in the group's namespace to false.
 ## Group Marker
-Description: Group Marker
+Description: Shows the groups position on the map.The position is updated every second. If the group becomes empty, the marker gets deleted. The update process can be paused by setting the variable 'ENH_GroupMarker_Update' in the group's namespace to false.
 
 Property: ```ENH_groupMarker```
 
-DefaultValue: ```['',[side _this,true] call BIS_fnc_sideColor,groupID _this ,true]```
+DefaultValue: ```['',[side _this,true] call BIS_fnc_sideColor,groupID _this,true]```
 
 # States
-
-## Fleeing Coefficient
-Description: Sets the cowardice level (the lack of courage or bravery) of the unit. The more cowardice the unit has, the sooner it will start fleeing. 0 means maximum courage, while 1 means always fleeing.
-
-Property: ```ENH_allowFleeing```
-
-DefaultValue: ```0.5```
 
 ## Unladen Weight
 Description: Change the original mass value from 0% - 100%. Keep in mind that too low values can cause unwanted behaviour.
@@ -37,11 +32,11 @@ Property: ```ENH_setMass```
 DefaultValue: ```1```
 
 ## Visibility
-Description: Visibility
+Description: Defines the visibility of the object.
 
 Property: ```ENH_featureTypeNew```
 
-DefaultValue: ```0```
+DefaultValue: ``````
 
 ## Add Flag
 Description: Forces a flag texture onto a flag carrier (unit, vehicle or flag pole). No flag holder is required.
@@ -49,13 +44,6 @@ Description: Forces a flag texture onto a flag carrier (unit, vehicle or flag po
 Property: ```ENH_forceFlag```
 
 DefaultValue: ```''```
-
-## Ambient Animations
-Description: Ambient Animations
-
-Property: ```ENH_AmbientAnimations```
-
-DefaultValue: ```['',[],false,false]```
 
 # Special States
 
@@ -101,8 +89,8 @@ Property: ```ENH_enableHeadlights```
 
 DefaultValue: ```false```
 
-## Immobilize crew
-Description: Crew stays in vehicle even thought the vehicle is disabled.
+## Forbid Disembarking
+Description: Crew stays in vehicle even though the vehicle is disabled.
 
 Property: ```ENH_allowCrewInImmobile```
 
@@ -180,348 +168,93 @@ Property: ```ENH_virtualArsenal```
 
 DefaultValue: ```false```
 
-# Advanced Damage
+# Ambient Animations
 
-## Head
-Description: Head
+## Subcategory (Used for describing the following attributes)
+Description: Plays a selected animation set. The gear needs to be set up manually.
+## Ambient Animations
+Description: Ambient Animations
 
-Property: ```ENH_damageHead```
+Property: ```ENH_AmbientAnimations```
 
-DefaultValue: ```0```
+DefaultValue: ```['',[],false,false]```
 
-## Face
-Description: Face
+# AI
 
-Property: ```ENH_damageFace```
+## Subcategory (Used for describing the following attributes)
+Description: Skill Settings
+## Aiming Shake
+Description: Affects how steadily the AI can hold a weapon (Higher value = less weapon sway).
 
-DefaultValue: ```0```
+Property: ```ENH_aimingShake```
 
-## Neck
-Description: Neck
+DefaultValue: ```0.5```
 
-Property: ```ENH_damageNeck```
+## Aiming Speed
+Description: Affects how quickly the AI can rotate and stabilize its aim (Higher value = faster, less error).
 
-DefaultValue: ```0```
+Property: ```ENH_aimingSpeed```
 
-## Chest
-Description: Chest
+DefaultValue: ```0.5```
 
-Property: ```ENH_damageChest```
+## Aiming Accuracy
+Description: Affects how precise an AI will shoot (Higher value = higher precision).
 
-DefaultValue: ```0```
+Property: ```ENH_aimingAccuracy```
 
-## Arms
-Description: Arms
+DefaultValue: ```0.5```
 
-Property: ```ENH_damageArms```
+## Commanding
+Description: Affects how quickly recognized targets are shared with the group (Higher value = faster reporting).
 
-DefaultValue: ```0```
+Property: ```ENH_commanding```
 
-## Hands
-Description: Hands
+DefaultValue: ```0.5```
 
-Property: ```ENH_damageHands```
+## Courage
+Description: Affects unit's subordinates' morale (Higher value = more courage).
 
-DefaultValue: ```0```
+Property: ```ENH_courage```
 
-## Abdomen
-Description: Abdomen
+DefaultValue: ```0.5```
 
-Property: ```ENH_damageAbdomen```
+## General
+Description: Affects the AI's decision making.
 
-DefaultValue: ```0```
+Property: ```enh_general```
 
-## Pelvis
-Description: Pelvis
+DefaultValue: ```0.5```
 
-Property: ```ENH_damagePelvis```
+## Reload Speed
+Description: Affects the delay between switching or reloading a weapon. (Higher value = less delay).
 
-DefaultValue: ```0```
+Property: ```ENH_reloadingSpeed```
 
-## Diaphragm
-Description: Diaphragm
+DefaultValue: ```0.5```
 
-Property: ```ENH_damageDiaphragm```
+## Spot Distance
+Description: Affects the AI's ability to spot targets within it's visual or audible range and also affects the accuracy of the information (Higher value = better spotting, more accurate information).
 
-DefaultValue: ```0```
+Property: ```ENH_spotDistance```
 
-## Legs
-Description: Legs
+DefaultValue: ```0.5```
 
-Property: ```ENH_damageLegs```
+## Spot Time
+Description: Affects how quick the AI react to death, damage or observing an enemy (Higher value = quicker reaction).
 
-DefaultValue: ```0```
+Property: ```ENH_spotTime```
 
-# Advanced Damage
+DefaultValue: ```0.5```
 
-## Various Vehicles
-Description: Various Vehicles
+## Fleeing Coefficient
+Description: Sets the cowardice level (the lack of courage or bravery) of the unit. The more cowardice the unit has, the sooner it will start fleeing. 0 means maximum courage, while 1 means always fleeing.
 
-Property: ``````
+Property: ```ENH_allowFleeing```
 
-DefaultValue: ``````
+DefaultValue: ```0.5```
 
-## Engine #1
-Description: Engine #1
-
-Property: ```ENH_damageEngine```
-
-DefaultValue: ```0```
-
-## Gun
-Description: Gun
-
-Property: ```ENH_damageGun```
-
-DefaultValue: ```0```
-
-## Fuel Tank #1
-Description: Fuel Tank #1
-
-Property: ```ENH_damageFuelTank```
-
-DefaultValue: ```0```
-
-## Turret
-Description: Turret
-
-Property: ```ENH_damageTurret```
-
-DefaultValue: ```0```
-
-## Hull
-Description: Hull
-
-Property: ```ENH_hull```
-
-DefaultValue: ```0```
-
-## Window #1
-Description: Window #1
-
-Property: ```ENH_damageWindows```
-
-DefaultValue: ```0```
-
-## Window #2
-Description: Window #2
-
-Property: ```ENH_damageWindows1```
-
-DefaultValue: ```0```
-
-## Window #3
-Description: Window #3
-
-Property: ```ENH_damageWindows2```
-
-DefaultValue: ```0```
-
-## Window #4
-Description: Window #4
-
-Property: ```ENH_damageWindows3```
-
-DefaultValue: ```0```
-
-## Window #5
-Description: Window #5
-
-Property: ```ENH_damageWindows4```
-
-DefaultValue: ```0```
-
-## Window #6
-Description: Window #6
-
-Property: ```ENH_damageWindows5```
-
-DefaultValue: ```0```
-
-## Window #7
-Description: Window #7
-
-Property: ```ENH_damageWindows6```
-
-DefaultValue: ```0```
-
-## Land Vehicles
-Description: Land Vehicles
-
-Property: ``````
-
-DefaultValue: ``````
-
-## 1st axle left wheel
-Description: 1st axle left wheel
-
-Property: ```ENH_damageLFWheel```
-
-DefaultValue: ```0```
-
-## 1st axle right wheel
-Description: 1st axle right wheel
-
-Property: ```ENH_damageRFWheel```
-
-DefaultValue: ```0```
-
-## 2nd axle left wheel
-Description: 2nd axle left wheel
-
-Property: ```ENH_damageLF2Wheel```
-
-DefaultValue: ```0```
-
-## 2nd axle right wheel
-Description: 2nd axle right wheel
-
-Property: ```ENH_damageRF2Wheel```
-
-DefaultValue: ```0```
-
-## 3rd axle left wheel
-Description: 3rd axle left wheel
-
-Property: ```ENH_damageLMWheel```
-
-DefaultValue: ```0```
-
-## 3rd axle right wheel
-Description: 3rd axle right wheel
-
-Property: ```ENH_damageRMWheel```
-
-DefaultValue: ```0```
-
-## 4th axle left wheel
-Description: 4th axle left wheel
-
-Property: ```ENH_damageLBWheel```
-
-DefaultValue: ```0```
-
-## 4th axle right wheel
-Description: 4th axle right wheel
-
-Property: ```ENH_damageRBWheel```
-
-DefaultValue: ```0```
-
-## Body
-Description: Body
-
-Property: ```ENH_damageVehBody```
-
-DefaultValue: ```0```
-
-## Left track
-Description: Left track
-
-Property: ```ENH_damageLTrack```
-
-DefaultValue: ```0```
-
-## Right track
-Description: Right track
-
-Property: ```ENH_damageRTrack```
-
-DefaultValue: ```0```
-
-## Aeronautical Vehicles
-Description: Aeronautical Vehicles
-
-Property: ``````
-
-DefaultValue: ``````
-
-## Avionics
-Description: Avionics
-
-Property: ```ENH_damageAvionics```
-
-DefaultValue: ```0```
-
-## Main rotor
-Description: Main rotor
-
-Property: ```ENH_damageMainRotor```
-
-DefaultValue: ```0```
-
-## Tail Rotor
-Description: Tail Rotor
-
-Property: ```ENH_damageTailRotor```
-
-DefaultValue: ```0```
-
-## Engine #2
-Description: Engine #2
-
-Property: ```ENH_engine2```
-
-DefaultValue: ```0```
-
-## Fuel Tank #2
-Description: Fuel Tank #2
-
-Property: ```ENH_fuel2```
-
-DefaultValue: ```0```
-
-## Left Aileron
-Description: Left Aileron
-
-Property: ```ENH_hitlaileron```
-
-DefaultValue: ```0```
-
-## Right Aileron
-Description: Right Aileron
-
-Property: ```ENH_hitraileron```
-
-DefaultValue: ```0```
-
-## Left Rudder
-Description: Left Rudder
-
-Property: ```ENH_hitlcrudder```
-
-DefaultValue: ```0```
-
-## Right Rudder
-Description: Right Rudder
-
-Property: ```ENH_hitrrudder```
-
-DefaultValue: ```0```
-
-## Left Elevator
-Description: Left Elevator
-
-Property: ```ENH_hitlcelevator```
-
-DefaultValue: ```0```
-
-## Right Elevator
-Description: Right Elevator
-
-Property: ```ENH_hitrelevator```
-
-DefaultValue: ```0```
-
-## Gear Lights
-Description: Gear Lights
-
-Property: ```ENH_gear_f_lights```
-
-DefaultValue: ```0```
-
-# Disable AI Features
-
+## Subcategory (Used for describing the following attributes)
+Description: AI Features
 ## Move
 Description: Disables AI's ability to move.
 
@@ -641,70 +374,335 @@ Property: ```ENH_disableAI_radioProtocol```
 
 DefaultValue: ```false```
 
-# Advanced Skill Settings
+# Advanced Damage
 
-## Aiming Shake
-Description: Affects how steadily the AI can hold a weapon (Higher value = less weapon sway).
+## Head
+Description: Head
 
-Property: ```ENH_aimingShake```
+Property: ```ENH_damageHead```
 
-DefaultValue: ```0.5```
+DefaultValue: ```0```
 
-## Aiming Speed
-Description: Affects how quickly the AI can rotate and stabilize its aim (Higher value = faster, less error).
+## Face
+Description: Face
 
-Property: ```ENH_aimingSpeed```
+Property: ```ENH_damageFace```
 
-DefaultValue: ```0.5```
+DefaultValue: ```0```
 
-## Aiming Accuracy
-Description: Affects how precise an AI will shoot (Higher value = higher precision).
+## Neck
+Description: Neck
 
-Property: ```ENH_aimingAccuracy```
+Property: ```ENH_damageNeck```
 
-DefaultValue: ```0.5```
+DefaultValue: ```0```
 
-## Commanding
-Description: Affects how quickly recognized targets are shared with the group (Higher value = faster reporting).
+## Chest
+Description: Chest
 
-Property: ```ENH_commanding```
+Property: ```ENH_damageChest```
 
-DefaultValue: ```0.5```
+DefaultValue: ```0```
 
-## Courage
-Description: Affects unit's subordinates' morale (Higher value = more courage).
+## Arms
+Description: Arms
 
-Property: ```ENH_courage```
+Property: ```ENH_damageArms```
 
-DefaultValue: ```0.5```
+DefaultValue: ```0```
 
-## General
-Description: Affects the AI's decision making.
+## Hands
+Description: Hands
 
-Property: ```enh_general```
+Property: ```ENH_damageHands```
 
-DefaultValue: ```0.5```
+DefaultValue: ```0```
 
-## Reload Speed
-Description: Affects the delay between switching or reloading a weapon. (Higher value = less delay).
+## Abdomen
+Description: Abdomen
 
-Property: ```ENH_reloadingSpeed```
+Property: ```ENH_damageAbdomen```
 
-DefaultValue: ```0.5```
+DefaultValue: ```0```
 
-## Spot Distance
-Description: Affects the AI's ability to spot targets within it's visual or audible range and also affects the accuracy of the information (Higher value = better spotting, more accurate information).
+## Pelvis
+Description: Pelvis
 
-Property: ```ENH_spotDistance```
+Property: ```ENH_damagePelvis```
 
-DefaultValue: ```0.5```
+DefaultValue: ```0```
 
-## Spot Time
-Description: Affects how quick the AI react to death, damage or observing an enemy (Higher value = quicker reaction).
+## Diaphragm
+Description: Diaphragm
 
-Property: ```ENH_spotTime```
+Property: ```ENH_damageDiaphragm```
 
-DefaultValue: ```0.5```
+DefaultValue: ```0```
+
+## Legs
+Description: Legs
+
+Property: ```ENH_damageLegs```
+
+DefaultValue: ```0```
+
+# Advanced Damage
+
+## Subcategory (Used for describing the following attributes)
+Description: Various Vehicles
+## Engine #1
+Description: Engine #1
+
+Property: ```ENH_damageEngine```
+
+DefaultValue: ```0```
+
+## Gun
+Description: Gun
+
+Property: ```ENH_damageGun```
+
+DefaultValue: ```0```
+
+## Fuel Tank #1
+Description: Fuel Tank #1
+
+Property: ```ENH_damageFuelTank```
+
+DefaultValue: ```0```
+
+## Turret
+Description: Turret
+
+Property: ```ENH_damageTurret```
+
+DefaultValue: ```0```
+
+## Hull
+Description: Hull
+
+Property: ```ENH_hull```
+
+DefaultValue: ```0```
+
+## Window #1
+Description: Window #1
+
+Property: ```ENH_damageWindows```
+
+DefaultValue: ```0```
+
+## Window #2
+Description: Window #2
+
+Property: ```ENH_damageWindows1```
+
+DefaultValue: ```0```
+
+## Window #3
+Description: Window #3
+
+Property: ```ENH_damageWindows2```
+
+DefaultValue: ```0```
+
+## Window #4
+Description: Window #4
+
+Property: ```ENH_damageWindows3```
+
+DefaultValue: ```0```
+
+## Window #5
+Description: Window #5
+
+Property: ```ENH_damageWindows4```
+
+DefaultValue: ```0```
+
+## Window #6
+Description: Window #6
+
+Property: ```ENH_damageWindows5```
+
+DefaultValue: ```0```
+
+## Window #7
+Description: Window #7
+
+Property: ```ENH_damageWindows6```
+
+DefaultValue: ```0```
+
+## Subcategory (Used for describing the following attributes)
+Description: Land Vehicles
+## 1st axle left wheel
+Description: 1st axle left wheel
+
+Property: ```ENH_damageLFWheel```
+
+DefaultValue: ```0```
+
+## 1st axle right wheel
+Description: 1st axle right wheel
+
+Property: ```ENH_damageRFWheel```
+
+DefaultValue: ```0```
+
+## 2nd axle left wheel
+Description: 2nd axle left wheel
+
+Property: ```ENH_damageLF2Wheel```
+
+DefaultValue: ```0```
+
+## 2nd axle right wheel
+Description: 2nd axle right wheel
+
+Property: ```ENH_damageRF2Wheel```
+
+DefaultValue: ```0```
+
+## 3rd axle left wheel
+Description: 3rd axle left wheel
+
+Property: ```ENH_damageLMWheel```
+
+DefaultValue: ```0```
+
+## 3rd axle right wheel
+Description: 3rd axle right wheel
+
+Property: ```ENH_damageRMWheel```
+
+DefaultValue: ```0```
+
+## 4th axle left wheel
+Description: 4th axle left wheel
+
+Property: ```ENH_damageLBWheel```
+
+DefaultValue: ```0```
+
+## 4th axle right wheel
+Description: 4th axle right wheel
+
+Property: ```ENH_damageRBWheel```
+
+DefaultValue: ```0```
+
+## Body
+Description: Body
+
+Property: ```ENH_damageVehBody```
+
+DefaultValue: ```0```
+
+## Left track
+Description: Left track
+
+Property: ```ENH_damageLTrack```
+
+DefaultValue: ```0```
+
+## Right track
+Description: Right track
+
+Property: ```ENH_damageRTrack```
+
+DefaultValue: ```0```
+
+## 
+Description: 
+
+Property: ``````
+
+DefaultValue: ``````
+
+## Avionics
+Description: Avionics
+
+Property: ```ENH_damageAvionics```
+
+DefaultValue: ```0```
+
+## Main rotor
+Description: Main rotor
+
+Property: ```ENH_damageMainRotor```
+
+DefaultValue: ```0```
+
+## Tail Rotor
+Description: Tail Rotor
+
+Property: ```ENH_damageTailRotor```
+
+DefaultValue: ```0```
+
+## Engine #2
+Description: Engine #2
+
+Property: ```ENH_engine2```
+
+DefaultValue: ```0```
+
+## Fuel Tank #2
+Description: Fuel Tank #2
+
+Property: ```ENH_fuel2```
+
+DefaultValue: ```0```
+
+## Left Aileron
+Description: Left Aileron
+
+Property: ```ENH_hitlaileron```
+
+DefaultValue: ```0```
+
+## Right Aileron
+Description: Right Aileron
+
+Property: ```ENH_hitraileron```
+
+DefaultValue: ```0```
+
+## Left Rudder
+Description: Left Rudder
+
+Property: ```ENH_hitlcrudder```
+
+DefaultValue: ```0```
+
+## Right Rudder
+Description: Right Rudder
+
+Property: ```ENH_hitrrudder```
+
+DefaultValue: ```0```
+
+## Left Elevator
+Description: Left Elevator
+
+Property: ```ENH_hitlcelevator```
+
+DefaultValue: ```0```
+
+## Right Elevator
+Description: Right Elevator
+
+Property: ```ENH_hitrelevator```
+
+DefaultValue: ```0```
+
+## Gear Lights
+Description: Gear Lights
+
+Property: ```ENH_gear_f_lights```
+
+DefaultValue: ```0```
 
 # Unit Traits
 
@@ -759,8 +757,10 @@ DefaultValue: ```1```
 
 # Hold Action
 
+## Subcategory (Used for describing the following attributes)
+Description: Adds a hold action to this entity. Once the action was completed it's removed for all clients.
 ## Hold Action
-Description: Hold Action
+Description: Adds a hold action to this entity. Once the action was completed it's removed for all clients.
 
 Property: ```ENH_HoldAction```
 
