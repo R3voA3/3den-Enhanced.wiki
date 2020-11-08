@@ -1,4 +1,4 @@
-_**Number of added entries: 206**_
+_**Number of added entries: 194**_
 ___
 
 
@@ -122,7 +122,7 @@ ___
    -
 
    Returns:
-   BOOLEAN: true / false
+   -
 ```
 ## ENH_fnc_3denNotificationNoSound
 ```
@@ -294,6 +294,21 @@ ___
 
 	Returns:
 	BOOLEAN: true
+```
+## ENH_fnc_activeScripts
+```
+   Author: R3vo
+
+   Date: 2020-11-03
+
+   Description:
+   Logs all active sqf, sqs and fms scripts to the .rpt file. Also logs all mission eventhandlers.
+
+   Parameter(s):
+   -
+
+   Returns:
+   -
 ```
 ## ENH_fnc_airdrop_onAttributeLoad
 ```
@@ -577,19 +592,112 @@ ___
    BOOLEAN: true
 ```
 ## ENH_fnc_CFGS_changeFilter
-```N/A```
+```
+   Author: R3vo
+
+   Date: 2020-10-20
+
+   Description:
+   Used by the CfgSentences Browser GUI. Called when filter is changed.
+
+   Parameter(s):
+   0: CONTROL - Toolbox
+   1: NUMBER - Index
+
+   Returns:
+   BOOLEAN: true
+```
 ## ENH_fnc_CFGS_changePage
-```N/A```
+```
+   Author: R3vo
+
+   Date: 2020-10-20
+
+   Description:
+   Used by the CfgSentences Browser GUI. Called when the page was changed.
+
+   Parameter(s):
+   0: CONTROL - Toolbox
+   1: NUMBER - Index
+
+   Returns:
+   BOOLEAN: true
+```
 ## ENH_fnc_CFGS_getCfgSentences
-```N/A```
+```
+   Author: R3vo
+
+   Date: 2020-10-20
+
+   Description:
+   Used by the CfgSentences Browser GUI. Searches through CfgSentences and retrieves all classes.
+
+   Parameter(s):
+   0: STRING - Filter, can be ALL or anything else
+
+   Returns:
+   BOOLEAN: true
+```
 ## ENH_fnc_CFGS_getSentenceDataFromConfig
-```N/A```
+```
+   Author: R3vo
+
+   Date: 2020-10-20
+
+   Description:
+   Used by the CfgSentences Browser GUI. Returns all data relevant for a sentence.
+
+   Parameter(s):
+   0: STRING - Config path as string. Saved in tvData
+
+   Returns:
+   ARRAY: [<configLedgible>,<bikbPath>,<topic>,<sentence>,<soundPath>]
+```
 ## ENH_fnc_CFGS_handleFavorites
-```N/A```
+```
+   Author: R3vo
+
+   Date: 2020-10-20
+
+   Description:
+   Used by the CfgSentences Browser GUI. Handles favorites such as filling the list, adding or removing favorites.
+
+   Parameter(s):
+   0: STRING - Mode, can be empty for deleting or adding (automatically handles) or "fill" to fill the favorites list
+
+   Returns:
+   BOOLEAN: true
+```
 ## ENH_fnc_CFGS_onLoad
-```N/A```
+```
+   Author: R3vo
+
+   Date: 2020-10-20
+
+   Description:
+   Used by the CfgSentences Browser GUI. Init.
+
+   Parameter(s):
+   0: DISPLAY
+
+   Returns:
+   BOOLEAN: True
+```
 ## ENH_fnc_CFGS_playOrCopy
-```N/A```
+```
+   Author: R3vo
+
+   Date: 2020-10-20
+
+   Description:
+   Used by the CfgSentences Browser GUI. Used to either play the selected sentece or copy it to clipboard
+
+   Parameter(s):
+   0: STRING - Mode, "play" to play the sentence, anything else to copy it
+
+   Returns:
+   BOOLEAN: true
+```
 ## ENH_fnc_checkShortCutsDuplicates
 ```
    Author: R3vo
@@ -607,93 +715,18 @@ ___
 			1: BOOLEAN - True if no duplicates in menu strip
 
 ```
-## ENH_fnc_credits_onLoad
-```
-	Author: Revo
-
-	Description:
-	Used by ENH_Credits. Called onLoad event.
-
-	Parameter(s):
-	-
-
-	Returns:
-	BOOLEAN: true
-```
-## ENH_fnc_DebugOptions
+## ENH_fnc_debugOptions
 ```
    Author: Revo
 
    Description:
-   Checks Eden preferences and enables certain features accordingly.
+   Checks Eden preferences and enables features accordingly.
 
    Parameter(s):
    -
 
    Returns:
-   BOOLEAN: true / false
-```
-## ENH_fnc_debugOptions_onAttributeLoad
-```
-   Author: R3vo
-
-   Date: 2019-07-15
-
-   Description:
-   Used by the debug options attribute. Call when attribute is loaded.
-
-   Parameter(s):
-   0: CONTROL - Controls group
-
-   Returns:
-   BOOLEAN: true
-```
-## ENH_fnc_debugOptions_onAttributeSave
-```
-   Author: R3vo
-
-   Date: 2019-07-15
-
-   Description:
-   Used by the debug options attribute. Called when attribute is saved.
-
-   Parameter(s):
-   0: CONTROL - Controls group
-
-   Returns:
-   BOOLEAN: true
-```
-## ENH_fnc_debugOptions_onButtonDown
-```
-   Author: R3vo
-
-   Date: 2019-07-15
-
-   Description:
-   Used by the debug options attribute. Called when reset button is clicked.
-
-   Parameter(s):
-   0: CONTROL - Button control
-
-   Returns:
-   BOOLEAN: true
-```
-## ENH_fnc_debugOptions_onLBSelChanged
-```
-   Author: R3vo
-
-   Date: 2020-02-04
-
-   Description:
-   Used by the debug options attribute. Enables or disables options.
-
-   Parameter(s):
-   0: ARRAY
-	0: CONTROL - Listbox control
-	1: NUMBER - Selected index
-
-   Returns:
-   BOOLEAN: true
+   -
 ```
 ## ENH_fnc_deleteCrew
 ```
@@ -767,6 +800,21 @@ ___
    Returns:
    BOOLEAN: true
 ```
+## ENH_fnc_dynamicViewDistance
+```
+   Author: R3vo
+
+   Date: 2020-11-02
+
+   Description:
+   Changes view distance and object view distance according to camera hight.
+
+   Parameter(s):
+   -
+
+   Returns:
+   -
+```
 ## ENH_fnc_EH_onMissionLoad
 ```
    Author: R3vo
@@ -780,7 +828,7 @@ ___
    -
 
    Returns:
-   BOOLEAN: true
+   -
 ```
 ## ENH_fnc_EH_onMissionNew
 ```
@@ -795,7 +843,7 @@ ___
    -
 
    Returns:
-   BOOLEAN: true
+   -
 ```
 ## ENH_fnc_EH_onMissionPreview
 ```
@@ -810,7 +858,7 @@ ___
    -
 
    Returns:
-   BOOLEAN: true
+   -
 ```
 ## ENH_fnc_EH_onMissionPreviewEnd
 ```
@@ -825,7 +873,7 @@ ___
    -
 
    Returns:
-   BOOLEAN: true
+   -
 ```
 ## ENH_fnc_EH_onSelectionChange
 ```
@@ -840,7 +888,7 @@ ___
    -
 
    Returns:
-   BOOLEAN: true
+   -
 ```
 ## ENH_fnc_EH_onTerrainNew
 ```
@@ -855,7 +903,7 @@ ___
    -
 
    Returns:
-   BOOLEAN: true
+   -
 ```
 ## ENH_fnc_establishingShot_onAttributeLoad
 ```
@@ -903,6 +951,51 @@ ___
    Returns:
    BOOLEAN: true
 ```
+## ENH_fnc_exportAttributesToWiki
+```
+   Author: R3vo
+
+   Date: 2020-10-20
+
+   Description:
+   Exports attribute to GitHub wiki in markdown format. Copies result to clipboard.
+
+   Parameter(s):
+   0: BOOLEAN - True for entity attributes, false for mission attributes
+
+   Returns:
+   BOOLEAN: true
+```
+## ENH_fnc_exportContextMenuToWiki
+```
+   Author: R3vo
+
+   Date: 2020-10-15
+
+   Description:
+   Exports all ENH and ENHO context menu actions in markdown format for the Github 3den Enhanced wiki to the clipboard.
+
+   Parameter(s):
+   -
+
+   Returns:
+   BOOLEAN: true
+```
+## ENH_fnc_exportFunctionsToWiki
+```
+   Author: R3vo
+
+   Date: 2020-10-15
+
+   Description:
+   Exports all ENH and ENHO functions in markdown format for the Github 3den Enhanced wiki wiki to the clipboard.
+
+   Parameter(s):
+   -
+
+   Returns:
+   BOOLEAN: true
+```
 ## ENH_fnc_exportLoadout
 ```
 	Author: Revo
@@ -915,6 +1008,21 @@ ___
 
 	Returns:
 	BOOLEAN: true / false
+```
+## ENH_fnc_exportMenuStripToWiki
+```
+   Author: R3vo
+
+   Date: 2020-10-15
+
+   Description:
+   Exports all ENH and ENHO context menu actions in markdown format for the Github 3den Enhanced wiki to the clipboard. Supports two levels.
+
+   Parameter(s):
+   -
+
+   Returns:
+   BOOLEAN: true
 ```
 ## ENH_fnc_exportWithLB
 ```
@@ -980,37 +1088,6 @@ ___
 
    Returns:
    BOOLEAN: true
-```
-## ENH_fnc_featureType_onAttributeLoad
-```
-   Author: R3vo
-
-   Date: 2019-07-15
-
-   Description:
-   Used by the feature type attribute. Call when attribute is loaded.
-
-   Parameter(s):
-   0: CONTROL - Controls group
-   1: NUMBER - Value, selected index	
-
-   Returns:
-   BOOLEAN: true
-```
-## ENH_fnc_featureType_onAttributeSave
-```
-   Author: R3vo
-
-   Date: 2019-07-15
-
-   Description:
-   Used by the feature type attribute. Call when attribute is saved.
-
-   Parameter(s):
-   0: CONTROL - Controls group
-
-   Returns:
-   NUMBER: Attribute value
 ```
 ## ENH_fnc_firstPerson
 ```
@@ -1094,7 +1171,21 @@ ___
    ARRAY: Array containing arrays in format [_configStr,_addon,_tag,_category,_fncShort,_fncLong,_path,_preInit,_preStart,_postInit,_recompile,_logo]
 ```
 ## ENH_fnc_functionsViewer_incrementKey
-```N/A```
+```
+   Author: R3vo
+
+   Date: 2020-11-04
+
+   Description:
+   Updates Functions Viewer key controls according to found keys.
+
+   Parameter(s):
+   0: CONTROL - Button
+   1: NUMBER - Increment
+
+   Returns:
+   BOOLEAN: true
+```
 ## ENH_fnc_functionsViewer_onLoad
 ```
    Author: Revo
@@ -1136,7 +1227,20 @@ ___
    BOOLEAN: true / false
 ```
 ## ENH_fnc_functionsViewer_searchkey
-```N/A```
+```
+   Author: R3vo
+
+   Date: 2020-11-04
+
+   Description:
+   Searches code in Functions Viewer for specific key word.
+
+   Parameter(s):
+   0: CONTROL - Search
+
+   Returns:
+   BOOLEAN: true
+```
 ## ENH_fnc_garrison_garrison
 ```
    Author: R3vo
@@ -1240,68 +1344,6 @@ ___
 
    Returns:
    BOOLEAN: true if it has storage, false if not
-```
-## ENH_fnc_hideTerrainObjects_onAttributeLoad
-```
-   Author: R3vo
-
-   Date: 2019-07-15
-
-   Description:
-   Used by the hide terrain objects attribute. Call when attribute is loaded.
-
-   Parameter(s):
-   0: CONTROL - Controls group
-
-   Returns:
-   BOOLEAN: true
-```
-## ENH_fnc_hideTerrainObjects_onAttributeSave
-```
-   Author: R3vo
-
-   Date: 2019-07-15
-
-   Description:
-   Used by the hide terrain objects attribute. Called when attribute is saved.
-
-   Parameter(s):
-   0: CONTROL - Controls group
-
-   Returns:
-   ARRAY: Attribute value
-```
-## ENH_fnc_hideTerrainObjects_onButtonDown
-```
-   Author: R3vo
-
-   Date: 2019-07-15
-
-   Description:
-   Used by the hide terrain objects attribute. Called when reset button is clicked.
-
-   Parameter(s):
-   0: CONTROL - Button control
-
-   Returns:
-   BOOLEAN: true
-```
-## ENH_fnc_hideTerrainObjects_onLBSelChanged
-```
-   Author: R3vo
-
-   Date: 2020-02-04
-
-   Description:
-   Used by the hide terrain objects attribute. Enables or disables options.
-
-   Parameter(s):
-   0: ARRAY
-	0: CONTROL - Listbox control
-	1: NUMBER - Selected index
-
-   Returns:
-   BOOLEAN: true
 ```
 ## ENH_fnc_holdAction_onAttributeLoad
 ```
@@ -1840,14 +1882,6 @@ ___
    Returns:
    BOOLEAN: true / false
 ```
-## ENH_fnc_magazinesTurret_defaultValue
-```N/A```
-## ENH_fnc_magazineTurrets_onAttributeLoad
-```N/A```
-## ENH_fnc_magazineTurrets_onAttributeSave
-```N/A```
-## ENH_fnc_magazineTurrets_onButtonDown
-```N/A```
 ## ENH_fnc_mapIndicators_onAttributeLoad
 ```
    Author: R3vo
@@ -2459,37 +2493,6 @@ ___
    Returns:
    NUMBER: Attribute value
 ```
-## ENH_fnc_terrainDetail_onAttributeLoad
-```
-   Author: R3vo
-
-   Date: 2019-07-15
-
-   Description:
-   Used by the terrain detail attribute. Called when attribute is loaded.
-
-   Parameter(s):
-   0: CONTROL - Controls group
-   1: ARRAY - Attribute lnbValue
-
-   Returns:
-   BOOLEAN: true
-```
-## ENH_fnc_terrainDetail_onAttributeSave
-```
-   Author: R3vo
-
-   Date: 2019-07-15
-
-   Description:
-   Used by the terrain detail attribute. Call when attribute is saved.
-
-   Parameter(s):
-   0: CONTROL - Controls group
-
-   Returns:
-   NUMBER: Attribute value
-```
 ## ENH_fnc_textureFinder_exportTexturePath
 ```
 	Author: Revo
@@ -2854,21 +2857,6 @@ ___
 
    Parameter(s):
    0: CONTROL - Button control
-
-   Returns:
-   BOOLEAN: true
-```
-## ENHO_fnc_removeItemsFromMenu
-```
-   Author: R3vo
-
-   Date: 2020-07-03
-
-   Description:
-   Loops through all menu strip entries and checks if they are blacklisted. If true it removes the entry. It is executed everytime the editor is started.
-
-   Parameter(s):
-   -
 
    Returns:
    BOOLEAN: true
