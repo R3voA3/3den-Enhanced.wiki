@@ -1,4 +1,4 @@
-_**Number of added entries: 190**_
+_**Number of added entries: 171**_
 ___
 
 
@@ -16,7 +16,7 @@ ___
   0: STRING - Action to be taken
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_3DENCam_get3DENCameraParameters
 ```
@@ -31,7 +31,7 @@ ___
   0: CONTROL - Control to get parent display
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_3DENCam_onKillFocus
 ```
@@ -46,7 +46,7 @@ ___
   0: CONTROL - TextBox control
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_3DENCam_onSetFocus
 ```
@@ -61,7 +61,7 @@ ___
   0: CONTROL - TextBox control
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_3DENCam_saveList
 ```
@@ -76,7 +76,7 @@ ___
   0: CONTROL - ListBox control
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_3DENCam_set3DENCameraParameters
 ```
@@ -92,7 +92,7 @@ ___
   1: NUMBER - Selected index
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_3DENCam_updateList
 ```
@@ -107,7 +107,7 @@ ___
   0: DISPLAY or CONTROL - Display or control to get parent display
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_3DENCollapseAssetBrowser
 ```
@@ -150,10 +150,12 @@ ___
   Exports classname of selected song and copies it to the clipboard.
 
   Parameter(s):
-  -
+  0: CONTROL - ListNBox
+  1: NUMBER - Pressed key
+  3: BOOLEAN - CTRL pressed
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_3DENRadio_handlePlaylist
 ```
@@ -163,18 +165,11 @@ ___
   Handles the playlist of 3DENRadio GUI.
 
   Parameter(s):
-  0: STRING - Action to be taken, can be:
-    "EXPORT"
-    "IMPORT"
-    "UPDATE"
-    "SAVE"
-    "ADDSONG"
-    "REMOVESONG"
-    "CLEAR"
-  1: NUMBER - (Optional, default -1) - Key code used by some functionalities
+  0: CONTROL - ListNBox
+  1: NUMBER - Key
 
   Returns:
-  BOOLEAN: true
+  -
  ```
 ## ENH_fnc_3DENRadio_onLoad
 ```
@@ -184,51 +179,12 @@ ___
   Initialises the 3den Radio GUI.
 
   Parameter(s):
-  -
+  0: DISPLAY - 3DEN Radio
 
   Returns:
-  BOOLEAN: true
-```
-## ENH_fnc_3DENRadio_onUnload
-```
-  Author: Revo
-
-  Description:
-  Saves the playlist, settings and closes the radio menu.
-
-  Parameter(s):
   -
-
-  Returns:
-  BOOLEAN: true
 ```
-## ENH_fnc_3DENRadio_playMusic
-```
-  Author: Revo
-
-  Description:
-  Plays the selected song from one of the listboxes and updates the current song control.
-
-  Parameter(s):
-  -
-
-  Returns:
-  BOOLEAN: true
-```
-## ENH_fnc_3DENRadio_searchList
-```
-  Author: Revo
-
-  Description:
-  Used to filter/search the song list of 3den Radio.
-
-  Parameter(s):
-  -
-
-  Returns:
-  BOOLEAN: true
-```
-## ENH_fnc_3DENRadio_selectNewSong
+## ENH_fnc_3DENRadio_playNewSong
 ```
   Author: R3vo
 
@@ -238,23 +194,38 @@ ___
   Used by ENH_3DENRadio GUI. Selects and plays a new song from playlist.
 
   Parameter(s):
-  -
+  0: ARRAY OR BOOLEAN - Boolean -> Random song is selected, ARRAY -> [_songName,_songClass,_songDuration]
 
   Returns:
-  BOOLEAN: true
+  BOOLEAN: True, or false if failed
 ```
-## ENH_fnc_3DENRadio_sortBy
+## ENH_fnc_3DENRadio_searchList
 ```
   Author: Revo
 
   Description:
-  Sorts the song list listbox according to input.
+  Used to filter/search the song list of 3den Radio.
 
   Parameter(s):
-  STRING: _sortBy - "TITLE","DURATION","THEME"
+  0: DISPLAY - 3DEN Radio
 
   Returns:
-  BOOLEAN: true
+  -
+```
+## ENH_fnc_3DENRadio_timelineControl
+```
+  Author: R3vo
+
+  Date: 2020-11-26
+
+  Description:
+  Updates the timeline control of 3DEN Radio.
+
+  Parameter(s):
+  0: DISPLAY - 3DEN Radio
+
+  Returns:
+  -
 ```
 ## ENH_fnc_3DENRadio_toggleRadio
 ```
@@ -264,10 +235,10 @@ ___
   Enable or disables the radio and updates other controls accordingly.
 
   Parameter(s):
-  STRING: _input - "BUTTON", "ONLOAD"
+  BOOLEAN: True if called from Eden Event Handler, false if called from within GUI. Default: true
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_actionCreator_export
 ```
@@ -280,7 +251,7 @@ ___
   -
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_actionCreator_onLoad
 ```
@@ -293,7 +264,7 @@ ___
   -
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_activeScripts
 ```
@@ -303,6 +274,21 @@ ___
 
   Description:
   Logs all active sqf, sqs and fms scripts to the .rpt file. Also logs all mission eventhandlers.
+
+  Parameter(s):
+  -
+
+  Returns:
+  -
+```
+## ENH_fnc_addCustomMenuStripEntries
+```
+  Author: R3vo
+
+  Date: 2020-11-21
+
+  Description:
+  Adds custom menu strip entries created with the GUI. Is executed onTerrainNew.
 
   Parameter(s):
   -
@@ -324,7 +310,7 @@ ___
   1: ARRAY - Attribute value
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_airdrop_onAttributeSave
 ```
@@ -341,34 +327,25 @@ ___
   Returns:
   ARRAY: Attribute value
 ```
-## ENH_fnc_airdrop_onButtonDown
+## ENH_fnc_all3DENSelected
 ```
   Author: R3vo
 
-  Date: 2019-07-15
-
-  Description:
-  Used by the airdrop attribute. Called when reset button is clicked.
-
-  Parameter(s):
-  0: CONTROL - Button control
-
-  Returns:
-  BOOLEAN: true
-```
-## ENH_fnc_all3DENSelected
-```
-  Author: Revo
+  Date: 2020-12-03
 
   Description:
   Puts all selected Eden entities into one array for easy access.
 
   Parameter(s):
-  0: ARRAY - Array of strings. Entities types to return. For possible values see https://community.bistudio.com/wiki/get3DENSelected
-  Default [""]
+  0: ARRAY - Array of strings. Entity types to return. For possible values see https://community.bistudio.com/wiki/get3DENSelected
+    Default: ["Object","Group","Trigger","Logic","Waypoint","Marker"]
 
   Returns:
   ARRAY - List of selected entities
+
+  Example(s):
+  [] call ENH_fnc_all3DENSelected; //Returns all selected entities no matter what type
+
 ```
 ## ENH_fnc_ambientAnimations_onAttributeLoad
 ```
@@ -384,7 +361,7 @@ ___
   1: ARRAY - Attribute value
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_ambientAnimations_onAttributeSave
 ```
@@ -401,21 +378,6 @@ ___
   Returns:
   ARRAY: Attribute value
 ```
-## ENH_fnc_ambientAnimations_onButtonDown
-```
-  Author: R3vo
-
-  Date: 2019-07-15
-
-  Description:
-  Used by the ambient animations attribute. Called when reset button is clicked.
-
-  Parameter(s):
-  0: CONTROL - Button control
-
-  Returns:
-  BOOLEAN: true
-```
 ## ENH_fnc_ambientFlyby_onAttributeLoad
 ```
   Author: R3vo
@@ -430,7 +392,7 @@ ___
   1: ARRAY - Attribute value
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_ambientFlyby_onAttributeSave
 ```
@@ -447,21 +409,6 @@ ___
   Returns:
   ARRAY: Attribute value
 ```
-## ENH_fnc_ambientFlyby_onButtonDown
-```
-  Author: R3vo
-
-  Date: 2019-07-15
-
-  Description:
-  Used by the ambient flyby attribute. Called when reset button is clicked.
-
-  Parameter(s):
-  0: CONTROL - Button control
-
-  Returns:
-  BOOLEAN: true
-```
 ## ENH_fnc_batchReplace
 ```
   Author: Revo
@@ -473,7 +420,7 @@ ___
   -
 
   Returns:
-  BOOLEAN:  true / false
+  -
 ```
 ## ENH_fnc_batchReplace_createDisplay
 ```
@@ -488,7 +435,7 @@ ___
   0: DISPLAY - Display
 
   Returns:
-  BOOLEAN: true / false
+  -
 ```
 ## ENH_fnc_briefingEditor_addTAG
 ```
@@ -503,7 +450,7 @@ ___
   0: CONTROL - Button control
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_briefingEditor_createTemplate
 ```
@@ -518,7 +465,7 @@ ___
   0: CONTROL - Controlb button
 
   Returns:
-  BOOLEAN: true / false
+  -
 ```
 ## ENH_fnc_briefingEditor_export
 ```
@@ -574,7 +521,7 @@ ___
   0: DISPLAY - ENH_BriefingEditor
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_briefingEditor_onUnload
 ```
@@ -589,7 +536,7 @@ ___
   0: DISPLAy - ENH_BriefingEditor
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_CFGS_changeFilter
 ```
@@ -605,7 +552,7 @@ ___
   1: NUMBER - Index
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_CFGS_changePage
 ```
@@ -621,7 +568,7 @@ ___
   1: NUMBER - Index
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_CFGS_getCfgSentences
 ```
@@ -636,7 +583,7 @@ ___
   0: STRING - Filter, can be ALL or anything else
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_CFGS_getSentenceDataFromConfig
 ```
@@ -666,7 +613,7 @@ ___
   0: STRING - Mode, can be empty for deleting or adding (automatically handles) or "fill" to fill the favorites list
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_CFGS_onLoad
 ```
@@ -696,7 +643,7 @@ ___
   0: STRING - Mode, "play" to play the sentence, anything else to copy it
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_checkShortCutsDuplicates
 ```
@@ -711,8 +658,9 @@ ___
   -
 
   Returns:
-  ARRAY:  0: BOOLEAN - True if no duplicates in context menu
-      1: BOOLEAN - True if no duplicates in menu strip
+  ARRAY:
+    0: BOOLEAN - True if no duplicates in context menu
+    1: BOOLEAN - True if no duplicates in menu strip
 
 ```
 ## ENH_fnc_debugOptions
@@ -768,7 +716,7 @@ ___
   1: ARRAY - Attribute value
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_dynamicSkill_onAttributeSave
 ```
@@ -784,21 +732,6 @@ ___
 
   Returns:
   ARRAY: Attribute value
-```
-## ENH_fnc_dynamicSkill_onButtonDown
-```
-  Author: R3vo
-
-  Date: 2019-07-15
-
-  Description:
-  Used by the dynamic skill attribute. Called when reset button is clicked.
-
-  Parameter(s):
-  0: CONTROL - Button control
-
-  Returns:
-  BOOLEAN: true
 ```
 ## ENH_fnc_dynamicViewDistance
 ```
@@ -919,7 +852,7 @@ ___
   1: ARRAY - Attribute value
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_establishingShot_onAttributeSave
 ```
@@ -936,22 +869,7 @@ ___
   Returns:
   ARRAY: Attribute value
 ```
-## ENH_fnc_establishingShot_onButtonDown
-```
-  Author: R3vo
-
-  Date: 2019-07-15
-
-  Description:
-  Used by the establishing shot attribute. Called when reset button is clicked.
-
-  Parameter(s):
-  0: CONTROL - Button control
-
-  Returns:
-  BOOLEAN: true
-```
-## ENH_fnc_exportAttributesToWiki
+## ENH_fnc_exportAttributesToGitHub
 ```
   Author: R3vo
 
@@ -966,7 +884,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_exportContextMenuToWiki
+## ENH_fnc_exportContextMenuToGitHub
 ```
   Author: R3vo
 
@@ -981,7 +899,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_exportFunctionsToWiki
+## ENH_fnc_exportFunctionsToGitHub
 ```
   Author: R3vo
 
@@ -996,6 +914,26 @@ ___
   Returns:
   BOOLEAN: true
 ```
+## ENH_fnc_exportGUIDefines
+```
+  Author: R3vo
+
+  Date: 2020-11-24
+
+  Description:
+  Exports all commonly used GUI defines using either the class keyword or import keyword. Furthermore, the kind of classes to export can also be defined.
+  The function will also include commonly used files like control styles and types and will also add links to the documentation.
+
+  Parameter(s):
+  0: STRING - Used keyword, can be "mod" for config or "mission" for missionConfig (Default: "mission")
+  1: STRING - Which classes should be exported (Default: "")
+    ""        - all GUI base classes, including more exotic ones and Eden Editor ones
+    "3DEN"    - Eden Editor base classes like ctrlStatic or ctrlStaticPicture
+    "classic" - classic base classes like RscText or RscPicture
+
+  Returns:
+  STRING: Returns generated text on success otherwise "" and error message with expected input
+```
 ## ENH_fnc_exportLoadout
 ```
   Author: Revo
@@ -1009,7 +947,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_exportMenuStripToWiki
+## ENH_fnc_exportMenuStripToGitHub
 ```
   Author: R3vo
 
@@ -1057,7 +995,7 @@ ___
   1: NUMBER - Checkbox state
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_extraction_onLoad
 ```
@@ -1072,7 +1010,7 @@ ___
   0: DISPLAY - ENH_Extraction GUI
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_extraction_setup
 ```
@@ -1087,22 +1025,7 @@ ___
   -
 
   Returns:
-  BOOLEAN: true
-```
-## ENH_fnc_firstPerson
-```
-  Author: R3vo
-
-  Date: 2020-01-18
-
-  Description:
-  Moves 3DEN camera to eye position of selected object.
-
-  Parameter(s):
   -
-
-  Returns:
-  BOOLEAN: true
 ```
 ## ENH_fnc_floatToTime
 ```
@@ -1142,7 +1065,7 @@ ___
   Used by ENH_FunctionsViewer GUI. Fill the tree view control.
 
   Parameter(s):
-  -
+  0: CONTROL - Any control used to get the display
 
   Returns:
   -
@@ -1203,7 +1126,7 @@ ___
   1: ARRAY - Path
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_functionsViewer_recompileSelected
 ```
@@ -1233,6 +1156,21 @@ ___
   Returns:
   BOOLEAN: true
 ```
+## ENH_fnc_functionsViewer_togglePanel
+```
+  Author: R3vo
+
+  Date: 2020-11-15
+
+  Description:
+  Toggles the side panel of the ENH_FunctionsViewer GUI.
+
+  Parameter(s):
+  0: CONTROL: Collapse Button
+
+  Returns:
+  -
+```
 ## ENH_fnc_garrison_garrison
 ```
   Author: R3vo
@@ -1246,7 +1184,7 @@ ___
   CONTROL: Button control
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_garrison_onLoad
 ```
@@ -1261,7 +1199,7 @@ ___
   0: DISPLAY - Display
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_generateSteamMissionDescription
 ```
@@ -1290,7 +1228,7 @@ ___
   1: ARRAY - Attribute value
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_groupMarker_onAttributeSave
 ```
@@ -1306,21 +1244,6 @@ ___
 
   Returns:
   ARRAY: Attribute value
-```
-## ENH_fnc_groupMarker_onButtonDown
-```
-  Author: R3vo
-
-  Date: 2019-07-15
-
-  Description:
-  Used by the group marker attribute. Called when reset button is clicked.
-
-  Parameter(s):
-  0: CONTROL - Button control
-
-  Returns:
-  BOOLEAN: true
 ```
 ## ENH_fnc_hasStorage
 ```
@@ -1351,7 +1274,7 @@ ___
   1: ARRAY - Attribute value
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_holdAction_onAttributeSave
 ```
@@ -1367,21 +1290,6 @@ ___
 
   Returns:
   ARRAY: Attribute value
-```
-## ENH_fnc_holdAction_onButtonDown
-```
-  Author: R3vo
-
-  Date: 2019-07-15
-
-  Description:
-  Used by the hold action attribute. Called when reset button is clicked.
-
-  Parameter(s):
-  0: CONTROL - Button control
-
-  Returns:
-  BOOLEAN: true
 ```
 ## ENH_fnc_IM_addItem
 ```
@@ -1728,7 +1636,7 @@ ___
   1: STRING - Debriefing config name
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_introText_onAttributeLoad
 ```
@@ -1744,7 +1652,7 @@ ___
   1: ARRAY - Attribute value
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_introText_onAttributeSave
 ```
@@ -1760,21 +1668,6 @@ ___
 
   Returns:
   ARRAY: Attribute value
-```
-## ENH_fnc_introText_onButtonDown
-```
-  Author: R3vo
-
-  Date: 2019-07-15
-
-  Description:
-  Used by the intro text attribute. Called when reset button is clicked.
-
-  Parameter(s):
-  0: CONTROL - Button control
-
-  Returns:
-  BOOLEAN: true
 ```
 ## ENH_fnc_loadoutTool
 ```
@@ -1802,104 +1695,28 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_log3DENIDs
-```
-  Author: Revo
-
-  Description:
-  Logs 3DEN IDs of selected objects to clipboard
-
-  Parameter(s):
-  -
-
-  Returns:
-  BOOLEAN: true
-```
-## ENH_fnc_logClassesString
+## ENH_fnc_log
 ```
   Author: R3vo
 
-  Date: 2019-08-26
+  Date: 2020-12-03
 
   Description:
-  Logs unique classes of selected eden entities to clipboard. Class names are strings "className".
+  Logs data to clipboard.
 
   Parameter(s):
-  -
+  0: STRING - Action to be taken. Can be:
+    "IDS":        Logs Eden Editor IDs of selected objects to clipboard
+    "CLASSES":    Logs classes of selected objects to clipboard
+    "FACTIONS":   Logs factions of selected objects to clipboard
+    "GRIDPOS":    Logs grid positions of selected objects to clipboard
+    "2D":         Logs positions in 2D format of selected objects to clipboard
+    "3D":         Logs positions in 3D format of selected objects to clipboard
+    "VARNAMES":   Logs variable neames of selected objects to clipboard
+    "OBJECTINFO": Collects various information about selected objects and opens Display3DENCopy
 
   Returns:
-  BOOLEAN: true
-```
-## ENH_fnc_logFactions
-```
-  Author: R3vo
-
-  Date: 2019-08-20
-
-  Description:
-  Logs faction class names of selected objects to clipboard.
-
-  Parameter(s):
-  -
-
-  Returns:
-  BOOLEAN: true
-```
-## ENH_fnc_logGridPosition
-```
-  Author: R3vo
-
-  Date: 2019-08-20
-
-  Description:
-  Logs grid positions to clipboard.
-
-  Parameter(s):
-  -
-
-  Returns:
-  BOOLEAN: true
-```
-## ENH_fnc_logObjectInfo
-```
-  Author: R3vo
-
-  Date: 2019-08-20
-
-  Description:
-  Collects various information about the selected objects and creates display3denCopy from which they can be copied to the clipboard.
-
-  Parameter(s):
-  -
-
-  Returns:
-  BOOLEAN: true
-```
-## ENH_fnc_logPositions2D
-```
-  Author: Revo
-
-  Description:
-  Logs position 2D of all selected entities and copies them to the clipboard. Array is shuffled.
-
-  Parameter(s):
-  -
-
-  Returns:
-  BOOLEAN: true / false
-```
-## ENH_fnc_logPositions3D
-```
-  Author: Revo
-
-  Description:
-  Logs position 3D of all selected entities and copies them to the clipboard. Array is shuffled.
-
-  Parameter(s):
-  -
-
-  Returns:
-  BOOLEAN: true / false
+  BOOLEAN: true or false
 ```
 ## ENH_fnc_mapIndicators_onAttributeLoad
 ```
@@ -1915,7 +1732,7 @@ ___
   1: ARRAY - Array with booleans, attribute value
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_mapIndicators_onAttributeSave
 ```
@@ -1959,7 +1776,7 @@ ___
   1: ARRAY - Array with booleans, attribute value
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_missionEndingCasualties_onAttributeSave
 ```
@@ -1976,21 +1793,6 @@ ___
   Returns:
   ARRAY: Attribute value
 ```
-## ENH_fnc_missionEndingCasualties_onButtonDown
-```
-  Author: R3vo
-
-  Date: 2019-07-15
-
-  Description:
-  Used by the mission ending casualties attribute. Called when reset button is clicked.
-
-  Parameter(s):
-  0: CONTROL - Button control
-
-  Returns:
-  BOOLEAN: true
-```
 ## ENH_fnc_moduleInformation_onLoad
 ```
   Author: Revo
@@ -1999,10 +1801,10 @@ ___
   Used by the ENH_ModuleInformation GUI. Called onLoad.
 
   Parameter(s):
-  -
+  0: DISPLAY - Module Information GUI
 
   Returns:
-  BOOLEAN: true
+  BOOLEAN: True on success, false when failed
 ```
 ## ENH_fnc_nameObjects_name
 ```
@@ -2015,7 +1817,7 @@ ___
   -
 
   Returns:
-  BOOLEAN: true / false
+  -
 ```
 ## ENH_fnc_nameObjects_onLoad
 ```
@@ -2030,7 +1832,7 @@ ___
   0: DISPLAY
 
   Returns:
-  BOOLEAN: true
+  BOOLEAN: true, false if executed outside of Eden Editor
 ```
 ## ENH_fnc_placementTools_centralAngle
 ```
@@ -2202,22 +2004,6 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_rpt_load
-```
-   Author: R3vo
-
-   Date: 2020-11-08
-
-   Description:
-   Used by the ENH_RPT GUI. Used to load all RPT entries. Needs other mod
-
-   Parameter(s):
-   0: DISPLAY - ENH_RPT
-   1: STRING - Mode, can be "onLoad" and "reload"
-
-   Returns:
-   -
-```
 ## ENH_fnc_scenarioAttributesManager_applyAttribute
 ```
   Author: R3vo
@@ -2375,7 +2161,7 @@ ___
   -
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_setOrientation
 ```
@@ -2406,7 +2192,7 @@ ___
   1: ARRAY - Attribute value
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_SPR_onAttributeSave
 ```
@@ -2423,21 +2209,6 @@ ___
   Returns:
   ARRAY: Attribute value
 ```
-## ENH_fnc_SPR_onButtonDown
-```
-  Author: R3vo
-
-  Date: 2019-07-15
-
-  Description:
-  Used by the SPR attribute. Called when reset button is clicked.
-
-  Parameter(s):
-  0: CONTROL - Button control
-
-  Returns:
-  BOOLEAN: true
-```
 ## ENH_fnc_statusbar_entityCounter
 ```
   Author: Revo
@@ -2449,7 +2220,7 @@ ___
   0: STRING - Mode, can be INIT to show/hide controls or RUN to simply update the controls. Default: RUN
 
   Returns:
-  BOOLEAN: true / false
+  -
 ```
 ## ENH_fnc_switchTime
 ```
@@ -2475,9 +2246,9 @@ ___
   -
 
   Returns:
-  BOOLEAN: true / false
+  -
 ```
-## ENH_fnc_textureFinder_fillTextureLB
+## ENH_fnc_textureFinder_fillList
 ```
   Author: Revo
 
@@ -2488,7 +2259,7 @@ ___
   -
 
   Returns:
-  BOOLEAN: true / false
+  -
 ```
 ## ENH_fnc_textureFinder_findTextures
 ```
@@ -2501,40 +2272,9 @@ ___
   -
 
   Returns:
-  BOOLEAN: true / false
+  -
 ```
-## ENH_fnc_textureFinder_search
-```
-  Author: R3vo
-
-  Date: 2020-01-21
-
-  Description:
-  Used to search listBox of Texture Viewer.
-
-  Parameter(s):
-  0: CONTROL - Button control
-
-  Returns:
-  BOOLEAN: true
-```
-## ENH_fnc_textureFinder_showTexture
-```
-  Author: R3vo
-
-  Date: 2020-01-24
-
-  Description:
-  Shows selected texture.
-
-  Parameter(s):
-  0: CONTROL - ListBox
-  1: NUMBER - Selected index
-
-  Returns:
-  BOOLEAN: true
-```
-## ENH_fnc_textureFinder_updateProgressbar
+## ENH_fnc_textureFinder_progressText
 ```
   Author: Revo
 
@@ -2545,7 +2285,7 @@ ___
   -
 
   Returns:
-  BOOLEAN: true / false
+  -
 ```
 ## ENH_fnc_timeMultiplier_onAttributeLoad
 ```
@@ -2561,7 +2301,7 @@ ___
   1: NUMBER - Attribute value
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_timeMultiplier_onAttributeSave
 ```
@@ -2707,7 +2447,7 @@ ___
   0: DISPLAY - ENH_VariableViewer GUI. Used to fill the listNBox with data.
 
   Returns:
-  BOOLEAN: true
+  -
 ```
 ## ENH_fnc_variableViewer_getNamespace
 ```
