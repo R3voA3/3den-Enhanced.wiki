@@ -16,5 +16,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/ENH_Github_Wiki_Logo.png">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/ENH_Github_Wiki_Logo.png">
 </p>
