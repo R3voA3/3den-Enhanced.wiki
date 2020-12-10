@@ -1,1 +1,0 @@
-# [Translation Progress](https://github.com/R3voA3/3den-Enhanced/issues/86#issue-591961839 )
