@@ -35,7 +35,7 @@ This GUI can be used to save scenario attribute values into a template. This tem
 </p>
 
 # Description
-The Texture Viewer is a very useful tool if you are working on GUIs or other projects which you need some special icons or textures for. It scans through the complete config file and shows all used textures. Press CTRL+C to copy a path to your clipboard.
+WIP
 
 ***
 <p align="center">
@@ -110,6 +110,6 @@ WIP
 </p>
 
 # Description
-This is the Texture Finder. It scans the config file of Arma 3 for usable textures and images. You can use it to find textures and images which you can use in your mission or a mod. Just press CTRL+C to copy the path of the selected texture.
+The Texture Viewer is a very useful tool if you are working on GUIs or other projects which you need some special icons or textures for. It scans through the complete config file and shows all used textures. Press CTRL+C to copy path of the selected item to your clipboard.
 
 ***
