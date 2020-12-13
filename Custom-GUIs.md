@@ -3,7 +3,7 @@
 </p>
 
 # Description
-This is the Texture Viewer. It scans the config file of Arma 3 for usable textures and images. You can use it to find textures and images which you can use in your mission or a mod.
+The 3DEN Camera Positions GUI can be used to save points of interest for later reference.
 
 ***
 <p align="center">
@@ -11,7 +11,7 @@ This is the Texture Viewer. It scans the config file of Arma 3 for usable textur
 </p>
 
 # Description
-This is the Texture Viewer. It scans the config file of Arma 3 for usable textures and images. You can use it to find textures and images which you can use in your mission or a mod.
+3DEN Radio can be used to preview music tracks. Press CTRL + C to copy a class name of a music track while it is selected. Furthermore, music tracks can be added to the playlist in order to play them while editing. A track will be selected randomly from the playlist once the previously played one ends.
 
 ***
 <p align="center">
@@ -19,7 +19,7 @@ This is the Texture Viewer. It scans the config file of Arma 3 for usable textur
 </p>
 
 # Description
-This is the Texture Viewer. It scans the config file of Arma 3 for usable textures and images. You can use it to find textures and images which you can use in your mission or a mod.
+The CfgSentences Browser is an advanced tool. In case you want to add voice acting to your scenario you can use it to browse through CfgSentences and preview already existing dialogs. Pressing the copy button will export all relevant data needed for scripting to your clipboard.
 
 ***
 <p align="center">
@@ -27,7 +27,7 @@ This is the Texture Viewer. It scans the config file of Arma 3 for usable textur
 </p>
 
 # Description
-This is the Texture Viewer. It scans the config file of Arma 3 for usable textures and images. You can use it to find textures and images which you can use in your mission or a mod.
+This GUI can be used to save scenario attribute values into a template. This template can then be loaded very easily when you start working on a new scenario. You can also apply single attribute values.
 
 ***
 <p align="center">
@@ -35,7 +35,7 @@ This is the Texture Viewer. It scans the config file of Arma 3 for usable textur
 </p>
 
 # Description
-This is the Texture Viewer. It scans the config file of Arma 3 for usable textures and images. You can use it to find textures and images which you can use in your mission or a mod.
+The Texture Viewer is a very useful tool if you are working on GUIs or other projects which you need some special icons or textures for. It scans through the complete config file and shows all used textures. Press CTRL+C to copy a path to your clipboard.
 
 ***
 <p align="center">
@@ -43,7 +43,8 @@ This is the Texture Viewer. It scans the config file of Arma 3 for usable textur
 </p>
 
 # Description
-This is the Texture Viewer. It scans the config file of Arma 3 for usable textures and images. You can use it to find textures and images which you can use in your mission or a mod.
+This is probably one of the most anticipated tools by 3den Enhanced community. While the default inventory attribute of Eden Editor is very clumsy to use, this GUI makes editing vehicle and ammobox inventories a breeze. 
+Inventories can also be saved as templates to apply them easily the next time you need it.
 
 ***
 <p align="center">
@@ -51,7 +52,7 @@ This is the Texture Viewer. It scans the config file of Arma 3 for usable textur
 </p>
 
 # Description
-This is the Texture Viewer. It scans the config file of Arma 3 for usable textures and images. You can use it to find textures and images which you can use in your mission or a mod.
+This GUI allows beginners to quickly create an _addAction_. The content will be exported to the clipboard. For a documention of the command click the **?**.
 
 ***
 <p align="center">
@@ -59,7 +60,7 @@ This is the Texture Viewer. It scans the config file of Arma 3 for usable textur
 </p>
 
 # Description
-This is the Texture Viewer. It scans the config file of Arma 3 for usable textures and images. You can use it to find textures and images which you can use in your mission or a mod.
+Batch Replace allows you to quickly replace existing entities with the provided types. Want to quickly downgrade all T-80s to T-72s? Just select all T-80s and add the class name of the T-72 into the edit box and press _Replace_.
 
 ***
 <p align="center">
@@ -67,7 +68,7 @@ This is the Texture Viewer. It scans the config file of Arma 3 for usable textur
 </p>
 
 # Description
-This is the Texture Viewer. It scans the config file of Arma 3 for usable textures and images. You can use it to find textures and images which you can use in your mission or a mod.
+Always wanted to have a nicely formatted **briefing** or **task description**? Then the Briefing Editor is the tool for you. Just add the text and select the TAG you would like to add to the text. You can then copy the content to your clipboard, ready to be used with **createDiaryRecord** or put the raw text into the **briefing attribute** or **task description module**.
 
 ***
 <p align="center">
@@ -75,7 +76,8 @@ This is the Texture Viewer. It scans the config file of Arma 3 for usable textur
 </p>
 
 # Description
-This is the Texture Viewer. It scans the config file of Arma 3 for usable textures and images. You can use it to find textures and images which you can use in your mission or a mod.
+If you work on GUIs regularily, this will come in handy. Just select the classes you would like to export and the way yout want them to be exported.
+The function will also include some files which might be of interest to you. Output looks like
 
 ***
 <p align="center">
@@ -83,7 +85,7 @@ This is the Texture Viewer. It scans the config file of Arma 3 for usable textur
 </p>
 
 # Description
-This is the Texture Viewer. It scans the config file of Arma 3 for usable textures and images. You can use it to find textures and images which you can use in your mission or a mod.
+WIP
 
 ***
 <p align="center">
@@ -91,7 +93,8 @@ This is the Texture Viewer. It scans the config file of Arma 3 for usable textur
 </p>
 
 # Description
-This is the Texture Viewer. It scans the config file of Arma 3 for usable textures and images. You can use it to find textures and images which you can use in your mission or a mod.
+Name objects allows you to quickly name multiple objects. Just select all objects you want to name. Set a prefix and define the start index. The name will look like that:
+`PREFIX_INDEX`
 
 ***
 <p align="center">
@@ -99,15 +102,7 @@ This is the Texture Viewer. It scans the config file of Arma 3 for usable textur
 </p>
 
 # Description
-This is the Texture Viewer. It scans the config file of Arma 3 for usable textures and images. You can use it to find textures and images which you can use in your mission or a mod.
-
-***
-<p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/3denCameraPositions.jpg">
-</p>
-
-# Description
-This is the Texture Viewer. It scans the config file of Arma 3 for usable textures and images. You can use it to find textures and images which you can use in your mission or a mod.
+WIP
 
 ***
 <p align="center">
@@ -115,6 +110,6 @@ This is the Texture Viewer. It scans the config file of Arma 3 for usable textur
 </p>
 
 # Description
-This is the Texture Finder. It scans the config file of Arma 3 for usable textures and images. You can use it to find textures and images which you can use in your mission or a mod.
+This is the Texture Finder. It scans the config file of Arma 3 for usable textures and images. You can use it to find textures and images which you can use in your mission or a mod. Just press CTRL+C to copy the path of the selected texture.
 
 ***
