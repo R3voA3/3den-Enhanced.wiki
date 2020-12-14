@@ -35,7 +35,7 @@ This GUI can be used to save scenario attribute values into a template. This tem
 </p>
 
 # Description
-WIP
+This GUI can be used to find variables in various different namespaces. It is also available during scenario preview if the **Debug Option** is enabled.
 
 ***
 <p align="center">
@@ -85,7 +85,12 @@ The function will also include some files which might be of interest to you. Out
 </p>
 
 # Description
-WIP
+The Functions Viewer is an essential tool for everyone who does scripting. Compared to the vanilla Functions Viewer, the enhanced version comes with the following additional features:
+* Incremental search. Get immediate results while typing
+* You can view .hpp and .inc files which can be very useful to check the content "macro files"
+* The left panel can be collapsed to get a better view on the function
+* Line numbers are displayed
+* A button to quickly open the official documentation of supported functions
 
 ***
 <p align="center">
