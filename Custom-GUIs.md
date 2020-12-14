@@ -39,7 +39,7 @@ WIP
 
 ***
 <p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/vehicleInventoryEditor.jpg">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/vehicleInventoryManager.jpg">
 </p>
 
 # Description
