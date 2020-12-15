@@ -107,7 +107,21 @@ Name objects allows you to quickly name multiple objects. Just select all object
 </p>
 
 # Description
-WIP
+The Placement Tools allow you to precisely place all selected objects. The following functionalities are available:
+* Cicular Pattern
+    * It places all selected objects in a circle, even partial circle is possible
+* Line Pattern
+    * Places all selected objects in a line. The spacing can be changed on the fly
+* Grid Pattern
+    * Places all selected objects in a grid. Spaceing in X and Y direction can be defined as well as the number of columns. Number of rows is automatically set
+* Fill Area
+    * Will randomly place all selected objects in a rectangular area. Size A and B can be changed on the fly
+* Orientation
+    * Quickly orient objects (North, East, South, West, Reverse Direction, Randomize Direction)
+
+**The toolbar at the bottom of the UI will define the step size for each slider. If a step size of 0.0001 is selected, clicking on the left or right arrow of a slider will increment or decrement the value by 0.0001 m.**
+
+**By default, the center of every pattern is the center of your screen. To re-center click the button with the crosshair.**
 
 ***
 <p align="center">
