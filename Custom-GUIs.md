@@ -87,7 +87,7 @@ The function will also include some files which might be of interest to you. Out
 # Description
 The Functions Viewer is an essential tool for everyone who does scripting. Compared to the vanilla Functions Viewer, the enhanced version comes with the following additional features:
 * Incremental search. Get immediate results while typing
-* You can view .hpp and .inc files which can be very useful to check the content "macro files"
+* You can view .hpp and .inc files which can be very useful to check the content of "macro files"
 * The left panel can be collapsed to get a better view on the function
 * Line numbers are displayed
 * A button to quickly open the official documentation of supported functions
