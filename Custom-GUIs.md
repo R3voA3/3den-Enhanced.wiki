@@ -76,7 +76,7 @@ Always wanted to have a nicely formatted **briefing** or **task description**? T
 </p>
 
 # Description
-If you work on GUIs regularily, this will come in handy. Just select the classes you would like to export and the way yout want them to be exported.
+If you work on GUIs regularily, this will come in handy. Just select the classes you would like to export and the way you want them to be exported.
 The function will also include some files which might be of interest to you. Output looks like
 
 ***
