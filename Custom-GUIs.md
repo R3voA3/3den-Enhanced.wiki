@@ -43,7 +43,7 @@ This GUI can be used to find variables in various different namespaces. It is al
 </p>
 
 # Description
-This is probably one of the most anticipated tools by 3den Enhanced community. While the default inventory attribute of Eden Editor is very clumsy to use, this GUI makes editing vehicle and ammobox inventories a breeze. 
+This is probably one of the most anticipated tools by the 3den Enhanced community. While the default inventory attribute of Eden Editor is very clumsy to use, this GUI makes editing vehicle and ammobox inventories a breeze. 
 Inventories can also be saved as templates to apply them easily the next time you need it.
 
 ***
