@@ -1,3 +1,9 @@
+<p align="center">
+  <b>Content</b><br>
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Customisation#hiding-attributes">Hiding Attributes</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Customisation#hiding-menu-strip-entries">Hiding Menu Strip entries</a>
+</p>
+
 # Hiding Attributes
 Since 3den Enhanced v5.7 it is possible to remove custom attributes from Eden Editor. This is done through a **userconfig** file.
 
