@@ -1,9 +1,185 @@
+<p align=center>
+  <b>Content</b><br>
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_3dencam_deleteentry">ENH_fnc_3DENCam_deleteEntry</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_3dencam_get3dencameraparameters">ENH_fnc_3DENCam_get3DENCameraParameters</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_3dencam_onkillfocus">ENH_fnc_3DENCam_onKillFocus</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_3dencam_onsetfocus">ENH_fnc_3DENCam_onSetFocus</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_3dencam_savelist">ENH_fnc_3DENCam_saveList</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_3dencam_set3dencameraparameters">ENH_fnc_3DENCam_set3DENCameraParameters</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_3dencam_updatelist">ENH_fnc_3DENCam_updateList</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_3dencollapseassetbrowser">ENH_fnc_3DENCollapseAssetBrowser</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_3dennotificationnosound">ENH_fnc_3denNotificationNoSound</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_3denradio_exportclassname">ENH_fnc_3DENRadio_exportClassname</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_3denradio_handleplaylist">ENH_fnc_3DENRadio_handlePlaylist</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_3denradio_onload">ENH_fnc_3DENRadio_onLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_3denradio_playnewsong">ENH_fnc_3DENRadio_playNewSong</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_3denradio_searchlist">ENH_fnc_3DENRadio_searchList</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_3denradio_timelinecontrol">ENH_fnc_3DENRadio_timelineControl</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_3denradio_toggleradio">ENH_fnc_3DENRadio_toggleRadio</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_actioncreator_export">ENH_fnc_actionCreator_export</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_actioncreator_onload">ENH_fnc_actionCreator_onLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_activescripts">ENH_fnc_activeScripts</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_addcustommenustripentries">ENH_fnc_addCustomMenuStripEntries</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_airdrop_onattributeload">ENH_fnc_airdrop_onAttributeLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_airdrop_onattributesave">ENH_fnc_airdrop_onAttributeSave</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_all3denselected">ENH_fnc_all3DENSelected</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_ambientanimations_onattributeload">ENH_fnc_ambientAnimations_onAttributeLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_ambientanimations_onattributesave">ENH_fnc_ambientAnimations_onAttributeSave</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_ambientflyby_onattributeload">ENH_fnc_ambientFlyby_onAttributeLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_ambientflyby_onattributesave">ENH_fnc_ambientFlyby_onAttributeSave</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_batchreplace">ENH_fnc_batchReplace</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_batchreplace_createdisplay">ENH_fnc_batchReplace_createDisplay</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_briefingeditor_addtag">ENH_fnc_briefingEditor_addTAG</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_briefingeditor_createtemplate">ENH_fnc_briefingEditor_createTemplate</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_briefingeditor_export">ENH_fnc_briefingEditor_export</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_briefingeditor_gettemplate">ENH_fnc_briefingEditor_getTemplate</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_briefingeditor_onlbselchanged">ENH_fnc_briefingEditor_onLBSelChanged</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_briefingeditor_onload">ENH_fnc_briefingEditor_onLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_briefingeditor_onunload">ENH_fnc_briefingEditor_onUnload</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_cfgs_changefilter">ENH_fnc_CFGS_changeFilter</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_cfgs_changepage">ENH_fnc_CFGS_changePage</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_cfgs_getcfgsentences">ENH_fnc_CFGS_getCfgSentences</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_cfgs_getsentencedatafromconfig">ENH_fnc_CFGS_getSentenceDataFromConfig</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_cfgs_handlefavorites">ENH_fnc_CFGS_handleFavorites</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_cfgs_onload">ENH_fnc_CFGS_onLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_cfgs_playorcopy">ENH_fnc_CFGS_playOrCopy</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_checkshortcutsduplicates">ENH_fnc_checkShortCutsDuplicates</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_debugoptions">ENH_fnc_debugOptions</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_deletecrew">ENH_fnc_deleteCrew</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_deleteemptylayers">ENH_fnc_deleteEmptyLayers</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_dynamicskill_onattributeload">ENH_fnc_dynamicSkill_onAttributeLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_dynamicskill_onattributesave">ENH_fnc_dynamicSkill_onAttributeSave</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_dynamicviewdistance">ENH_fnc_dynamicViewDistance</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_eh_onmissionload">ENH_fnc_EH_onMissionLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_eh_onmissionnew">ENH_fnc_EH_onMissionNew</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_eh_onmissionpreview">ENH_fnc_EH_onMissionPreview</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_eh_onmissionpreviewend">ENH_fnc_EH_onMissionPreviewEnd</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_eh_onselectionchange">ENH_fnc_EH_onSelectionChange</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_eh_onterrainnew">ENH_fnc_EH_onTerrainNew</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_establishingshot_onattributeload">ENH_fnc_establishingShot_onAttributeLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_establishingshot_onattributesave">ENH_fnc_establishingShot_onAttributeSave</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_exportattributestogithub">ENH_fnc_exportAttributesToGitHub</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_exportcontextmenutogithub">ENH_fnc_exportContextMenuToGitHub</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_exportfunctionstogithub">ENH_fnc_exportFunctionsToGitHub</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_exportguidefines">ENH_fnc_exportGUIDefines</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_exportloadout">ENH_fnc_exportLoadout</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_exportmenustriptogithub">ENH_fnc_exportMenuStripToGitHub</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_exportwithlb">ENH_fnc_exportWithLB</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_extraction_oncheckedchanged">ENH_fnc_extraction_onCheckedChanged</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_extraction_onload">ENH_fnc_extraction_onLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_extraction_setup">ENH_fnc_extraction_setup</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_floattotime">ENH_fnc_floatToTime</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_functionsviewer_copy">ENH_fnc_functionsViewer_copy</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_functionsviewer_fillctrltv">ENH_fnc_functionsViewer_fillCtrlTV</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_functionsviewer_getfunctionsdata">ENH_fnc_functionsViewer_getFunctionsData</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_functionsviewer_incrementkey">ENH_fnc_functionsViewer_incrementKey</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_functionsviewer_onload">ENH_fnc_functionsViewer_onLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_functionsviewer_ontreeselchanged">ENH_fnc_functionsViewer_onTreeSelChanged</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_functionsviewer_recompileselected">ENH_fnc_functionsViewer_recompileSelected</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_functionsviewer_searchkey">ENH_fnc_functionsViewer_searchkey</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_functionsviewer_togglepanel">ENH_fnc_functionsViewer_togglePanel</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_garrison_garrison">ENH_fnc_garrison_garrison</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_garrison_onload">ENH_fnc_garrison_onLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_generatesteammissiondescription">ENH_fnc_generateSteamMissionDescription</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_groupmarker_onattributeload">ENH_fnc_groupMarker_onAttributeLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_groupmarker_onattributesave">ENH_fnc_groupMarker_onAttributeSave</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_hasstorage">ENH_fnc_hasStorage</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_holdaction_onattributeload">ENH_fnc_holdAction_onAttributeLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_holdaction_onattributesave">ENH_fnc_holdAction_onAttributeSave</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_additem">ENH_fnc_IM_addItem</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_applyattribute">ENH_fnc_IM_applyAttribute</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_applytemplate">ENH_fnc_IM_applyTemplate</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_clearinventory">ENH_fnc_IM_clearInventory</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_createtemplate">ENH_fnc_IM_createTemplate</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_deletetemplate">ENH_fnc_IM_deleteTemplate</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_filterlist">ENH_fnc_IM_filterList</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_lbadd">ENH_fnc_IM_lbAdd</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_lnbadditem">ENH_fnc_IM_lnbAddItem</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_loadattributevalue">ENH_fnc_IM_loadAttributeValue</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_onmodfilterchanged">ENH_fnc_IM_onModFilterChanged</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_open">ENH_fnc_IM_open</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_previewitem">ENH_fnc_IM_previewItem</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_removeitem">ENH_fnc_IM_removeItem</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_resetsearch">ENH_fnc_IM_resetSearch</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_resetstorage">ENH_fnc_IM_resetStorage</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_search">ENH_fnc_IM_search</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_showtemplates">ENH_fnc_IM_showTemplates</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_togglevirtual">ENH_fnc_IM_toggleVirtual</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_im_updatetemplatelist">ENH_fnc_IM_updateTemplateList</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_initambientanimationsineditor">ENH_fnc_initAmbientAnimationsInEditor</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_initdebriefingcombo">ENH_fnc_initDebriefingCombo</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_introtext_onattributeload">ENH_fnc_introText_onAttributeLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_introtext_onattributesave">ENH_fnc_introText_onAttributeSave</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_loadouttool">ENH_fnc_loadoutTool</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_locationlist">ENH_fnc_locationList</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_log">ENH_fnc_log</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_mapindicators_onattributeload">ENH_fnc_mapIndicators_onAttributeLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_mapindicators_onattributesave">ENH_fnc_mapIndicators_onAttributeSave</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_measuredistance">ENH_fnc_measureDistance</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_missionendingcasualties_onattributeload">ENH_fnc_missionEndingCasualties_onAttributeLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_missionendingcasualties_onattributesave">ENH_fnc_missionEndingCasualties_onAttributeSave</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_moduleinformation_onload">ENH_fnc_moduleInformation_onLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_nameobjects_name">ENH_fnc_nameObjects_name</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_nameobjects_onload">ENH_fnc_nameObjects_onLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_placementtools_centralangle">ENH_fnc_placementTools_centralAngle</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_placementtools_createdisplay">ENH_fnc_placementTools_createDisplay</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_placementtools_fillarea">ENH_fnc_placementTools_fillArea</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_placementtools_grid">ENH_fnc_placementTools_grid</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_placementtools_initialangle">ENH_fnc_placementTools_initialAngle</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_placementtools_onload">ENH_fnc_placementTools_onLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_placementtools_ontoolboxselchanged">ENH_fnc_placementTools_onToolBoxSelChanged</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_placementtools_onunload">ENH_fnc_placementTools_onUnload</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_placementtools_radius">ENH_fnc_placementTools_radius</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_placementtools_spacing">ENH_fnc_placementTools_spacing</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_productinfo">ENH_fnc_productInfo</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_removegear">ENH_fnc_removeGear</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_scenarioattributesmanager_applyattribute">ENH_fnc_scenarioAttributesManager_applyAttribute</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_scenarioattributesmanager_applytemplate">ENH_fnc_scenarioAttributesManager_applyTemplate</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_scenarioattributesmanager_createtemplate">ENH_fnc_scenarioAttributesManager_createTemplate</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_scenarioattributesmanager_deletetemplate">ENH_fnc_scenarioAttributesManager_deleteTemplate</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_scenarioattributesmanager_exporttoclipboard">ENH_fnc_scenarioAttributesManager_exportToClipboard</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_scenarioattributesmanager_getscenarioattributes">ENH_fnc_scenarioAttributesManager_getScenarioAttributes</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_scenarioattributesmanager_loadtemplate">ENH_fnc_scenarioAttributesManager_loadTemplate</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_scenarioattributesmanager_onload">ENH_fnc_scenarioAttributesManager_onLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_scenarioattributesmanager_onunload">ENH_fnc_scenarioAttributesManager_onUnload</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_sessiontimer">ENH_fnc_sessionTimer</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_setorientation">ENH_fnc_setOrientation</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_spr_onattributeload">ENH_fnc_SPR_onAttributeLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_spr_onattributesave">ENH_fnc_SPR_onAttributeSave</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_statusbar_entitycounter">ENH_fnc_statusbar_entityCounter</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_switchtime">ENH_fnc_switchTime</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_texturefinder_exporttexturepath">ENH_fnc_textureFinder_exportTexturePath</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_texturefinder_filllist">ENH_fnc_textureFinder_fillList</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_texturefinder_findtextures">ENH_fnc_textureFinder_findTextures</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_texturefinder_progresstext">ENH_fnc_textureFinder_progressText</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_timemultiplier_onattributeload">ENH_fnc_timeMultiplier_onAttributeLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_timemultiplier_onattributesave">ENH_fnc_timeMultiplier_onAttributeSave</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_toggleaifeatures">ENH_fnc_toggleAIFeatures</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_toggleattribute">ENH_fnc_toggleAttribute</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_toggledrawbuildingpositions">ENH_fnc_toggleDrawBuildingPositions</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_toggledrawdlcicons">ENH_fnc_toggleDrawDLCIcons</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_togglegrass">ENH_fnc_toggleGrass</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_togglemapids">ENH_fnc_toggleMapIDs</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_twodigitsstr">ENH_fnc_twoDigitsStr</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_variableviewer_delete">ENH_fnc_variableViewer_delete</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_variableviewer_filllnb">ENH_fnc_variableViewer_fillLNB</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_variableviewer_getnamespace">ENH_fnc_variableViewer_getNamespace</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_variableviewer_hidefunctions">ENH_fnc_variableViewer_hideFunctions</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_variableviewer_messageconfirm">ENH_fnc_variableViewer_messageConfirm</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_variableviewer_onfilterchanged">ENH_fnc_variableViewer_onFilterChanged</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_variableviewer_onlnbselchanged">ENH_fnc_variableViewer_onLNBSelChanged</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_variableviewer_onload">ENH_fnc_variableViewer_onLoad</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_variableviewer_onsearch">ENH_fnc_variableViewer_onSearch</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Functions#enh_fnc_variableviewer_setorcreate">ENH_fnc_variableViewer_setOrCreate</a> 
+</p>
+
+
 _**Number of added entries: 171**_
 ___
 
 
 
-## ENH_fnc_3DENCam_deleteEntry
+# ENH_fnc_3DENCam_deleteEntry
 ```
   Author: R3vo
 
@@ -18,7 +194,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_3DENCam_get3DENCameraParameters
+# ENH_fnc_3DENCam_get3DENCameraParameters
 ```
   Author: R3vo
 
@@ -33,7 +209,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_3DENCam_onKillFocus
+# ENH_fnc_3DENCam_onKillFocus
 ```
   Author: R3vo
 
@@ -48,7 +224,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_3DENCam_onSetFocus
+# ENH_fnc_3DENCam_onSetFocus
 ```
   Author: R3vo
 
@@ -63,7 +239,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_3DENCam_saveList
+# ENH_fnc_3DENCam_saveList
 ```
   Author: R3vo
 
@@ -78,7 +254,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_3DENCam_set3DENCameraParameters
+# ENH_fnc_3DENCam_set3DENCameraParameters
 ```
   Author: R3vo
 
@@ -94,7 +270,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_3DENCam_updateList
+# ENH_fnc_3DENCam_updateList
 ```
   Author: R3vo
 
@@ -109,7 +285,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_3DENCollapseAssetBrowser
+# ENH_fnc_3DENCollapseAssetBrowser
 ```
   Author: R3vo
 
@@ -124,7 +300,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_3denNotificationNoSound
+# ENH_fnc_3denNotificationNoSound
 ```
   Author: Karel Moricky, modified by R3vo
 
@@ -142,7 +318,7 @@ ___
   Returns:
   NUMBER - selected mode
 ```
-## ENH_fnc_3DENRadio_exportClassname
+# ENH_fnc_3DENRadio_exportClassname
 ```
   Author: Revo
 
@@ -157,7 +333,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_3DENRadio_handlePlaylist
+# ENH_fnc_3DENRadio_handlePlaylist
 ```
   Author: Revo
 
@@ -171,7 +347,7 @@ ___
   Returns:
   -
  ```
-## ENH_fnc_3DENRadio_onLoad
+# ENH_fnc_3DENRadio_onLoad
 ```
   Author: Revo
 
@@ -184,7 +360,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_3DENRadio_playNewSong
+# ENH_fnc_3DENRadio_playNewSong
 ```
   Author: R3vo
 
@@ -199,7 +375,7 @@ ___
   Returns:
   BOOLEAN: True, or false if failed
 ```
-## ENH_fnc_3DENRadio_searchList
+# ENH_fnc_3DENRadio_searchList
 ```
   Author: Revo
 
@@ -212,7 +388,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_3DENRadio_timelineControl
+# ENH_fnc_3DENRadio_timelineControl
 ```
   Author: R3vo
 
@@ -227,7 +403,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_3DENRadio_toggleRadio
+# ENH_fnc_3DENRadio_toggleRadio
 ```
   Author: Revo
 
@@ -240,7 +416,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_actionCreator_export
+# ENH_fnc_actionCreator_export
 ```
   Author: Revo
 
@@ -253,7 +429,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_actionCreator_onLoad
+# ENH_fnc_actionCreator_onLoad
 ```
   Author: Revo
 
@@ -266,7 +442,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_activeScripts
+# ENH_fnc_activeScripts
 ```
   Author: R3vo
 
@@ -281,7 +457,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_addCustomMenuStripEntries
+# ENH_fnc_addCustomMenuStripEntries
 ```
   Author: R3vo
 
@@ -296,7 +472,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_airdrop_onAttributeLoad
+# ENH_fnc_airdrop_onAttributeLoad
 ```
   Author: R3vo
 
@@ -312,7 +488,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_airdrop_onAttributeSave
+# ENH_fnc_airdrop_onAttributeSave
 ```
   Author: R3vo
 
@@ -327,7 +503,7 @@ ___
   Returns:
   ARRAY: Attribute value
 ```
-## ENH_fnc_all3DENSelected
+# ENH_fnc_all3DENSelected
 ```
   Author: R3vo
 
@@ -347,7 +523,7 @@ ___
   [] call ENH_fnc_all3DENSelected; //Returns all selected entities no matter what type
 
 ```
-## ENH_fnc_ambientAnimations_onAttributeLoad
+# ENH_fnc_ambientAnimations_onAttributeLoad
 ```
   Author: R3vo
 
@@ -363,7 +539,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_ambientAnimations_onAttributeSave
+# ENH_fnc_ambientAnimations_onAttributeSave
 ```
   Author: R3vo
 
@@ -378,7 +554,7 @@ ___
   Returns:
   ARRAY: Attribute value
 ```
-## ENH_fnc_ambientFlyby_onAttributeLoad
+# ENH_fnc_ambientFlyby_onAttributeLoad
 ```
   Author: R3vo
 
@@ -394,7 +570,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_ambientFlyby_onAttributeSave
+# ENH_fnc_ambientFlyby_onAttributeSave
 ```
   Author: R3vo
 
@@ -409,7 +585,7 @@ ___
   Returns:
   ARRAY: Attribute value
 ```
-## ENH_fnc_batchReplace
+# ENH_fnc_batchReplace
 ```
   Author: Revo
 
@@ -422,7 +598,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_batchReplace_createDisplay
+# ENH_fnc_batchReplace_createDisplay
 ```
   Author: R3vo
 
@@ -437,7 +613,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_briefingEditor_addTAG
+# ENH_fnc_briefingEditor_addTAG
 ```
   Author: R3vo
 
@@ -452,7 +628,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_briefingEditor_createTemplate
+# ENH_fnc_briefingEditor_createTemplate
 ```
   Author: R3vo
 
@@ -467,7 +643,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_briefingEditor_export
+# ENH_fnc_briefingEditor_export
 ```
   Author: Revo
 
@@ -480,7 +656,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_briefingEditor_getTemplate
+# ENH_fnc_briefingEditor_getTemplate
 ```  Author: Revo
 
   Description:
@@ -492,7 +668,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_briefingEditor_onLBSelChanged
+# ENH_fnc_briefingEditor_onLBSelChanged
 ```
   Author: R3vo
 
@@ -508,7 +684,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_briefingEditor_onLoad
+# ENH_fnc_briefingEditor_onLoad
 ```
   Author: R3vo
 
@@ -523,7 +699,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_briefingEditor_onUnload
+# ENH_fnc_briefingEditor_onUnload
 ```
   Author: R3vo
 
@@ -538,7 +714,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_CFGS_changeFilter
+# ENH_fnc_CFGS_changeFilter
 ```
   Author: R3vo
 
@@ -554,7 +730,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_CFGS_changePage
+# ENH_fnc_CFGS_changePage
 ```
   Author: R3vo
 
@@ -570,7 +746,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_CFGS_getCfgSentences
+# ENH_fnc_CFGS_getCfgSentences
 ```
   Author: R3vo
 
@@ -585,7 +761,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_CFGS_getSentenceDataFromConfig
+# ENH_fnc_CFGS_getSentenceDataFromConfig
 ```
   Author: R3vo
 
@@ -600,7 +776,7 @@ ___
   Returns:
   ARRAY: [<configLedgible>,<bikbPath>,<topic>,<sentence>,<soundPath>]
 ```
-## ENH_fnc_CFGS_handleFavorites
+# ENH_fnc_CFGS_handleFavorites
 ```
   Author: R3vo
 
@@ -615,7 +791,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_CFGS_onLoad
+# ENH_fnc_CFGS_onLoad
 ```
   Author: R3vo
 
@@ -630,7 +806,7 @@ ___
   Returns:
   BOOLEAN: True
 ```
-## ENH_fnc_CFGS_playOrCopy
+# ENH_fnc_CFGS_playOrCopy
 ```
   Author: R3vo
 
@@ -645,7 +821,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_checkShortCutsDuplicates
+# ENH_fnc_checkShortCutsDuplicates
 ```
   Author: R3vo
 
@@ -663,7 +839,7 @@ ___
     1: BOOLEAN - True if no duplicates in menu strip
 
 ```
-## ENH_fnc_debugOptions
+# ENH_fnc_debugOptions
 ```
   Author: Revo
 
@@ -676,7 +852,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_deleteCrew
+# ENH_fnc_deleteCrew
 ```
   Author: Revo
 
@@ -689,7 +865,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_deleteEmptyLayers
+# ENH_fnc_deleteEmptyLayers
 ```
   Author: Revo
 
@@ -702,7 +878,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_dynamicSkill_onAttributeLoad
+# ENH_fnc_dynamicSkill_onAttributeLoad
 ```
   Author: R3vo
 
@@ -718,7 +894,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_dynamicSkill_onAttributeSave
+# ENH_fnc_dynamicSkill_onAttributeSave
 ```
   Author: R3vo
 
@@ -733,7 +909,7 @@ ___
   Returns:
   ARRAY: Attribute value
 ```
-## ENH_fnc_dynamicViewDistance
+# ENH_fnc_dynamicViewDistance
 ```
   Author: R3vo
 
@@ -748,7 +924,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_EH_onMissionLoad
+# ENH_fnc_EH_onMissionLoad
 ```
   Author: R3vo
 
@@ -763,7 +939,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_EH_onMissionNew
+# ENH_fnc_EH_onMissionNew
 ```
   Author: R3vo
 
@@ -778,7 +954,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_EH_onMissionPreview
+# ENH_fnc_EH_onMissionPreview
 ```
   Author: R3vo
 
@@ -793,7 +969,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_EH_onMissionPreviewEnd
+# ENH_fnc_EH_onMissionPreviewEnd
 ```
   Author: R3vo
 
@@ -808,7 +984,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_EH_onSelectionChange
+# ENH_fnc_EH_onSelectionChange
 ```
   Author: R3vo
 
@@ -823,7 +999,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_EH_onTerrainNew
+# ENH_fnc_EH_onTerrainNew
 ```
   Author: R3vo
 
@@ -838,7 +1014,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_establishingShot_onAttributeLoad
+# ENH_fnc_establishingShot_onAttributeLoad
 ```
   Author: R3vo
 
@@ -854,7 +1030,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_establishingShot_onAttributeSave
+# ENH_fnc_establishingShot_onAttributeSave
 ```
   Author: R3vo
 
@@ -869,7 +1045,7 @@ ___
   Returns:
   ARRAY: Attribute value
 ```
-## ENH_fnc_exportAttributesToGitHub
+# ENH_fnc_exportAttributesToGitHub
 ```
   Author: R3vo
 
@@ -884,7 +1060,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_exportContextMenuToGitHub
+# ENH_fnc_exportContextMenuToGitHub
 ```
   Author: R3vo
 
@@ -899,7 +1075,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_exportFunctionsToGitHub
+# ENH_fnc_exportFunctionsToGitHub
 ```
   Author: R3vo
 
@@ -914,7 +1090,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_exportGUIDefines
+# ENH_fnc_exportGUIDefines
 ```
   Author: R3vo
 
@@ -934,7 +1110,7 @@ ___
   Returns:
   STRING: Returns generated text on success otherwise "" and error message with expected input
 ```
-## ENH_fnc_exportLoadout
+# ENH_fnc_exportLoadout
 ```
   Author: Revo
 
@@ -947,7 +1123,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_exportMenuStripToGitHub
+# ENH_fnc_exportMenuStripToGitHub
 ```
   Author: R3vo
 
@@ -962,7 +1138,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_exportWithLB
+# ENH_fnc_exportWithLB
 ```
   Author: Revo
 
@@ -981,7 +1157,7 @@ ___
   Returns:
   STRING - Modified array as string
 ```
-## ENH_fnc_extraction_onCheckedChanged
+# ENH_fnc_extraction_onCheckedChanged
 ```
   Author: R3vo
 
@@ -997,7 +1173,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_extraction_onLoad
+# ENH_fnc_extraction_onLoad
 ```
   Author: R3vo
 
@@ -1012,7 +1188,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_extraction_setup
+# ENH_fnc_extraction_setup
 ```
   Author: R3vo
 
@@ -1027,7 +1203,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_floatToTime
+# ENH_fnc_floatToTime
 ```
   Author: R3vo
 
@@ -1042,7 +1218,7 @@ ___
   Returns:
   STRING: Time in format "Minutes:Seconds"
 ```
-## ENH_fnc_functionsViewer_copy
+# ENH_fnc_functionsViewer_copy
 ```
   Author: Revo
 
@@ -1055,7 +1231,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_functionsViewer_fillCtrlTV
+# ENH_fnc_functionsViewer_fillCtrlTV
 ```
   Author: R3vo
 
@@ -1070,7 +1246,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_functionsViewer_getFunctionsData
+# ENH_fnc_functionsViewer_getFunctionsData
 ```
   Author: R3vo
 
@@ -1085,7 +1261,7 @@ ___
   Returns:
   ARRAY: Array containing arrays in format [_configStr,_addon,_tag,_category,_fncShort,_fncLong,_path,_preInit,_preStart,_postInit,_recompile,_logo]
 ```
-## ENH_fnc_functionsViewer_incrementKey
+# ENH_fnc_functionsViewer_incrementKey
 ```
   Author: R3vo
 
@@ -1101,7 +1277,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_functionsViewer_onLoad
+# ENH_fnc_functionsViewer_onLoad
 ```
   Author: Revo
 
@@ -1114,7 +1290,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_functionsViewer_onTreeSelChanged
+# ENH_fnc_functionsViewer_onTreeSelChanged
 ```
   Author: Revo
 
@@ -1128,7 +1304,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_functionsViewer_recompileSelected
+# ENH_fnc_functionsViewer_recompileSelected
 ```
   Author: Revo
 
@@ -1141,7 +1317,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_functionsViewer_searchkey
+# ENH_fnc_functionsViewer_searchkey
 ```
   Author: R3vo
 
@@ -1156,7 +1332,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_functionsViewer_togglePanel
+# ENH_fnc_functionsViewer_togglePanel
 ```
   Author: R3vo
 
@@ -1171,7 +1347,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_garrison_garrison
+# ENH_fnc_garrison_garrison
 ```
   Author: R3vo
 
@@ -1186,7 +1362,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_garrison_onLoad
+# ENH_fnc_garrison_onLoad
 ```
   Author: R3vo
 
@@ -1201,7 +1377,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_generateSteamMissionDescription
+# ENH_fnc_generateSteamMissionDescription
 ```
   Author: Revo
 
@@ -1214,7 +1390,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_groupMarker_onAttributeLoad
+# ENH_fnc_groupMarker_onAttributeLoad
 ```
   Author: R3vo
 
@@ -1230,7 +1406,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_groupMarker_onAttributeSave
+# ENH_fnc_groupMarker_onAttributeSave
 ```
   Author: R3vo
 
@@ -1245,7 +1421,7 @@ ___
   Returns:
   ARRAY: Attribute value
 ```
-## ENH_fnc_hasStorage
+# ENH_fnc_hasStorage
 ```
   Author: R3vo
 
@@ -1260,7 +1436,7 @@ ___
   Returns:
   BOOLEAN: true if it has storage, false if not
 ```
-## ENH_fnc_holdAction_onAttributeLoad
+# ENH_fnc_holdAction_onAttributeLoad
 ```
   Author: R3vo
 
@@ -1276,7 +1452,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_holdAction_onAttributeSave
+# ENH_fnc_holdAction_onAttributeSave
 ```
   Author: R3vo
 
@@ -1291,7 +1467,7 @@ ___
   Returns:
   ARRAY: Attribute value
 ```
-## ENH_fnc_IM_addItem
+# ENH_fnc_IM_addItem
 ```
   Author: R3vo
 
@@ -1306,7 +1482,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_IM_applyAttribute
+# ENH_fnc_IM_applyAttribute
 ```
   Author: R3vo
 
@@ -1321,7 +1497,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_IM_applyTemplate
+# ENH_fnc_IM_applyTemplate
 ```
   Author: R3vo
 
@@ -1336,7 +1512,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_IM_clearInventory
+# ENH_fnc_IM_clearInventory
 ```
   Author: R3vo
 
@@ -1351,7 +1527,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_IM_createTemplate
+# ENH_fnc_IM_createTemplate
 ```
   Author: R3vo
 
@@ -1366,7 +1542,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_IM_deleteTemplate
+# ENH_fnc_IM_deleteTemplate
 ```
   Author: R3vo
 
@@ -1381,7 +1557,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_IM_filterList
+# ENH_fnc_IM_filterList
 ```
   Author: R3vo
 
@@ -1397,7 +1573,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_IM_lbAdd
+# ENH_fnc_IM_lbAdd
 ```
   Author: R3vo
 
@@ -1417,7 +1593,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_IM_lnbAddItem
+# ENH_fnc_IM_lnbAddItem
 ```
   Author: R3vo
 
@@ -1438,7 +1614,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_IM_loadAttributeValue
+# ENH_fnc_IM_loadAttributeValue
 ```
   Author: R3vo
 
@@ -1453,7 +1629,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_IM_onModFilterChanged
+# ENH_fnc_IM_onModFilterChanged
 ```
   Author: R3vo
 
@@ -1469,7 +1645,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_IM_open
+# ENH_fnc_IM_open
 ```
   Author: R3vo
 
@@ -1484,7 +1660,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_IM_previewItem
+# ENH_fnc_IM_previewItem
 ```
   Author: R3vo
 
@@ -1500,7 +1676,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_IM_removeItem
+# ENH_fnc_IM_removeItem
 ```
   Author: R3vo
 
@@ -1516,7 +1692,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_IM_resetSearch
+# ENH_fnc_IM_resetSearch
 ```
   Author: R3vo
 
@@ -1531,7 +1707,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_IM_resetStorage
+# ENH_fnc_IM_resetStorage
 ```
   Author: R3vo
 
@@ -1546,7 +1722,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_IM_search
+# ENH_fnc_IM_search
 ```
   Author: R3vo
 
@@ -1561,7 +1737,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_IM_showTemplates
+# ENH_fnc_IM_showTemplates
 ```
   Author: R3vo
 
@@ -1576,7 +1752,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_IM_toggleVirtual
+# ENH_fnc_IM_toggleVirtual
 ```
   Author: R3vo
 
@@ -1592,7 +1768,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_IM_updateTemplateList
+# ENH_fnc_IM_updateTemplateList
 ```
   Author: R3vo
 
@@ -1607,7 +1783,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_initAmbientAnimationsInEditor
+# ENH_fnc_initAmbientAnimationsInEditor
 ```
   Author: R3vo
 
@@ -1622,7 +1798,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_initDebriefingCombo
+# ENH_fnc_initDebriefingCombo
 ```
   Author: R3vo
 
@@ -1638,7 +1814,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_introText_onAttributeLoad
+# ENH_fnc_introText_onAttributeLoad
 ```
   Author: R3vo
 
@@ -1654,7 +1830,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_introText_onAttributeSave
+# ENH_fnc_introText_onAttributeSave
 ```
   Author: R3vo
 
@@ -1669,7 +1845,7 @@ ___
   Returns:
   ARRAY: Attribute value
 ```
-## ENH_fnc_loadoutTool
+# ENH_fnc_loadoutTool
 ```
   Author: Revo
 
@@ -1682,7 +1858,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_locationList
+# ENH_fnc_locationList
 ```
   Author: Revo
 
@@ -1695,7 +1871,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_log
+# ENH_fnc_log
 ```
   Author: R3vo
 
@@ -1718,7 +1894,7 @@ ___
   Returns:
   BOOLEAN: true or false
 ```
-## ENH_fnc_mapIndicators_onAttributeLoad
+# ENH_fnc_mapIndicators_onAttributeLoad
 ```
   Author: R3vo
 
@@ -1734,7 +1910,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_mapIndicators_onAttributeSave
+# ENH_fnc_mapIndicators_onAttributeSave
 ```
   Author: R3vo
 
@@ -1749,7 +1925,7 @@ ___
   Returns:
   ARRAY: Array with booleans, attribute value
 ```
-## ENH_fnc_measureDistance
+# ENH_fnc_measureDistance
 ```
   Author: Revo
 
@@ -1762,7 +1938,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_missionEndingCasualties_onAttributeLoad
+# ENH_fnc_missionEndingCasualties_onAttributeLoad
 ```
   Author: R3vo
 
@@ -1778,7 +1954,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_missionEndingCasualties_onAttributeSave
+# ENH_fnc_missionEndingCasualties_onAttributeSave
 ```
   Author: R3vo
 
@@ -1793,7 +1969,7 @@ ___
   Returns:
   ARRAY: Attribute value
 ```
-## ENH_fnc_moduleInformation_onLoad
+# ENH_fnc_moduleInformation_onLoad
 ```
   Author: Revo
 
@@ -1806,7 +1982,7 @@ ___
   Returns:
   BOOLEAN: True on success, false when failed
 ```
-## ENH_fnc_nameObjects_name
+# ENH_fnc_nameObjects_name
 ```
   Author: Revo
 
@@ -1819,7 +1995,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_nameObjects_onLoad
+# ENH_fnc_nameObjects_onLoad
 ```
   Author: R3vo
 
@@ -1834,7 +2010,7 @@ ___
   Returns:
   BOOLEAN: true, false if executed outside of Eden Editor
 ```
-## ENH_fnc_placementTools_centralAngle
+# ENH_fnc_placementTools_centralAngle
 ```
   Author: Revo
 
@@ -1847,7 +2023,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_placementTools_createDisplay
+# ENH_fnc_placementTools_createDisplay
 ```
   Author: R3vo
 
@@ -1862,7 +2038,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_placementTools_fillArea
+# ENH_fnc_placementTools_fillArea
 ```
   Author: Revo
 
@@ -1875,7 +2051,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_placementTools_grid
+# ENH_fnc_placementTools_grid
 ```
   Author: Revo
 
@@ -1888,7 +2064,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_placementTools_initialAngle
+# ENH_fnc_placementTools_initialAngle
 ```
   Author: Revo
 
@@ -1901,7 +2077,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_placementTools_onLoad
+# ENH_fnc_placementTools_onLoad
 ```
   Author: Revo
 
@@ -1914,7 +2090,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_placementTools_onToolBoxSelChanged
+# ENH_fnc_placementTools_onToolBoxSelChanged
 ```
   Author: R3vo
 
@@ -1929,7 +2105,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_placementTools_onUnload
+# ENH_fnc_placementTools_onUnload
 ```
   Author: Revo
 
@@ -1942,7 +2118,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_placementTools_radius
+# ENH_fnc_placementTools_radius
 ```
   Author: Revo
 
@@ -1955,7 +2131,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_placementTools_spacing
+# ENH_fnc_placementTools_spacing
 ```
   Author: Revo
 
@@ -1968,7 +2144,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_productInfo
+# ENH_fnc_productInfo
 ```
   Author: R3vo
 
@@ -1983,7 +2159,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_removeGear
+# ENH_fnc_removeGear
 ```
   Author: Revo
 
@@ -2004,7 +2180,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_scenarioAttributesManager_applyAttribute
+# ENH_fnc_scenarioAttributesManager_applyAttribute
 ```
   Author: R3vo
 
@@ -2020,7 +2196,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_scenarioAttributesManager_applyTemplate
+# ENH_fnc_scenarioAttributesManager_applyTemplate
 ```
   Author: R3vo
 
@@ -2036,7 +2212,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_scenarioAttributesManager_createTemplate
+# ENH_fnc_scenarioAttributesManager_createTemplate
 ```
   Author: R3vo
 
@@ -2052,7 +2228,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_scenarioAttributesManager_deleteTemplate
+# ENH_fnc_scenarioAttributesManager_deleteTemplate
 ```
   Author: R3vo
 
@@ -2068,7 +2244,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_scenarioAttributesManager_exportToClipboard
+# ENH_fnc_scenarioAttributesManager_exportToClipboard
 ```
   Author: R3vo
 
@@ -2083,7 +2259,7 @@ ___
   Returns:
   ARRAY: Array with attribute values, if not templates was selected it returns an empty array
 ```
-## ENH_fnc_scenarioAttributesManager_getScenarioAttributes
+# ENH_fnc_scenarioAttributesManager_getScenarioAttributes
 ```
   Author: R3vo
 
@@ -2099,7 +2275,7 @@ ___
   Returns:
   ARRAY: Array in format [["section","attributeName",attributeValue]]
 ```
-## ENH_fnc_scenarioAttributesManager_loadTemplate
+# ENH_fnc_scenarioAttributesManager_loadTemplate
 ```
   Author: R3vo
 
@@ -2116,7 +2292,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_scenarioAttributesManager_onLoad
+# ENH_fnc_scenarioAttributesManager_onLoad
 ```
   Author: R3vo
 
@@ -2132,7 +2308,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_scenarioAttributesManager_onUnload
+# ENH_fnc_scenarioAttributesManager_onUnload
 ```
   Author: R3vo
 
@@ -2148,7 +2324,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_sessionTimer
+# ENH_fnc_sessionTimer
 ```
   Author: R3vo
 
@@ -2163,7 +2339,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_setOrientation
+# ENH_fnc_setOrientation
 ```
   Author: Revo, improved by dixon13
 
@@ -2178,7 +2354,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_SPR_onAttributeLoad
+# ENH_fnc_SPR_onAttributeLoad
 ```
   Author: R3vo
 
@@ -2194,7 +2370,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_SPR_onAttributeSave
+# ENH_fnc_SPR_onAttributeSave
 ```
   Author: R3vo
 
@@ -2209,7 +2385,7 @@ ___
   Returns:
   ARRAY: Attribute value
 ```
-## ENH_fnc_statusbar_entityCounter
+# ENH_fnc_statusbar_entityCounter
 ```
   Author: Revo
 
@@ -2222,7 +2398,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_switchTime
+# ENH_fnc_switchTime
 ```
   Author: Revo
 
@@ -2235,7 +2411,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_textureFinder_exportTexturePath
+# ENH_fnc_textureFinder_exportTexturePath
 ```
   Author: Revo
 
@@ -2248,7 +2424,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_textureFinder_fillList
+# ENH_fnc_textureFinder_fillList
 ```
   Author: Revo
 
@@ -2261,7 +2437,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_textureFinder_findTextures
+# ENH_fnc_textureFinder_findTextures
 ```
   Author: Revo
 
@@ -2274,7 +2450,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_textureFinder_progressText
+# ENH_fnc_textureFinder_progressText
 ```
   Author: Revo
 
@@ -2287,7 +2463,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_timeMultiplier_onAttributeLoad
+# ENH_fnc_timeMultiplier_onAttributeLoad
 ```
   Author: R3vo
 
@@ -2303,7 +2479,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_timeMultiplier_onAttributeSave
+# ENH_fnc_timeMultiplier_onAttributeSave
 ```
   Author: R3vo
 
@@ -2318,7 +2494,7 @@ ___
   Returns:
   NUMBER: Attribute value
 ```
-## ENH_fnc_toggleAIFeatures
+# ENH_fnc_toggleAIFeatures
 ```
   Author: R3vo
 
@@ -2333,7 +2509,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_toggleAttribute
+# ENH_fnc_toggleAttribute
 ```
   Author: Revo
 
@@ -2347,7 +2523,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_toggleDrawBuildingPositions
+# ENH_fnc_toggleDrawBuildingPositions
 ```
   Author: R3vo
 
@@ -2362,7 +2538,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_toggleDrawDLCIcons
+# ENH_fnc_toggleDrawDLCIcons
 ```
   Author: R3vo
 
@@ -2376,7 +2552,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_toggleGrass
+# ENH_fnc_toggleGrass
 ```
   Author: Revo
 
@@ -2389,7 +2565,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_toggleMapIDs
+# ENH_fnc_toggleMapIDs
 ```
   Author: R3vo
 
@@ -2404,7 +2580,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_twoDigitsStr
+# ENH_fnc_twoDigitsStr
 ```
   Author: R3vo
 
@@ -2419,7 +2595,7 @@ ___
   Returns:
   STRING: Either the number just as string, or the number as string with an added 0 in front of it.
 ```
-## ENH_fnc_variableViewer_delete
+# ENH_fnc_variableViewer_delete
 ```
   Author: R3vo
 
@@ -2434,7 +2610,7 @@ ___
   Returns:
   BOOLEAN: true / false
 ```
-## ENH_fnc_variableViewer_fillLNB
+# ENH_fnc_variableViewer_fillLNB
 ```
   Author: R3vo
 
@@ -2449,7 +2625,7 @@ ___
   Returns:
   -
 ```
-## ENH_fnc_variableViewer_getNamespace
+# ENH_fnc_variableViewer_getNamespace
 ```
   Author: R3vo
 
@@ -2464,7 +2640,7 @@ ___
   Returns:
   NAMESPACE
 ```
-## ENH_fnc_variableViewer_hideFunctions
+# ENH_fnc_variableViewer_hideFunctions
 ```
   Author: R3vo
 
@@ -2480,7 +2656,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_variableViewer_messageConfirm
+# ENH_fnc_variableViewer_messageConfirm
 ```
   Author: R3vo
 
@@ -2495,7 +2671,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_variableViewer_onFilterChanged
+# ENH_fnc_variableViewer_onFilterChanged
 ```
   Author: R3vo
 
@@ -2511,7 +2687,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_variableViewer_onLNBSelChanged
+# ENH_fnc_variableViewer_onLNBSelChanged
 ```
   Author: R3vo
 
@@ -2527,7 +2703,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_variableViewer_onLoad
+# ENH_fnc_variableViewer_onLoad
 ```
   Author: R3vo
 
@@ -2542,7 +2718,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_variableViewer_onSearch
+# ENH_fnc_variableViewer_onSearch
 ```
   Author: R3vo
 
@@ -2557,7 +2733,7 @@ ___
   Returns:
   BOOLEAN: true
 ```
-## ENH_fnc_variableViewer_setOrCreate
+# ENH_fnc_variableViewer_setOrCreate
 ```
   Author: R3vo
 
