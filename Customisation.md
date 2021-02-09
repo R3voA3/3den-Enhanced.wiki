@@ -93,5 +93,15 @@ The content of the userconfig file looks as follows:
 ## Important
 * It is recommended to reset the Interface and Debug Options attributes first because once the attributes are hidden, there is no way to reset them!
 * Saving a previously created missing with hidden attributes **will** remove those attribute from entities or mission.sqm if they were previously set!
+* Changes to the userconfig always require a restart of Arma 3.
 
 # Hiding Menu Strip entries
+While the attributes can be hidden with help of a userconfig, the Menu Strip entries can be hidden while in game. 
+1. Open Eden Editor
+2. Press CTRL + K
+3. Navigate to *Interface* → *Menu Strip Entries*
+
+The unchecking entries will remove them from Eden Editor. Unchecking a folder (No indentation) will also remove all entries inside that folder.
+
+4. Press *OK*
+5. Restart Eden Editor
