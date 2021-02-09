@@ -1,3 +1,18 @@
+<p align=center>
+  <b>Content</b><br>
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Entity-Attributes#state">State</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Entity-Attributes#group-marker">Group Marker</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Entity-Attributes#states">States</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Entity-Attributes#special-states">Special States</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Entity-Attributes#equipment-storage">Equipment Storage</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Entity-Attributes#ambient-animations">Ambient Animations</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Entity-Attributes#ai">AI</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Entity-Attributes#advanced-damage">Advanced Damage</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Entity-Attributes#advanced-damage">Advanced Damage</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Entity-Attributes#unit-traits">Unit Traits</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Entity-Attributes#hold-action">Hold Action</a>
+</p>
+
 _**Number of added entries: 111**_
 ___
 
@@ -247,7 +262,7 @@ Property: ```ENH_spotTime```
 DefaultValue: ```0.5```
 
 ## Fleeing Coefficient
-Description: Sets the cowardice level (the lack of courage or bravery) of the unit. The more cowardice the unit has, the sooner it will start fleeing. 0 means maximum courage, while 1 means always fleeing.
+Description: Sets the cowardice level (the lack of courage or bravery) of the unit. The more cowardice the unit has, the sooner it will start fleeing. 0 means maximum courage, while 1 means always fleeing.     
 
 Property: ```ENH_allowFleeing```
 
@@ -613,8 +628,8 @@ Property: ```ENH_damageRTrack```
 
 DefaultValue: ```0```
 
-## 
-Description: 
+##
+Description:
 
 Property: ``````
 
@@ -765,4 +780,3 @@ Description: Adds a hold action to this entity. Once the action was completed it
 Property: ```ENH_HoldAction```
 
 DefaultValue: ```['','\a3\ui_f\data\igui\cfg\holdactions\holdaction_revive_ca.paa','\a3\ui_f\data\igui\cfg\holdactions\holdaction_revive_ca.paa','true','true','','','','',10,1000,false,true]```
-
