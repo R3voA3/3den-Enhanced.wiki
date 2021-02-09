@@ -1,8 +1,26 @@
+<p align=center>
+  <b>Content</b><br>
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#3den-camera-positions">3DEN Camera Positions</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#3den-radio">3DEN Radio</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#cfgsentences-browser">CfgSentences Browser</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#scenario-attributes-manager">Scenario Attributes Manager</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#variable-viewer">Variable Viewer</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#vehicle-inventory-manager">Vehicle Inventory Manager</a> |    
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#add-action-creator">Add Action Creator</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#batch-replace">Batch Replace</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#briefing-editor">Briefing Editor</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#export-gui-base-classes">Export GUI Base Classes</a> |        
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#functions-viewer">Functions Viewer</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#name-objects">Name Objects</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#placement-tools">Placement Tools</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#texture-finder">Texture Finder</a> 
+</p>
+
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/3denCameraPositions.jpg">
 </p>
 
-# Description
+# 3DEN Camera Positions
 The 3DEN Camera Positions GUI can be used to save points of interest for later reference.
 
 ***
@@ -10,7 +28,7 @@ The 3DEN Camera Positions GUI can be used to save points of interest for later r
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/3denRadio.jpg">
 </p>
 
-# Description
+# 3DEN Radio
 3DEN Radio can be used to preview music tracks. Press CTRL + C to copy a class name of a music track while it is selected. Furthermore, music tracks can be added to the playlist in order to play them while editing. A track will be selected randomly from the playlist once the previously played one ends.
 
 ***
@@ -18,7 +36,7 @@ The 3DEN Camera Positions GUI can be used to save points of interest for later r
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/cfgSentencesBrowser.jpg">
 </p>
 
-# Description
+# CfgSentences Browser
 The CfgSentences Browser is an advanced tool. In case you want to add voice acting to your scenario you can use it to browse through CfgSentences and preview already existing dialogs. Pressing the copy button will export all relevant data needed for scripting to your clipboard.
 
 ***
@@ -26,15 +44,15 @@ The CfgSentences Browser is an advanced tool. In case you want to add voice acti
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/scenarioAttributesManager.jpg">
 </p>
 
-# Description
-This GUI can be used to save scenario attribute values into a template. This template can then be loaded very easily when you start working on a new scenario. You can also apply single attribute values.
+# Scenario Attributes Manager
+This GUI can be used to save scenario attribute values into a template. This template can then be loaded very easily when you start working on a new scenario. You can also apply single attribute values.        
 
 ***
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/variableViewer.jpg">
 </p>
 
-# Description
+# Variable Viewer
 This GUI can be used to find variables in various different namespaces. It is also available during scenario preview if the **Debug Option** is enabled.
 
 ***
@@ -42,8 +60,8 @@ This GUI can be used to find variables in various different namespaces. It is al
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/vehicleInventoryManager.jpg">
 </p>
 
-# Description
-This is probably one of the most anticipated tools by the 3den Enhanced community. While the default inventory attribute of Eden Editor is very clumsy to use, this GUI makes editing vehicle and ammobox inventories a breeze. 
+# Vehicle Inventory Manager
+This is probably one of the most anticipated tools by the 3den Enhanced community. While the default inventory attribute of Eden Editor is very clumsy to use, this GUI makes editing vehicle and ammobox inventories a breeze.
 Inventories can also be saved as templates to apply them easily the next time you need them.
 
 ***
@@ -51,7 +69,7 @@ Inventories can also be saved as templates to apply them easily the next time yo
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/addActionCreator.jpg">
 </p>
 
-# Description
+# Add Action Creator
 This GUI allows beginners to quickly create an _addAction_. The content will be exported to the clipboard. For a documention of the command click the **?**.
 
 ***
@@ -59,7 +77,7 @@ This GUI allows beginners to quickly create an _addAction_. The content will be 
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/batchReplace.jpg">
 </p>
 
-# Description
+# Batch Replace
 Batch Replace allows you to quickly replace existing entities with the provided types. Want to quickly downgrade all T-80s to T-72s? Just select all T-80s and add the class name of the T-72 into the edit box and press _Replace_.
 
 ***
@@ -67,15 +85,16 @@ Batch Replace allows you to quickly replace existing entities with the provided 
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/briefingEditor.jpg">
 </p>
 
-# Description
-Always wanted to have a nicely formatted **briefing** or **task description**? Then the Briefing Editor is the tool for you. Just add the text and select the TAG you would like to add to the text. You can then copy the content to your clipboard, ready to be used with **createDiaryRecord** or put the raw text into the **briefing attribute** or **task description module**.
+# Briefing Editor
+Always wanted to have a nicely formatted **briefing** or **task description**? Then the Briefing Editor is the tool for you. Just add the text and select the TAG you would like to add to the text. You can then 
+copy the content to your clipboard, ready to be used with **createDiaryRecord** or put the raw text into the **briefing attribute** or **task description module**.
 
 ***
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/exportGUIBaseClasses.jpg">
 </p>
 
-# Description
+# Export GUI Base Classes
 If you work on GUIs regularily, this will come in handy. Just select the classes you would like to export and the way you want them to be exported.
 The function will also include some files which might be of interest to you. Output looks like
 
@@ -84,7 +103,7 @@ The function will also include some files which might be of interest to you. Out
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/functionsViewer.jpg">
 </p>
 
-# Description
+# Functions Viewer
 The Functions Viewer is an essential tool for everyone who does scripting. Compared to the vanilla Functions Viewer, the enhanced version comes with the following additional features:
 * Incremental search. Get immediate results while typing
 * You can view .hpp and .inc files which can be very useful to check the content of "macro files"
@@ -97,7 +116,7 @@ The Functions Viewer is an essential tool for everyone who does scripting. Compa
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/nameObjects.jpg">
 </p>
 
-# Description
+# Name Objects
 Name objects allows you to quickly name multiple objects. Just select all objects you want to name. Set a prefix and define the start index. The name will look like that:
 `PREFIX_INDEX`
 
@@ -106,7 +125,7 @@ Name objects allows you to quickly name multiple objects. Just select all object
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/placementTools.jpg">
 </p>
 
-# Description
+# Placement Tools
 The Placement Tools allow you to precisely place all selected objects. The following functionalities are available:
 * Cicular Pattern
     * It places all selected objects in a circle, even partial circle is possible
@@ -128,7 +147,7 @@ The Placement Tools allow you to precisely place all selected objects. The follo
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/textureFinder.jpg">
 </p>
 
-# Description
+# Texture Finder
 The Texture Viewer is a very useful tool if you are working on GUIs or other projects which you need some special icons or textures for. It scans through the complete config file and shows all used textures. Press CTRL+C to copy path of the selected item to your clipboard.
 
 **Naturally scanning the config file will take some time. The GUI will keep searching even when it is closed. Once the seach was finished, the textures are cached until the game is restarted.**
