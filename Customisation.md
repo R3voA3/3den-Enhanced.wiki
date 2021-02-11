@@ -7,6 +7,11 @@
 # Hiding Attributes
 Since 3den Enhanced v5.7 it is possible to remove custom attributes from Eden Editor. This is done through a **userconfig** file.
 
+## Important
+* It is recommended to reset the Interface and Debug Options attributes first because once the attributes are hidden, there is no way to reset them!
+* Saving a previously created scenario with hidden attributes **will** remove those attribute from entities or mission.sqm if they were previously set!
+* Changes to the userconfig always require a restart of Arma 3.
+
 ## Location
 The userconfig file has to be located in `C:\<WHERE_STEAM_IS_INSTALLED>\Steam\steamapps\common\Arma 3\userconfig` and has to be named `ENH_Config.hpp`.
 
@@ -89,11 +94,6 @@ The content of the userconfig file looks as follows:
 
 5. Save the file
 6. Start Arma 3 and enjoy!
-
-## Important
-* It is recommended to reset the Interface and Debug Options attributes first because once the attributes are hidden, there is no way to reset them!
-* Saving a previously created missing with hidden attributes **will** remove those attribute from entities or mission.sqm if they were previously set!
-* Changes to the userconfig always require a restart of Arma 3.
 
 # Hiding Menu Strip entries
 While **Attributes** can be hidden with the help of a userconfig, the **Menu Strip** entries can be hidden from within the game.
