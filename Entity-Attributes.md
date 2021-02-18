@@ -10,7 +10,7 @@
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Entity-Attributes#advanced-damage">Advanced Damage</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Entity-Attributes#advanced-damage">Advanced Damage</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Entity-Attributes#unit-traits">Unit Traits</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Entity-Attributes#hold-action">Hold Action</a>
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Entity-Attributes#hold-action">Hold Action</a> 
 </p>
 
 _**Number of added entries: 110**_
