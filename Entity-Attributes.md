@@ -13,7 +13,7 @@
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Entity-Attributes#hold-action">Hold Action</a>
 </p>
 
-_**Number of added entries: 111**_
+_**Number of added entries: 110**_
 ___
 
 
@@ -35,7 +35,7 @@ Description: Shows the groups position on the map.The position is updated every 
 
 Property: ```ENH_groupMarker```
 
-DefaultValue: ```['',[side _this,true] call BIS_fnc_sideColor,groupID _this,true]```
+DefaultValue: ```['', [side _this, true] call BIS_fnc_sideColor, groupID _this, true]```
 
 # States
 
@@ -70,7 +70,7 @@ Property: ```ENH_setCaptive```
 DefaultValue: ```false```
 
 ## Allow Sprinting
-Description: Allow Sprinting
+Description: Unit can't sprint if unchecked.
 
 Property: ```ENH_allowSprint```
 
@@ -160,13 +160,6 @@ Property: ```ENH_SPR_Tickets```
 
 DefaultValue: ```0```
 
-## Debug Path
-Description: Path of the unit will be marked by multiple arrows. Useful to find areas where AI might not be able to walk or drive. Do only use during mission creation.
-
-Property: ```ENH_debugPath```
-
-DefaultValue: ```false```
-
 # Equipment Storage
 
 ## Add Gun Light
@@ -192,12 +185,12 @@ Description: Ambient Animations
 
 Property: ```ENH_AmbientAnimations```
 
-DefaultValue: ```['',[],false,false]```
+DefaultValue: ```['', [], false, false]```
 
 # AI
 
 ## Subcategory (Used for describing the following attributes)
-Description: Skill Settings
+Description: Skill
 ## Aiming Shake
 Description: Affects how steadily the AI can hold a weapon (Higher value = less weapon sway).
 
@@ -262,7 +255,7 @@ Property: ```ENH_spotTime```
 DefaultValue: ```0.5```
 
 ## Fleeing Coefficient
-Description: Sets the cowardice level (the lack of courage or bravery) of the unit. The more cowardice the unit has, the sooner it will start fleeing. 0 means maximum courage, while 1 means always fleeing.     
+Description: Sets the cowardice level (the lack of courage or bravery) of the unit. The more cowardice the unit has, the sooner it will start fleeing. 0 means maximum courage, while 1 means always fleeing.
 
 Property: ```ENH_allowFleeing```
 
@@ -628,8 +621,8 @@ Property: ```ENH_damageRTrack```
 
 DefaultValue: ```0```
 
-##
-Description:
+## 
+Description: 
 
 Property: ``````
 
@@ -779,4 +772,5 @@ Description: Adds a hold action to this entity. Once the action was completed it
 
 Property: ```ENH_HoldAction```
 
-DefaultValue: ```['','\a3\ui_f\data\igui\cfg\holdactions\holdaction_revive_ca.paa','\a3\ui_f\data\igui\cfg\holdactions\holdaction_revive_ca.paa','true','true','','','','',10,1000,false,true]```
+DefaultValue: ```['', '\a3\ui_f\data\IGUI\Cfg\holdactions\holdAction_revive_ca.paa', '\a3\ui_f\data\IGUI\Cfg\holdactions\holdAction_revive_ca.paa', 'true', 'true', '', '', '', '', 10, 1000, false, true]```
+
