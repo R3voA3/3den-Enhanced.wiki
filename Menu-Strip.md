@@ -1,19 +1,28 @@
-_**Number of added entries: 83**_
+<p align=center>
+  <b>Content</b><br>
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Menu-Strip#about-3den-enhanced">About 3den Enhanced</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Menu-Strip#placement-tools">Placement Tools</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Menu-Strip#debug-tools">Debug Tools</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Menu-Strip#loadout-tools">Loadout Tools</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Menu-Strip#gui-tools">GUI Tools</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Menu-Strip#utilities">Utilities</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Menu-Strip#miscellaneous-tools">Miscellaneous Tools</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Menu-Strip#community-wiki">Community Wiki</a> 
+</p>
+
+_**Number of added entries: 76**_
 ___
 
 
 # About 3den Enhanced
-### Forums
-Weblink: https://forums.bistudio.com/topic/188312-3den-enhanced/
-
 ### Changelog
 Weblink: https://steamcommunity.com/sharedfiles/filedetails/changelog/623475643
 
 ### Steam
 Weblink: https://steamcommunity.com/sharedfiles/filedetails/?id=623475643
 
-### Help Translating (GitHub)
-Weblink: https://github.com/RevoArma3/3den-Enhanced
+### Help Translating
+Weblink: https://github.com/R3voA3/3den-Enhanced/wiki/Translation
 
 ### Documentation
 Weblink: https://github.com/R3voA3/3den-Enhanced/wiki
@@ -48,6 +57,11 @@ Action: ```180 call ENH_fnc_setOrientation```
 Action: ```270 call ENH_fnc_setOrientation```
 
 # Debug Tools
+### Variable Viewer
+Action: ```findDisplay 313 createDisplay 'ENH_VariableViewer'```
+
+### 
+
 ### Log Game Info
 Action: ```call ENH_fnc_productInfo```
 
@@ -59,9 +73,6 @@ Action: ```call ENH_fnc_toggleMapIDs```
 
 ### Clear Chat
 Action: ```clearRadio```
-
-### View Latest RPT
-Action: ```findDisplay 313 createDisplay 'ENH_RPT'```
 
 # Loadout Tools
 ### Vehicle Inventory Manager
@@ -97,14 +108,8 @@ Action: ```1 call ENH_fnc_removeGear```
 Action: ```4 call ENH_fnc_removeGear```
 
 # GUI Tools
-### Export GUI Base Classes (All)
-Action: ```'' call BIS_fnc_exportGUIBaseClasses; ['ENH_DataCopied'] call BIS_fnc_3DENNotification```
-
-### Export GUI Base Classes (Default)
-Action: ```'Default' call BIS_fnc_exportGUIBaseClasses; ['ENH_DataCopied'] call BIS_fnc_3DENNotification```
-
-### Export GUI Base Classes (Eden only)
-Action: ```'3DEN' call BIS_fnc_exportGUIBaseClasses; ['ENH_DataCopied'] call BIS_fnc_3DENNotification```
+### Export GUI Base Classes
+Action: ```findDisplay 313 createDisplay 'ENH_ExportGUIDefines'```
 
 ### 
 
@@ -150,9 +155,6 @@ Action: ```findDisplay 313 createDisplay 'ENH_CfgSentencesBrowser'```
 ### Texture Finder
 Action: ```findDisplay 313 createDisplay 'ENH_TextureFinder'```
 
-### Variable Viewer
-Action: ```findDisplay 313 createDisplay 'ENH_VariableViewer'```
-
 ### 
 
 ### Briefing Editor
@@ -186,13 +188,13 @@ Action: ```call ENH_fnc_switchTime```
 Action: ```[] spawn ENH_fnc_toggleGrass```
 
 ### Toggle Simple Object
-Action: ```[['Object'],'objectIsSimple'] call ENH_fnc_toggleAttribute```
+Action: ```[['Object'], 'objectIsSimple'] call ENH_fnc_toggleAttribute```
 
 ### Toggle Simulation
-Action: ```[['Object'],'enableSimulation'] call ENH_fnc_toggleAttribute```
+Action: ```[['Object'], 'enableSimulation'] call ENH_fnc_toggleAttribute```
 
 ### Toggle Dynamic Simulation
-Action: ```[['Object','Group'],'dynamicSimulation'] call ENH_fnc_toggleAttribute```
+Action: ```[['Object', 'Group'], 'dynamicSimulation'] call ENH_fnc_toggleAttribute```
 
 ### Toggle Drawing of Building Positions
 Action: ```call ENH_fnc_toggleDrawBuildingPositions```
@@ -203,31 +205,17 @@ Action: ```call ENH_fnc_toggleDrawDLCIcons```
 ### Toggle AI Features
 Action: ```call ENH_fnc_toggleAIFeatures```
 
-# Community Help
-### KK's Blog
-Weblink: http://killzonekid.com/
+### 
 
-### Script Examples by Kylania
-Weblink: http://www.kylania.com/ex/
-
-### Scripting for Beginners
-Weblink: https://forums.bohemia.net/forums/topic/216796-arma-3-scripting-tutorials-from-gokitty1199im-sorry-buffaloboth-me/
-
-### Guide: Mission & Campaign making
-Weblink: https://forums.bistudio.com/topic/190820-thegens-guide-to-mission-campaign-making/
-
-### Focker's Scripting Tutorial
-Weblink: http://www.armaholic.com/page.php?id=20465
-
-### Scripting Examples by Foxhound International
-Weblink: http://foxhound.international/development.html
-
-### AI Compilation List by Gunter Severloh
-Weblink: https://forums.bistudio.com/topic/165560-ai-compilation-list-of-addonsmodsscripts-misc/
+### Create Trigger (Whole Map Coverage)
+Action: ```private _trigger = create3DENEntity ['Trigger', 'EmptyDetectorArea10x10', [worldSize / 2, worldSize / 2, 0]]; _trigger set3DENAttribute ['size3', [worldSize / 2, worldSize / 2, 0]]; ['ENH_ActionPerformed'] call BIS_fnc_3DENNotification```
 
 # Community Wiki
-### Functions Overview
-Weblink: https://community.bistudio.com/wiki/Functions_by_Functionality
+### Commands by Functionality
+Weblink: https://community.bistudio.com/wiki/Category:Scripting_Commands_by_Functionality
+
+### Functions by Functionality
+Weblink: https://community.bistudio.com/wiki/Category:Functions_by_Functionality
 
 ### Mission Presentation
 Weblink: https://community.bistudio.com/wiki/Mission_Presentation
