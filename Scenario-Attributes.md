@@ -4,19 +4,21 @@
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#visual-settings">Visual Settings</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#respawn">Respawn</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#dynamic-groups">Dynamic Groups</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#dynamic-ai-skill-settings">Dynamic AI Skill Settings</a> |        
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#dynamic-ai-skill-settings">Dynamic AI Skill Settings</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#camera">Camera</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#interface">Interface</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#debug-options">Debug Options</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#misc">Misc</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#music,-sound-&-radio-settings">Music, Sound & Radio Settings</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#ambient-flyby">Ambient Flyby</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#airdrop">Airdrop</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#ambient-flyby">Ambient Flyby</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#briefing">Briefing</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#establishing-shot">Establishing Shot</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#intro-text">Intro Text</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#custom-mission-endings">Custom Mission Endings</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#single-player-respawn">Single Player Respawn</a>
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#music,-sound-&-radio-settings">Music, Sound & Radio Settings</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Scenario-Attributes#single-player-respawn">Single Player Respawn</a> 
 </p>
+
 
 _**Number of added entries: 90**_
 ___
