@@ -52,8 +52,7 @@ The content of the userconfig file looks as follows:
 
 //Object Attributes
 //#define ENH_HIDE_ADDGUNLIGHT
-//#define ENH_HIDE_ADVANCEDDAMAGEUNIT
-//#define ENH_HIDE_ADVANCEDDAMAGEVEHICLE
+//#define ENH_HIDE_ADVANCEDDAMAGE
 //#define ENH_HIDE_AI
 //#define ENH_HIDE_ALLOWCREWINIMMOBILE
 //#define ENH_HIDE_ALLOWSPRINT
