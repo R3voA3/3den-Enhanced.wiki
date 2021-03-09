@@ -1,28 +1,28 @@
 **Thanks** to all the people who contributed to this project!
 
-* dixon13
-* dardothemaster
-* niquenensolentis
-* XerXesCZ
-* Artenis
-* KiritoKun223
 * 11RDP-LoupVert
-* arv187
-* Theassassinzz
-* Jason Bert
-* TaktischerSpeck
-* pokertour
-* Kofeina101
-* IllidanS4
 * 2RIMa-PapaBear
-* a1044438870
-* SynchronizedHD
-* GhostJumper
-* lex__1
+* Artenis
 * ConnorAU
-* shukari
-* Poslovitch
-* zagor64bz
-* Mr-Melker
+* GhostJumper
+* IllidanS4
+* Jason Bert
+* KiritoKun223
+* Kofeina101
 * Krzyciu
+* Mr-Melker
+* Poslovitch
+* SynchronizedHD
+* TaktischerSpeck
+* Theassassinzz
+* XerXesCZ
+* a1044438870
+* arv187
+* dardothemaster
+* dixon13
+* lex__1
 * mihuan-0
+* niquenensolentis
+* pokertour
+* shukari
+* zagor64bz
