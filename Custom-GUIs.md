@@ -2,6 +2,7 @@
   <b>Content</b><br>
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#3den-camera-positions">3DEN Camera Positions</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#3den-radio">3DEN Radio</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#3den-shortcuts">3DEN Shortcuts</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#cfgsentences-browser">CfgSentences Browser</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#scenario-attributes-manager">Scenario Attributes Manager</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#variable-viewer">Variable Viewer</a> |
@@ -13,95 +14,101 @@
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#functions-viewer">Functions Viewer</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#name-objects">Name Objects</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#placement-tools">Placement Tools</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#texture-finder">Texture Finder</a> 
-</p>
-
-<p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/3denCameraPositions.jpg">
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#texture-finder">Texture Finder</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#rpt-viewer">RPT Viewer</a>
 </p>
 
 # 3DEN Camera Positions
 The 3DEN Camera Positions GUI can be used to save points of interest for later reference.
+<p align="center">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/3denCameraPositions.jpg">
+</p>
 
 ***
+
+
+# 3DEN Radio
+3DEN Radio can be used to preview music tracks. Press CTRL + C to copy a class name of a music track while it is selected. Furthermore, music tracks can be added to the playlist in order to play them while editing. A track will be selected randomly from the playlist once the previously played one ends.
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/3denRadio.jpg">
 </p>
 
-# 3DEN Radio
-3DEN Radio can be used to preview music tracks. Press CTRL + C to copy a class name of a music track while it is selected. Furthermore, music tracks can be added to the playlist in order to play them while editing. A track will be selected randomly from the playlist once the previously played one ends.
+***
+
+# 3DEN Shortcuts
+A quick way to lookup shortcuts instead of searching through the menu strip or context menu.
+<p align="center">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/3DENShortcuts.jpg">
+</p>
 
 ***
+
+# CfgSentences Browser
+The CfgSentences Browser is an advanced tool. In case you want to add voice acting to your scenario you can use it to browse through CfgSentences and preview already existing dialogs. Pressing the copy button will export all relevant data needed for scripting to your clipboard.
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/cfgSentencesBrowser.jpg">
 </p>
 
-# CfgSentences Browser
-The CfgSentences Browser is an advanced tool. In case you want to add voice acting to your scenario you can use it to browse through CfgSentences and preview already existing dialogs. Pressing the copy button will export all relevant data needed for scripting to your clipboard.
-
 ***
+
+# Scenario Attributes Manager
+This GUI can be used to save scenario attribute values into a template. This template can then be loaded very easily when you start working on a new scenario. You can also apply single attribute values.
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/scenarioAttributesManager.jpg">
 </p>
 
-# Scenario Attributes Manager
-This GUI can be used to save scenario attribute values into a template. This template can then be loaded very easily when you start working on a new scenario. You can also apply single attribute values.        
-
 ***
+
+# Variable Viewer
+This GUI can be used to find variables in various different namespaces. It is also available during scenario preview if the **Debug Option** is enabled.
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/variableViewer.jpg">
 </p>
 
-# Variable Viewer
-This GUI can be used to find variables in various different namespaces. It is also available during scenario preview if the **Debug Option** is enabled.
-
 ***
-<p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/vehicleInventoryManager.jpg">
-</p>
 
-# Vehicle Inventory Manager
+# Vehicle Inventory Manager (VIM)
 This is probably one of the most anticipated tools by the 3den Enhanced community. While the default inventory attribute of Eden Editor is very clumsy to use, this GUI makes editing vehicle and ammobox inventories a breeze.
 Inventories can also be saved as templates to apply them easily the next time you need them.
+<p align="center">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/VIM.jpg">
+</p>
 
 ***
+
+# Add Action Creator
+This GUI allows beginners to quickly create an _addAction_. The content will be exported to the clipboard. For a documention of the command click the **?**.
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/addActionCreator.jpg">
 </p>
 
-# Add Action Creator
-This GUI allows beginners to quickly create an _addAction_. The content will be exported to the clipboard. For a documention of the command click the **?**.
-
 ***
+
+# Batch Replace
+Batch Replace allows you to quickly replace existing entities with the provided types. Want to quickly downgrade all T-80s to T-72s? Just select all T-80s and add the class name of the T-72 into the edit box and press _Replace_.
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/batchReplace.jpg">
 </p>
 
-# Batch Replace
-Batch Replace allows you to quickly replace existing entities with the provided types. Want to quickly downgrade all T-80s to T-72s? Just select all T-80s and add the class name of the T-72 into the edit box and press _Replace_.
-
 ***
-<p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/briefingEditor.jpg">
-</p>
 
 # Briefing Editor
 Always wanted to have a nicely formatted **briefing** or **task description**? Then the Briefing Editor is the tool for you. Just add the text and select the TAG you would like to add to the text. You can then 
 copy the content to your clipboard, ready to be used with **createDiaryRecord** or put the raw text into the **briefing attribute** or **task description module**.
+<p align="center">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/briefingEditor.jpg">
+</p>
 
 ***
-<p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/exportGUIBaseClasses.jpg">
-</p>
 
 # Export GUI Base Classes
 If you work on GUIs regularily, this will come in handy. Just select the classes you would like to export and the way you want them to be exported.
 The function will also include some files which might be of interest to you. Output looks like
+<p align="center">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/exportGUIBaseClasses.jpg">
+</p>
 
 ***
-<p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/functionsViewer.jpg">
-</p>
 
 # Functions Viewer
 The Functions Viewer is an essential tool for everyone who does scripting. Compared to the vanilla Functions Viewer, the enhanced version comes with the following additional features:
@@ -110,20 +117,20 @@ The Functions Viewer is an essential tool for everyone who does scripting. Compa
 * The left panel can be collapsed to get a better view on the function
 * Line numbers are displayed
 * A button to quickly open the official documentation of supported functions
+<p align="center">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/functionsViewer.jpg">
+</p>
 
 ***
-<p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/nameObjects.jpg">
-</p>
 
 # Name Objects
 Name objects allows you to quickly name multiple objects. Just select all objects you want to name. Set a prefix and define the start index. The name will look like that:
 `PREFIX_INDEX`
+<p align="center">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/nameObjects.jpg">
+</p>
 
 ***
-<p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/placementTools.jpg">
-</p>
 
 # Placement Tools
 The Placement Tools allow you to precisely place all selected objects. The following functionalities are available:
@@ -141,14 +148,26 @@ The Placement Tools allow you to precisely place all selected objects. The follo
 **The toolbar at the bottom of the UI will define the step size for each slider. If a step size of 0.0001 is selected, clicking on the left or right arrow of a slider will increment or decrement the value by 0.0001 m.**
 
 **By default, the center of every pattern is the center of your screen. To re-center click the button with the crosshair.**
+<p align="center">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/placementTools.jpg">
+</p>
 
 ***
-<p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/textureFinder.jpg">
-</p>
 
 # Texture Finder
 The Texture Viewer is a very useful tool if you are working on GUIs or other projects which you need some special icons or textures for. It scans through the complete config file and shows all used textures. Press CTRL+C to copy path of the selected item to your clipboard.
 
 **Naturally scanning the config file will take some time. The GUI will keep searching even when it is closed. Once the seach was finished, the textures are cached until the game is restarted.**
+<p align="center">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/textureFinder.jpg">
+</p>
+
+***
+
+# RPT Viewer
+Allows you to quickly view the latest .rpt file inside Eden Editor.
+<p align="center">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/RPTViewer.jpg">
+</p>
+
 ***
