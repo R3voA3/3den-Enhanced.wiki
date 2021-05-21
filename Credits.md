@@ -26,3 +26,4 @@
 * pokertour
 * shukari
 * zagor64bz
+* Counserf
