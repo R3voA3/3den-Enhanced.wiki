@@ -1,6 +1,6 @@
-### **Thanks...** 
-...to all the people who contributed to this project! Should you find yourself missing entirely or any information is incorrect, feel free to write me a message!
+**Thanks** to all the people who contributed to this project! 
 
+_Should you find yourself missing entirely or any information is incorrect, feel free to write me a message!_
 
 |Name | Field of Action|
 --- | --- |
