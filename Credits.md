@@ -4,7 +4,8 @@
 
 |Name | Field of Action|
 --- | --- |
-| 11RDP|LoupVert |
+| 11RDP | 
+| LoupVert |
 | 2RIMa |
 |PapaBear |
 | a1044438870 |
@@ -22,7 +23,7 @@
 | Krzyciu | Polish Translation |
 | lex__1 |
 | mihuan-0 | Chinese Translation |
-| Mr|Melker | German Translation |
+| Mr-Melker | German Translation |
 | niquenensolentis |
 | pokertour |
 | Poslovitch | French Translation |
@@ -31,4 +32,4 @@
 | TaktischerSpeck |
 | Theassassinzz |
 | XerXesCZ | Czech Translation |
-| zagor64bz 
+| zagor64bz | Italian Translation |
