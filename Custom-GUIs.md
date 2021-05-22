@@ -15,7 +15,8 @@
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#name-objects">Name Objects</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#placement-tools">Placement Tools</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#texture-finder">Texture Finder</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#rpt-viewer">RPT Viewer</a>
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#rpt-viewer">RPT Viewer</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#garrison">Garrison</a>
 </p>
 
 # 3DEN Camera Positions
@@ -168,6 +169,14 @@ The Texture Viewer is a very useful tool if you are working on GUIs or other pro
 Allows you to quickly view the latest .rpt file inside Eden Editor.
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/RPTViewer.jpg">
+</p>
+
+***
+
+# Garrison
+Allows you to quickly view the latest .rpt file inside Eden Editor.
+<p align="center">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/garrison_new.jpg">
 </p>
 
 ***
