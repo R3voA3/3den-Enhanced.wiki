@@ -174,7 +174,23 @@ Allows you to quickly view the latest .rpt file inside Eden Editor.
 ***
 
 # Garrison
-Allows you to quickly view the latest .rpt file inside Eden Editor.
+Fill buildings quickly with Eden editor entities. By default all entities are supported except markers.
+
+* Black- / Whitelist
+** Can be used to change from a blacklist to a whitelist and vise versa.
+
+* Classes
+** Classes of buildings which are either treated as whitelisted or blacklisten depending on the above setting. Classes need to be in the following format: class_1 class_2 class_n
+Values can also be separated by ",".
+
+* Coverage
+** Coverage setting defined how many building positions are going to be filled. If *Nearest building only* mode is selected, this setting is ignored and by default all positions are filled if possible.
+
+* Stance
+** Stance the units use. Default is automatic stance. See ingame tooltips.
+
+!!!WIP!!!
+
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/garrison_new.jpg">
 </p>
