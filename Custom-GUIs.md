@@ -196,3 +196,26 @@ Values can also be separated by ",".
 </p>
 
 ***
+
+# Zeus Addonds
+This GUI allows you to quickly pick which addons will be available to Zeus. 
+
+* CfgPatches
+** Tick the entries you want Zeus to access/not to access. Whether or not the selected entries will be available or removed from Zeus depends on the module's setting. See _Copy_. 
+
+* Content
+    * Upon selecting and entry on the left, this list will show all entities available in the currently selected patch.
+
+* Copy
+    * Upcon pressing the _Copy_ button, a new window will open which shows all CfgPatches entries. Click _Copy_ again to copy the entries to your clipboard.
+    * Now place a _Manage Addons_ module, set its _Mode_ to _Remove_ and paste the content of your clipboard into _Addon classes_. 
+    * Link the module to your _Game Master_ module.
+
+**Selection will be saved when the GUI is closed**
+
+
+<p align="center">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/zeusaddons.jpg">
+</p>
+
+***
