@@ -177,20 +177,33 @@ Allows you to quickly view the latest .rpt file inside Eden Editor.
 # Garrison
 Fill buildings quickly with Eden editor entities. By default all entities are supported except markers.
 
-* Black- / Whitelist
-** Can be used to change from a blacklist to a whitelist and vise versa.
+### Black- / Whitelist
+* Can be used to change from a blacklist to a whitelist and vise versa.
 
-* Classes
-** Classes of buildings which are either treated as whitelisted or blacklisten depending on the above setting. Classes need to be in the following format: class_1 class_2 class_n
+### Classes
+* Classes of buildings which are either treated as whitelisted or blacklisted depending on the above setting. Classes need to be in the following format: class_1 class_2 class_n
 Values can also be separated by ",".
 
-* Coverage
-** Coverage setting defined how many building positions are going to be filled. If *Nearest building only* mode is selected, this setting is ignored and by default all positions are filled if possible.
+### Coverage
+* Coverage setting defined how many building positions are going to be filled. If *Nearest building only* mode is selected, this setting is ignored and by default all positions are filled if possible.
 
-* Stance
-** Stance the units use. Default is automatic stance. See ingame tooltips.
+### Stance
+* Stance the units use. Default is automatic stance. See ingame tooltips.
 
-!!!WIP!!!
+### Mode
+* Closest Building only: Only the closest building to the center (ENH_Garrison_AreaHelper) will be garrisoned.
+* From Center: Positions closer to the center will be filled first.
+* Random Positions: A random position inside the area (ENH_Garrison_AreaHelper) will be picked for each entity.
+
+### Path
+* Disabled: Will disable the AI's path functionality.
+* Enabled: Will enable the AI's path functionality. (default)
+
+### Update Selection
+* Can be used to change the selected entities. By default the entities which were selected when the GUI was opened are only affected.
+
+### Cover Map Module
+* The Cover Map module serves as a helper module. All buildings inside its area are affected. You can use the area scaling widget to change its rotation and size. Buildings which fit the criteria (Blacklist/Whitelist) are also drawn in 3D. If you preview the scenario while the GUI is still opened, this module will not get deleted. Just delete it manually when you return to the editor environment.
 
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/garrison_new.jpg">
