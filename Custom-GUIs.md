@@ -16,7 +16,8 @@
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#placement-tools">Placement Tools</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#texture-finder">Texture Finder</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#rpt-viewer">RPT Viewer</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#garrison">Garrison</a>
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#garrison">Garrison</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#zeus-addons">Zeus Addons</a>
 </p>
 
 # 3DEN Camera Positions
@@ -197,25 +198,36 @@ Values can also be separated by ",".
 
 ***
 
-# Zeus Addonds
+# Zeus Addons
 This GUI allows you to quickly pick which addons will be available to Zeus. 
 
-* CfgPatches
-** Tick the entries you want Zeus to access/not to access. Whether or not the selected entries will be available or removed from Zeus depends on the module's setting. See _Copy_. 
+### CfgPatches
+* Tick the entries you want Zeus to access/not to access. Whether or not the selected entries will be available or removed from Zeus depends on the module's setting. See _Module Setup_. 
 
-* Content
-    * Upon selecting and entry on the left, this list will show all entities available in the currently selected patch.
+### Content
+* Upon selecting an entry on the left, this list will show all entities available in the currently selected patch.
 
-* Copy
-    * Upcon pressing the _Copy_ button, a new window will open which shows all CfgPatches entries. Click _Copy_ again to copy the entries to your clipboard.
-    * Now place a _Manage Addons_ module, set its _Mode_ to _Remove_ and paste the content of your clipboard into _Addon classes_. 
-    * Link the module to your _Game Master_ module.
+### Copy
+* Upcon pressing the _Copy_ button, a new window will open which shows all CfgPatches entries. Click _Copy_ again to copy the entries to your clipboard.
 
-**Selection will be saved when the GUI is closed**
+### Module Setup
+The value you have copied to your clipboard alone won't do much. In order to define which addons are available to Zeus further steps are required.
+* Place a _Game Master Module (ModuleCurator_F)_ 
+* Set the _Variable Name_ of this module to _Module_Zeus_1_
+* Place a _Manage Addons (ModuleCuratorAddAddons_F)_ module
+* Set _Assigned Zeus_ to _Module_Zeus_1_
+* Set the _Mode_ to _Remove_
+* Paste the content of your clipboard into the _Addon classes_ input field
+* Safe the settings
 
+All addons you have previously selected will now be removed for this Zeus module. You can repeat the steps above for other Game Master modules.
+
+### Notes
+* If you want to add all the addons you have previously exported you have to set _Default addons_ in the _Game Master_ module to _None_ and change the _Mode_ in the _Manage Addons_ module to _Add_!
+* Selection will be saved when the GUI is closed**
 
 <p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/zeusaddons.jpg">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/zeusAddons.jpg">
 </p>
 
 ***
