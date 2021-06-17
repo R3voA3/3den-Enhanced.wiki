@@ -21,6 +21,7 @@ _Should you find yourself missing entirely or any information is incorrect, feel
 | KiritoKun223 |
 | Kofeina101 | Polish Translation |
 | Krzyciu | Polish Translation |
+| Leopard20 | Providing his blank font |
 | lex__1 |
 | mihuan-0 | Chinese Translation |
 | Mr-Melker | German Translation |
