@@ -3,20 +3,21 @@
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#3den-camera-positions">3DEN Camera Positions</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#3den-radio">3DEN Radio</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#3den-shortcuts">3DEN Shortcuts</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#cfgsentences-browser">CfgSentences Browser</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#scenario-attributes-manager">Scenario Attributes Manager</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#variable-viewer">Variable Viewer</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#vehicle-inventory-manager">Vehicle Inventory Manager</a> |    
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#add-action-creator">Add Action Creator</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#batch-replace">Batch Replace</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#briefing-editor">Briefing Editor</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#export-gui-base-classes">Export GUI Base Classes</a> |        
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#cfgsentences-browser">CfgSentences Browser</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#create-object">Create Object</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#export-gui-base-classes">Export GUI Base Classes</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#functions-viewer">Functions Viewer</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#garrison">Garrison</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#name-objects">Name Objects</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#placement-tools">Placement Tools</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#texture-finder">Texture Finder</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#rpt-viewer">RPT Viewer</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#garrison">Garrison</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#scenario-attributes-manager">Scenario Attributes Manager</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#texture-finder">Texture Finder</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#variable-viewer">Variable Viewer</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#vehicle-inventory-manager">Vehicle Inventory Manager</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#zeus-addons">Zeus Addons</a>
 </p>
 
@@ -27,7 +28,6 @@ The 3DEN Camera Positions GUI can be used to save points of interest for later r
 </p>
 
 ***
-
 
 # 3DEN Radio
 3DEN Radio can be used to preview music tracks. Press CTRL + C to copy a class name of a music track while it is selected. Furthermore, music tracks can be added to the playlist in order to play them while editing. A track will be selected randomly from the playlist once the previously played one ends.
@@ -41,39 +41,6 @@ The 3DEN Camera Positions GUI can be used to save points of interest for later r
 A quick way to lookup shortcuts instead of searching through the menu strip or context menu.
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/3DENShortcuts.jpg">
-</p>
-
-***
-
-# CfgSentences Browser
-The CfgSentences Browser is an advanced tool. In case you want to add voice acting to your scenario you can use it to browse through CfgSentences and preview already existing dialogs. Pressing the copy button will export all relevant data needed for scripting to your clipboard.
-<p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/cfgSentencesBrowser.jpg">
-</p>
-
-***
-
-# Scenario Attributes Manager
-This GUI can be used to save scenario attribute values into a template. This template can then be loaded very easily when you start working on a new scenario. You can also apply single attribute values.
-<p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/scenarioAttributesManager.jpg">
-</p>
-
-***
-
-# Variable Viewer
-This GUI can be used to find variables in various different namespaces. It is also available during scenario preview if the **Debug Option** is enabled.
-<p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/variableViewer.jpg">
-</p>
-
-***
-
-# Vehicle Inventory Manager (VIM)
-This is probably one of the most anticipated tools by the 3den Enhanced community. While the default inventory attribute of Eden Editor is very clumsy to use, this GUI makes editing vehicle and ammobox inventories a breeze.
-Inventories can also be saved as templates to apply them easily the next time you need them.
-<p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/VIM.jpg">
 </p>
 
 ***
@@ -103,6 +70,23 @@ copy the content to your clipboard, ready to be used with **createDiaryRecord** 
 
 ***
 
+# CfgSentences Browser
+The CfgSentences Browser is an advanced tool. In case you want to add voice acting to your scenario you can use it to browse through CfgSentences and preview already existing dialogs. Pressing the copy button will export all relevant data needed for scripting to your clipboard.
+<p align="center">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/cfgSentencesBrowser.jpg">
+</p>
+
+***
+
+# Create Object
+This GUI is very useful if you want to create and object or a marker which is not available in Eden Editor through the Asset Browser.
+Select the type of entity you want to create and paste its classname into the edit field. Press OK to create the object.
+<p align="center">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/createObject.jpg">
+</p>
+
+***
+
 # Export GUI Base Classes
 If you work on GUIs regularily, this will come in handy. Just select the classes you would like to export and the way you want them to be exported.
 The function will also include some files which might be of interest to you. Output looks like
@@ -121,6 +105,43 @@ The Functions Viewer is an essential tool for everyone who does scripting. Compa
 * A button to quickly open the official documentation of supported functions
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/functionsViewer.jpg">
+</p>
+
+***
+
+# Garrison
+Fill buildings quickly with Eden editor entities. By default all entities are supported except markers.
+
+### Black- / Whitelist
+* Can be used to change from a blacklist to a whitelist and vise versa.
+
+### Classes
+* Classes of buildings which are either treated as whitelisted or blacklisted depending on the above setting. Classes need to be in the following format: class_1 class_2 class_n
+Values can also be separated by ",".
+
+### Coverage
+* Coverage setting defined how many building positions are going to be filled. If *Nearest building only* mode is selected, this setting is ignored and by default all positions are filled if possible.
+
+### Stance
+* Stance the units use. Default is automatic stance. See ingame tooltips.
+
+### Mode
+* Closest Building only: Only the closest building to the center (ENH_Garrison_AreaHelper) will be garrisoned.
+* From Center: Positions closer to the center will be filled first.
+* Random Positions: A random position inside the area (ENH_Garrison_AreaHelper) will be picked for each entity.
+
+### Path
+* Disabled: Will disable the AI's path functionality.
+* Enabled: Will enable the AI's path functionality. (default)
+
+### Update Selection
+* Can be used to change the selected entities. By default the entities which were selected when the GUI was opened are only affected.
+
+### Cover Map Module
+* The Cover Map module serves as a helper module. All buildings inside its area are affected. You can use the area scaling widget to change its rotation and size. Buildings which fit the criteria (Blacklist/Whitelist) are also drawn in 3D. If you preview the scenario while the GUI is still opened, this module will not get deleted. Just delete it manually when you return to the editor environment.
+
+<p align="center">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/garrison_new.jpg">
 </p>
 
 ***
@@ -164,6 +185,22 @@ The Placement Tools allow you to precisely place all selected objects. The follo
 
 ***
 
+# RPT Viewer
+Allows you to quickly view the latest .rpt file inside Eden Editor.
+<p align="center">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/RPTViewer.jpg">
+</p>
+
+***
+
+# Scenario Attributes Manager
+This GUI can be used to save scenario attribute values into a template. This template can then be loaded very easily when you start working on a new scenario. You can also apply single attribute values.
+<p align="center">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/scenarioAttributesManager.jpg">
+</p>
+
+***
+
 # Texture Finder
 The Texture Viewer is a very useful tool if you are working on GUIs or other projects which you need some special icons or textures for. It scans through the complete config file and shows all used textures. Press CTRL+C to copy path of the selected item to your clipboard.
 
@@ -174,47 +211,19 @@ The Texture Viewer is a very useful tool if you are working on GUIs or other pro
 
 ***
 
-# RPT Viewer
-Allows you to quickly view the latest .rpt file inside Eden Editor.
+# Variable Viewer
+This GUI can be used to find variables in various different namespaces. It is also available during scenario preview if the **Debug Option** is enabled.
 <p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/RPTViewer.jpg">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/variableViewer.jpg">
 </p>
 
 ***
 
-# Garrison
-Fill buildings quickly with Eden editor entities. By default all entities are supported except markers.
-
-### Black- / Whitelist
-* Can be used to change from a blacklist to a whitelist and vise versa.
-
-### Classes
-* Classes of buildings which are either treated as whitelisted or blacklisted depending on the above setting. Classes need to be in the following format: class_1 class_2 class_n
-Values can also be separated by ",".
-
-### Coverage
-* Coverage setting defined how many building positions are going to be filled. If *Nearest building only* mode is selected, this setting is ignored and by default all positions are filled if possible.
-
-### Stance
-* Stance the units use. Default is automatic stance. See ingame tooltips.
-
-### Mode
-* Closest Building only: Only the closest building to the center (ENH_Garrison_AreaHelper) will be garrisoned.
-* From Center: Positions closer to the center will be filled first.
-* Random Positions: A random position inside the area (ENH_Garrison_AreaHelper) will be picked for each entity.
-
-### Path
-* Disabled: Will disable the AI's path functionality.
-* Enabled: Will enable the AI's path functionality. (default)
-
-### Update Selection
-* Can be used to change the selected entities. By default the entities which were selected when the GUI was opened are only affected.
-
-### Cover Map Module
-* The Cover Map module serves as a helper module. All buildings inside its area are affected. You can use the area scaling widget to change its rotation and size. Buildings which fit the criteria (Blacklist/Whitelist) are also drawn in 3D. If you preview the scenario while the GUI is still opened, this module will not get deleted. Just delete it manually when you return to the editor environment.
-
+# Vehicle Inventory Manager (VIM)
+This is probably one of the most anticipated tools by the 3den Enhanced community. While the default inventory attribute of Eden Editor is very clumsy to use, this GUI makes editing vehicle and ammobox inventories a breeze.
+Inventories can also be saved as templates to apply them easily the next time you need them.
 <p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/garrison_new.jpg">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/VIM.jpg">
 </p>
 
 ***
