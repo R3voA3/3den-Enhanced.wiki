@@ -71,7 +71,7 @@ copy the content to your clipboard, ready to be used with **createDiaryRecord** 
 ***
 
 # CfgSentences Browser
-The CfgSentences Browser is an advanced tool. In case you want to add voice acting to your scenario you can use it to browse through CfgSentences and preview already existing dialogs. Pressing the copy button will export all relevant data needed for scripting to your clipboard.
+The CfgSentences Browser is an advanced tool. In case you want to add voice acting to your scenario you can use it to browse through CfgSentences and preview already existing conversations. Pressing the copy button will export all relevant data needed for scripting to your clipboard.
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/cfgSentencesBrowser.jpg">
 </p>
@@ -79,8 +79,11 @@ The CfgSentences Browser is an advanced tool. In case you want to add voice acti
 ***
 
 # Create Object
-This GUI is very useful if you want to create and object or a marker which is not available in Eden Editor through the Asset Browser.
-Select the type of entity you want to create and paste its classname into the edit field. Press OK to create the object.
+This GUI is very useful if you want to create an object or a marker that is not available in Eden Editor through the Asset Browser.
+1. Select the type of entity you want to create
+2. Paste its classname into the edit field
+3. Press OK to create the object.
+
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/createObject.jpg">
 </p>
