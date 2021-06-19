@@ -62,8 +62,35 @@ Batch Replace allows you to quickly replace existing entities with the provided 
 ***
 
 # Briefing Editor
-Always wanted to have a nicely formatted **briefing** or **task description**? Then the Briefing Editor is the tool for you. Just add the text and select the TAG you would like to add to the text. You can then 
-copy the content to your clipboard, ready to be used with **createDiaryRecord** or put the raw text into the **briefing attribute** or **task description module**.
+Always wanted to have a nicely formatted **briefing** or **task description**? Then the Briefing Editor is the tool for you. Just add the text and select the TAG you would like to add to the text.
+
+## Adding a TAG
+1. Select the text you want to wrap the TAG around or select the position in the text you want to place the TAG (linebreak)
+2. Select the TAG from the combo box
+3. When the TAG is selected, additional controls will be shown. Fill in these controls.
+4. When you are happy with your settings, press the *Add TAG* button
+
+### TAGs Description
+Visit [BI Wiki](https://community.bistudio.com/wiki/createDiaryRecord) and click the *Show text* button in the description.
+
+## Saving the text
+* The Subject, Title and Text are automatically saved when the GUI is closed and loaded when its opened
+* You can also create a Template which will be persistently stored for later use
+
+## Export the briefing
+Upon pressing the *Export* button a new window will open. The content of the window may look like this:
+```
+//Code (SQF)
+
+player createDiaryRecord ["Diary", ["Situation", "Short example test."], taskNull, "", true];
+
+//Raw Text (Briefing Attribute, Task Description)
+
+Short example test.
+```
+* The *code* is supposed to be executed
+* The *raw text* can be placed inside the *3den Enhanced Briefing Attribute*, the *Create Diary Record* module, the *Create Task* module and the *Set Task Description* module
+
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/briefingEditor.jpg">
 </p>
