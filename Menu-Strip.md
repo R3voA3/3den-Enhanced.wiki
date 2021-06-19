@@ -16,91 +16,91 @@ ___
 # About 3den Enhanced
 
 ## Changelog
-Description: *TBD*
+Description: Opens the Steam changelog.
 
 Weblink: https://steamcommunity.com/sharedfiles/filedetails/changelog/623475643
 
 ## Credits
-Description: *TBD*
+Description: Shows all contributors.
 
 Weblink: https://github.com/R3voA3/3den-Enhanced/wiki/Credits
 
 ## Documentation
-Description: *TBD*
+Description: Opens the 3den Enhanced documentation.
 
 Weblink: https://github.com/R3voA3/3den-Enhanced/wiki
 
 ## Help Translating
-Description: *TBD*
+Description: Opens 3den Enhanced documentation about translating.
 
 Weblink: https://github.com/R3voA3/3den-Enhanced/wiki/Translation
 
 ## Steam
-Description: *TBD*
+Description: Open 3den Enhanced Steam page.
 
 Weblink: https://steamcommunity.com/sharedfiles/filedetails/?id=623475643
 
 # Community Wiki
 
 ## Code Optimisation
-Description: *TBD*
+Description: Open commmunity wiki page about code optimisation.
 
 Weblink: https://community.bistudio.com/wiki/Code_Optimisation
 
 ## Commands by Functionality
-Description: *TBD*
+Description: Open commmunity wiki page about commands.
 
 Weblink: https://community.bistudio.com/wiki/Category:Scripting_Commands_by_Functionality
 
 ## Description.ext
-Description: *TBD*
+Description:  Open commmunity wiki page about code description.ext.
 
 Weblink: https://community.bistudio.com/wiki/Description.ext
 
 ## Functions by Functionality
-Description: *TBD*
+Description:  Open commmunity wiki page about functions.
 
 Weblink: https://community.bistudio.com/wiki/Category:Functions_by_Functionality
 
 ## Mission Optimisation
-Description: *TBD*
+Description:  Open commmunity wiki page about mission optimisation.
 
 Weblink: https://community.bistudio.com/wiki/Mission_Optimisation
 
 ## Mission Presentation
-Description: *TBD*
+Description:  Open commmunity wiki page about mission presentation.
 
 Weblink: https://community.bistudio.com/wiki/Mission_Presentation
 
 ## Multiplayer Scripting
-Description: *TBD*
+Description:  Open commmunity wiki page about multiplayer scripting.
 
 Weblink: https://community.bistudio.com/wiki/Multiplayer_Scripting
 
 # Debug Tools
 
 ## Clear Chat
-Description: *TBD*
+Description: Clears all system messages from the chat window.
 
 Action: ```clearRadio```
 
 ## Create Object
-Description: *TBD*
+Description: Opens a GUI which allows you to spawn objects normally not available in Eden Editor. See GUI documentation for detailed information.
 
 Action: ```findDisplay 313 createDisplay 'ENH_CreateObject'```
 
 ## Log Game Info
-Description: *TBD*
+Description: Logs various information about the game.
 
 Action: ```call ENH_fnc_productInfo```
 
 ## Recompile Functions
-Description: *TBD*
+Description: Recompiles all functions. See BIS_fnc_recompile on the community wiki.
 
 Action: ```1 call BIS_fnc_recompile; ['ENH_actionPerformed'] call BIS_fnc_3DENNotification```
 
 ## RPT Viewer
-Description: *TBD*
+Description: Opens the RPT Viewer. See GUI documentation for detailed information.
 
 Action: ```'open' call ENH_fnc_RPTViewer```
 
@@ -110,277 +110,277 @@ Description: *TBD*
 Action: ```call ENH_fnc_toggleMapIDs```
 
 ## Variable Viewer
-Description: *TBD*
+Description: Opens the Variable Viewer. See GUI documentation for detailed information.
 
 Action: ```findDisplay 313 createDisplay 'ENH_VariableViewer'```
 
 # GUI Tools
 
 ## Export GUI Base Classes
-Description: *TBD*
+Description: Open a GUI to export GUI base classes. See GUI documentation for detailed information.
 
 Action: ```findDisplay 313 createDisplay 'ENH_ExportGUIDefines'```
 
 ## Open GUI Test Grids
-Description: *TBD*
+Description: Opens a GUI for testing different UI grids.
 
 Action: ```findDisplay 313 createDisplay 'RscTestGrids'```
 
 ## View Control Styles
-Description: *TBD*
+Description: Opens a GUI that shows control styles.
 
 Action: ```findDisplay 313 createDisplay 'RscTestControlStyles'```
 
 ## View Control Types
-Description: *TBD*
+Description: Opens a GUI that shows control types.
 
 Action: ```findDisplay 313 createDisplay 'RscTestControlTypes'```
 
 # Loadout Tools
 
 ## Apply Loadout/s
-Description: *TBD*
+Description: Apply copied loadout to all selected entities.
 
 Action: ```'apply' call ENH_fnc_loadoutTool```
 
 ## Copy Loadout/s
-Description: *TBD*
+Description: Copies loadout of all selected entities.
 
 Action: ```'copy' call ENH_fnc_loadoutTool```
 
 ## Export Loadout (CfgRespawnInventory)
-Description: *TBD*
+Description: Exports loadout in CfgRespawnInventory format. 
 
 Action: ```false call ENH_fnc_exportLoadout```
 
 ## Export Loadout (Config)
-Description: *TBD*
+Description: Exports loadout in config format.
 
 Action: ```true call ENH_fnc_exportLoadout```
 
 ## Remove Everything
-Description: *TBD*
+Description: Clear inventory of all selected entities.
 
 Action: ```7 call ENH_fnc_removeGear```
 
 ## Remove Goggles
-Description: *TBD*
+Description: Removes goggles of all selected entities.
 
 Action: ```0 call ENH_fnc_removeGear```
 
 ## Remove Headgear
-Description: *TBD*
+Description: Removes headgear of all selected entities.
 
 Action: ```1 call ENH_fnc_removeGear```
 
 ## Remove NVGs
-Description: *TBD*
+Description: Removes NVG of all selected entities.
 
 Action: ```2 call ENH_fnc_removeGear```
 
 ## Remove Vests
-Description: *TBD*
+Description: Removes vest of all selected entities.
 
 Action: ```3 call ENH_fnc_removeGear```
 
 ## Remove Weapons
-Description: *TBD*
+Description: Removes weapons of all selected entities.
 
 Action: ```4 call ENH_fnc_removeGear```
 
 ## Vehicle Inventory Manager
-Description: *TBD*
+Description: Opes the Vehicle Inventory Manager. See GUI documentation for detailed information.
 
 Action: ```call ENH_fnc_VIM_open```
 
 # Miscellaneous Tools
 
 ## Create Trigger (Whole Map Coverage)
-Description: *TBD*
+Description: Creates a trigger which covers exactly the whole map.
 
 Action: ```private _trigger = create3DENEntity ['Trigger', 'EmptyDetectorArea10x10', [worldSize / 2, worldSize / 2, 0]]; _trigger set3DENAttribute ['size3', [worldSize / 2, worldSize / 2, 0]]; ['ENH_ActionPerformed'] call BIS_fnc_3DENNotification```
 
 ## Delete Empty Layers
-Description: *TBD*
+Description: Removes all empty layers. Execute multiple times if empty sub-layers exist.
 
 Action: ```call ENH_fnc_deleteEmptyLayers```
 
 ## Export Mission Parameters
-Description: *TBD*
+Description: Exports mission parameters. See [Mission Parameters](https://community.bistudio.com/wiki/Mission_Parameters) for more information.
 
 Action: ```call ENH_fnc_exportMissionParams```
 
 ## Generate Steam Mission Description
-Description: *TBD*
+Description: Creates a generic mission description for Steam. Opens publish mission interface.
 
 Action: ```[] spawn ENH_fnc_generateSteamMissionDescription```
 
 ## Switch Time
-Description: *TBD*
+Description: Switches the time and weather in Eden Editor so editing can be done with best visibility. Changes are not applied to the scenario. Press again to revert.
 
 Action: ```call ENH_fnc_switchTime```
 
 ## Toggle AI Features
-Description: *TBD*
+Description: Will toggle all AI features (Inverse their state).
 
 Action: ```call ENH_fnc_toggleAIFeatures```
 
 ## Toggle Drawing of Building Positions
-Description: *TBD*
+Description: Draws building positions of nearby buildings.
 
 Action: ```call ENH_fnc_toggleDrawBuildingPositions```
 
 ## Toggle Drawing of DLC Icons
-Description: *TBD*
+Description: Draws DLC icons of all nearby entities.
 
 Action: ```call ENH_fnc_toggleDrawDLCIcons```
 
 ## Toggle Drawing of Vehicle Hitpoints
-Description: *TBD*
+Description: Draws hitpoints of selected entity.
 
 Action: ```call ENH_fnc_toggleDrawHitpoints```
 
 ## Toggle Dynamic Simulation
-Description: *TBD*
+Description: Toggles dynamic simulation of all selected entities.
 
 Action: ```[['Object', 'Group'], 'dynamicSimulation'] call ENH_fnc_toggleAttribute```
 
 ## Toggle Grass
-Description: *TBD*
+Description: Hides grass in Eden Editor.
 
 Action: ```[] spawn ENH_fnc_toggleGrass```
 
 ## Toggle Marker Alpha
-Description: *TBD*
+Description: Changes the marker alpha of markers to 1. That way they can be selected if marker alpha was 0 before. This change is applied to the scenario so make sure to undo the effect by using the tool again.
 
 Action: ```call ENH_fnc_toggleMarkerAlpha```
 
 ## Toggle Playable State
-Description: *TBD*
+Description: Toggles playable state of all selected entities.
 
 Action: ```[['Object'], 'ControlMP'] call ENH_fnc_toggleAttribute```
 
 ## Toggle Simple Object
-Description: *TBD*
+Description: Toggles simple object state of all selected entities.
 
 Action: ```[['Object'], 'objectIsSimple'] call ENH_fnc_toggleAttribute```
 
 ## Toggle Simulation
-Description: *TBD*
+Description: Toggles simulation of all selected entities.
 
 Action: ```[['Object'], 'enableSimulation'] call ENH_fnc_toggleAttribute```
 
 # Placement Tools
 
 ## Orientate East
-Description: *TBD*
+Description: Orients all selected entities to east.
 
 Action: ```90 call ENH_fnc_setOrientation```
 
 ## Orientate North
-Description: *TBD*
+Description: Orients all selected entities to north.
 
 Action: ```0 call ENH_fnc_setOrientation```
 
 ## Orientate South
-Description: *TBD*
+Description: Orients all selected entities to south.
 
 Action: ```180 call ENH_fnc_setOrientation```
 
 ## Orientate West
-Description: *TBD*
+Description: Orients all selected entities to west.
 
 Action: ```270 call ENH_fnc_setOrientation```
 
 ## Placement Tool
-Description: *TBD*
+Description: Opens Placement Tool GUI. See GUI documentation for detailed information.
 
 Action: ```call ENH_fnc_placementTools_createDisplay```
 
 ## Randomise Direction
-Description: *TBD*
+Description: Randomises direction of all selected entities.
 
 Action: ```-1 call ENH_fnc_setOrientation```
 
 ## Reverse Direction
-Description: *TBD*
+Description: Reverses direction of all selected entities.
 
 Action: ```-2 call ENH_fnc_setOrientation```
 
 # Utilities
 
 ## 3DEN Camera Positions
-Description: *TBD*
+Description: Opens 3DEN Camera Positions GUI. See GUI documentation for detailed information.
 
 Action: ```findDisplay 313 createDisplay 'ENH_3DENCamPositions'```
 
 ## 3DEN Radio
-Description: *TBD*
+Description: Opens 3DEN Radio. See GUI documentation for detailed information.
 
 Action: ```findDisplay 313 createDisplay 'ENH_3DENRadio'```
 
 ## Action Creator
-Description: *TBD*
+Description: Opens Action Creator GUI. See GUI documentation for detailed information.
 
 Action: ```findDisplay 313 createDisplay 'ENH_ActionCreator'```
 
 ## Batch Replace
-Description: *TBD*
+Description: Opens Batch Replace GUI. See GUI documentation for detailed information.
 
 Action: ```call ENH_fnc_batchReplace_createDisplay```
 
 ## Briefing Editor
-Description: *TBD*
+Description: Opens the Briefing Editor. See GUI documentation for detailed information.
 
 Action: ```findDisplay 313 createDisplay 'ENH_briefingEditor'```
 
 ## CfgDisabled Commands Template Generator
-Description: *TBD*
+Description: See [Arma 3: Utilities](https://community.bistudio.com/wiki/Arma_3:_Utilities)
 
 Action: ```[] execVM 'A3\Functions_F\Debug\Utilities\utility_cfgDisabledCommands.sqf'```
 
 ## CfgSentences Browser
-Description: *TBD*
+Description: Opens the CfgSentences Browser. See GUI documentation for detailed information.
 
 Action: ```findDisplay 313 createDisplay 'ENH_CfgSentencesBrowser'```
 
 ## Jukebox
-Description: *TBD*
+Description: See [Arma 3: Utilities](https://community.bistudio.com/wiki/Arma_3:_Utilities)
 
 Action: ```[] execVM 'A3\Functions_F\Debug\Utilities\utility_jukebox.sqf'```
 
 ## Manage Zeus Addons
-Description: *TBD*
+Description: Opens the Mange Zeus Addons GUI. See GUI documentation for detailed information.
 
 Action: ```call ENH_fnc_zeusAddons```
 
 ## Moon Phases
-Description: *TBD*
+Description: See [Arma 3: Utilities](https://community.bistudio.com/wiki/Arma_3:_Utilities)
 
 Action: ```[] execVM 'A3\Functions_F\Debug\Utilities\utility_moonPhases.sqf'```
 
 ## Name Objects
-Description: *TBD*
+Description: Opens the Name Objects GUI. See GUI documentation for detailed information.
 
 Action: ```findDisplay 313 createDisplay 'ENH_NameObjects'```
 
 ## Print Config
-Description: *TBD*
+Description: See [Arma 3: Utilities](https://community.bistudio.com/wiki/Arma_3:_Utilities)
 
 Action: ```[] execVM 'A3\Functions_F\Debug\Utilities\utility_printConfig.sqf'```
 
 ## Scenario Attributes Manager
-Description: *TBD*
+Description: Opens the Scenario Attributes Manager. See GUI documentation for detailed information.
 
 Action: ```findDisplay 313 createDisplay 'ENH_SAM'```
 
 ## Script Commands
-Description: *TBD*
+Description: See [Arma 3: Utilities](https://community.bistudio.com/wiki/Arma_3:_Utilities)
 
 Action: ```[] execVM 'A3\Functions_F\Debug\Utilities\utility_scriptCommands.sqf'```
 
 ## Texture Finder
-Description: *TBD*
+Description: Opens the Texture Finder. See GUI documentation for detailed information.
 
 Action: ```findDisplay 313 createDisplay 'ENH_TextureFinder'```
 
