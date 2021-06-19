@@ -1,6 +1,32 @@
+<p align=center>
+  <b>Content</b><br>
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu#create-extraction">Create Extraction</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu#delete-crew">Delete Crew</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu#garrison-buildings">Garrison Buildings</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu#log-faction-names-to-clipboard">Log Faction Names to Clipboard</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu#log-classes-as-string-to-clipboard">Log Classes as String to Clipboard</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu#log-positions-(3d)-to-clipboard">Log Positions (3D) to Clipboard</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu#log-positions-(2d)-to-clipboard">Log Positions (2D) to Clipboard</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu#log-grid-position-to-clipboard">Log Grid Position to Clipboard</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu#log-3den-entity-ids-to-clipboard">Log 3DEN Entity IDs to Clipboard</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu#log-variable-names-to-clipboard">Log Variable Names to Clipboard</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu#log-object-info">Log Object Info</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu#measure-distance">Measure Distance</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu#module-information">Module Information</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu#set-player-as-trigger-owner">Set Player as Trigger Owner</a> 
+</p>
+
 _**Number of added entries: 14**_
 ___
 
+# Create Extraction
+**Description:** Creates a simple extraction setup with the selected vehicle (car, tank, helicopter, boat). The GUI allows further settings. See GUI documentation on this wiki.
+
+# Delete Crew
+**Description:** Deletes the crew of all selected vehicle entities.
+
+# Garrison Buildings
+**Description:** Quickly moves selected entities (units, vehicles, ammo boxes, ...) into nearby buildings. The GUI allows further settings. See GUI documentation on this wiki.
 
 # Log Faction Names to Clipboard
 **Description:** Copies all faction names of all selected entities to the clipboard. 
@@ -194,7 +220,6 @@ TEXTURES:
 ANIMATION NAMES:
 []
 ```
-
 # Measure Distance
 **Description:** Measures the distance between two points and displays the as notification with an estimated travel time.
 1. Select the first position
@@ -205,14 +230,5 @@ ANIMATION NAMES:
 # Module Information
 **Description:** Display some information about the selected module.
 
-# Garrison Buildings
-**Description:** Quickly moves selected entities (units, vehicles, ammo boxes, ...) into nearby buildings. The GUI allows further settings. See GUI documentation on this wiki.
-
-# Create Extraction
-**Description:** Creates a simple extraction setup with the selected vehicle (car, tank, helicopter, boat). The GUI allows further settings. See GUI documentation on this wiki.
-
 # Set Player as Trigger Owner
 **Description:** Sets the player entity as trigger owner.
-
-# Delete Crew
-**Description:** Deletes the crew of all selected vehicle entities.
