@@ -2,7 +2,7 @@ _**Number of added entries: 14**_
 ___
 
 
-## Log Faction Names to Clipboard
+# Log Faction Names to Clipboard
 **Description:** Copies all faction names of all selected entities to the clipboard. 
 
 **Format:** 
@@ -12,7 +12,7 @@ ___
 "IND_E_F", 
 ...`
 
-## Log Classes as String to Clipboard
+# Log Classes as String to Clipboard
 **Description:** Copies the class names of all selected entities to the clipboard. 
 
 **Format:** 
@@ -20,7 +20,7 @@ ___
 "classname_2", 
 ...`
 
-## Log Positions (3D) to Clipboard
+# Log Positions (3D) to Clipboard
 **Description:** Copies the **3D** positions of all selected entities to the clipboard. 
 
 **Format:**
@@ -28,7 +28,7 @@ ___
 [x2, y2, z2], 
 ...`
 
-## Log Positions (2D) to Clipboard
+# Log Positions (2D) to Clipboard
 **Description:** Copies the **2D** positions of all selected entities to the clipboard.
 
 **Format:** 
@@ -37,7 +37,7 @@ ___
 [x2, y2], 
 ...`
 
-## Log Grid Position to Clipboard
+# Log Grid Position to Clipboard
 **Description:** Copies the grid positions of all selected entities to the clipboard. 
 
 **Format:**
@@ -45,7 +45,7 @@ ___
 "037041", 
 ...`
 
-## Log 3DEN Entity IDs to Clipboard
+# Log 3DEN Entity IDs to Clipboard
 **Description:** Copies the Eden IDs of all selected entities to the clipboard. 
 
 **Format:**
@@ -54,7 +54,7 @@ ___
 13859, 
 ...`
 
-## Log Variable Names to Clipboard
+# Log Variable Names to Clipboard
 **Description:** Copies the variables of all selected entities to the clipboard. 
 
 **Format:**
@@ -62,7 +62,7 @@ ___
 "varName_2", 
 ...`
 
-## Log Object Info
+# Log Object Info
 **Description:** Gets various information about the selected entities and inserts them into a GUI for easy copying.
 
 **Format:**
@@ -195,23 +195,24 @@ ANIMATION NAMES:
 []
 ```
 
-## Measure Distance
+# Measure Distance
 **Description:** Measures the distance between two points and displays the as notification with an estimated travel time.
 1. Select the first position
 2. Select the second position
+
 **Works both in 3D scene and map view**
 
-## Module Information
+# Module Information
 **Description:** Display some information about the selected module.
 
-## Garrison Buildings
-**Description:** Quickly moves selected entites (units, vehicles, ammo boxes, ...) into nearby buildings. The GUI allows further settings. See GUI documentation on this wiki.
+# Garrison Buildings
+**Description:** Quickly moves selected entities (units, vehicles, ammo boxes, ...) into nearby buildings. The GUI allows further settings. See GUI documentation on this wiki.
 
-## Create Extraction
+# Create Extraction
 **Description:** Creates a simple extraction setup with the selected vehicle (car, tank, helicopter, boat). The GUI allows further settings. See GUI documentation on this wiki.
 
-## Set Player as Trigger Owner
+# Set Player as Trigger Owner
 **Description:** Sets the player entity as trigger owner.
 
-## Delete Crew
+# Delete Crew
 **Description:** Deletes the crew of all selected vehicle entities.
