@@ -1,6 +1,18 @@
+<p align=center>
+  <b>Content</b><br>
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-General#misc">Misc</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-General#airdrop">Airdrop</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-General#ambient-flyby">Ambient Flyby</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-General#briefing">Briefing</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-General#establishing-shot">Establishing Shot</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-General#intro-text">Intro Text</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-General#custom-mission-endings">Custom Mission Endings</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-General#music,-sound-&-radio-settings">Music, Sound & Radio Settings</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-General#single-player-respawn">Single Player Respawn</a> 
+</p>
+
 _**Number of added entries: 39**_
 ___
-
 
 # Misc
 
