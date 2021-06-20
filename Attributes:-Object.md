@@ -5,7 +5,7 @@ ___
 # Transformation
 
 ## Scale
-Description: Scale
+Description: Scales the size of the object. Only works for objects without simulation.
 
 Property: ```ENH_objectScaling```
 
