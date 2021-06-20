@@ -1,8 +1,8 @@
 <p align=center>
   <b>Content</b><br>
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes%3A-Multiplayer/_edit#respawn">Respawn</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes%3A-Multiplayer/_edit#dynamic-groups">Dynamic Groups</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes%3A-Multiplayer/_edit#dynamic-ai-skill-settings">Dynamic AI Skill Settings</a> 
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Multiplayer#respawn">Respawn</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Multiplayer#dynamic-groups">Dynamic Groups</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Multiplayer#dynamic-ai-skill-settings">Dynamic AI Skill Settings</a> 
 </p>
 
 _**Number of added entries: 8**_
