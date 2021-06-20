@@ -11,18 +11,15 @@ Property: ```ENH_TaskPatrol```
 
 DefaultValue: ```0```
 
-Data Type: SCALAR
-
 # Group Marker
 
-Description: Shows the groups position on the map.The position is updated every second. If the group becomes empty, the marker gets deleted. The update process can be paused by setting the variable 'ENH_GroupMarker_Update' in the group's namespace to false.
+Description: Shows the groups position on the map. The position is updated every second. If the group becomes empty, the marker gets deleted. The update process can be paused by setting the variable 'ENH_GroupMarker_Update' in the group's namespace to false.
 
 ## Group Marker
+Description: Shows the groups position on the map. The position is updated every second. If the group becomes empty, the marker gets deleted. The update process can be paused by setting the variable 'ENH_GroupMarker_Update' in the group's namespace to false.
 
 Property: ```ENH_groupMarker```
 
 
 DefaultValue: ```['', 'Default', groupID _this, true]```
-
-Data Type: ARRAY
 
