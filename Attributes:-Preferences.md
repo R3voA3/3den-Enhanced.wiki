@@ -1,6 +1,12 @@
+<p align=center>
+  <b>Content</b><br>
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Preferences#camera">Camera</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Preferences#interface">Interface</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Preferences#debug-options">Debug Options</a> 
+</p>
+
 _**Number of added entries: 42**_
 ___
-
 
 # Camera
 
