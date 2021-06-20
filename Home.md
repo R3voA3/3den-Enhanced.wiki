@@ -17,7 +17,7 @@
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Multiplayer">Attributes: Multiplayer</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Object">Attributes: Object</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Group">Attributes: Group</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Preferences">Attributes: Preferences</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Preferences">Attributes: Preferences</a>
 </p>
 
 <p align="center">
