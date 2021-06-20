@@ -1,6 +1,11 @@
+<p align=center>
+  <b>Content</b><br>
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes%3A-Group/_edit#state">State</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes%3A-Group/_edit#group-marker">Group Marker</a> 
+</p>
+
 _**Number of added entries: 3**_
 ___
-
 
 # State
 
