@@ -1,3 +1,9 @@
+<p align=center>
+  <b>Content</b><br>
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Environment#date">Date</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Environment#visual-settings">Visual Settings</a> 
+</p>
+
 _**Number of added entries: 4**_
 ___
 
