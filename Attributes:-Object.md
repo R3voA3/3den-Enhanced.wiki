@@ -1,6 +1,18 @@
+<p align=center>
+  <b>Content</b><br>
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Object#transformation">Transformation</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Object#states">States</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Object#special-states">Special States</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Object#equipment-storage">Equipment Storage</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Object#advanced-damage">Advanced Damage</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Object#ambient-animations">Ambient Animations</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Object#ai">AI</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Object#unit-traits">Unit Traits</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Object#hold-action">Hold Action</a> 
+</p>
+
 _**Number of added entries: 62**_
 ___
-
 
 # Transformation
 
