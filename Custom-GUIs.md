@@ -17,7 +17,7 @@
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#scenario-attributes-manager">Scenario Attributes Manager</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#texture-finder">Texture Finder</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#variable-viewer">Variable Viewer</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#vehicle-inventory-manager">Vehicle Inventory Manager</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#vehicle-inventory-manager (VIM)">Vehicle Inventory Manager</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#zeus-addons">Zeus Addons</a>
 </p>
 
