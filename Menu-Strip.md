@@ -307,6 +307,50 @@ Description: Reverses direction of all selected entities.
 
 Action: ```-2 call ENH_fnc_setOrientation```
 
+## Align to X+
+Description: Aligns all selected entities with the farthest east entity.
+
+Action: ```[0] call ENH_fnc_alignEntities```
+
+## Align to X-
+Description: Aligns all selected entities with the farthest west entity.
+
+Action: ```[0, false] call ENH_fnc_alignEntities```
+
+## Align to Y+
+Description: Aligns all selected entities with the farthest north entity.
+
+Action: ```[1] call ENH_fnc_alignEntities```
+
+## Align to Y-
+Description: Aligns all selected entities with the farthest south entity.
+
+Action: ```[1, false] call ENH_fnc_alignEntities```
+
+## Align to Z+
+Description: Aligns all selected entities with the highest entity.
+
+Action: ```[2] call ENH_fnc_alignEntities```
+
+## Align to Z-
+Description: Aligns all selected entities with the lowest entity.
+
+Action: ```[2, false] call ENH_fnc_alignEntities```
+
+## Space along X-Axis
+Description: Spaces all selected entities equally along the X-axis.
+
+Action: ```0 call ENH_fnc_spaceEqually```
+
+## Space along Y-Axis
+Description: Spaces all selected entities equally along the y-axis.
+
+Action: ```1 call ENH_fnc_spaceEqually```
+
+## Space along Z-Axis
+Description: Spaces all selected entities equally along the z-axis.
+
+
 # Utilities
 
 ## 3DEN Camera Positions
