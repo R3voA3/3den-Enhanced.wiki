@@ -261,6 +261,104 @@ This GUI can be used to find variables in various different namespaces. It is al
 # Vehicle Inventory Manager (VIM)
 This is probably one of the most anticipated tools by the 3den Enhanced community. While the default inventory attribute of Eden Editor is very clumsy to use, this GUI makes editing vehicle and ammobox inventories a breeze.
 Inventories can also be saved as templates to apply them easily the next time you need them.
+This UI is the Vehicle Inventory Manager. It uses the vanilla inventory attribute but allows for more customization and an easier setup.
+
+## Menu Strip
+### Export
+#### Export to SQF
+This option exports the current inventory in SQF format. The exported script looks like this. You can easier place this directly into an entities init field or use it in a script. Don't forget to replace *this* if you use it inside a script.
+```
+if !(local this) exitWith {};
+
+clearWeaponCargoGlobal this;
+clearMagazineCargoGlobal this;
+clearItemCargoGlobal this;
+clearBackpackCargoGlobal this;
+
+{
+  this addWeaponCargoGlobal _x;
+} forEach [["arifle_MX_F", 2], ["arifle_MX_GL_F", 1], ["arifle_MX_SW_F", 1], ["srifle_EBR_F", 1], ["srifle_LRR_F", 1], ["srifle_DMR_02_F", 1], ["launch_NLAW_F", 1]];
+
+...
+```
+
+#### Export to ACE Arsenal
+This option exports the current inventory in ACE Arsenal format. Read [ACE Documention](https://ace3mod.com/wiki/framework/arsenal-framework.html#11-adding-virtual-items)
+
+```
+["arifle_MX_F", "arifle_MX_GL_F", "arifle_MX_SW_F", "srifle_EBR_F", "srifle_LRR_F", "srifle_DMR_02_F", "launch_NLAW_F", "30Rnd_65x39_caseless_mag", "100Rnd_65x39_caseless_mag", "20Rnd_762x51_Mag", "7Rnd_408_Mag", "10Rnd_338_Mag", "1Rnd_HE_Grenade_shell", "3Rnd_HE_Grenade_shell", "1Rnd_Smoke_Grenade_shell", "1Rnd_SmokeGreen_Grenade_shell", "Chemlight_green", "NLAW_F", "Laserbatteries", "HandGrenade", "MiniGrenade", "SmokeShell", "SmokeShellGreen", "UGL_FlareWhite_F", "UGL_FlareGreen_F", "FirstAidKit", "Binocular", "Laserdesignator", "optic_Holosight", "optic_Hamr", "optic_SOS", "optic_NVS", "optic_tws", "acc_flashlight", "Medikit", "ToolKit", "MineDetector", "bipod_01_F_blk", "bipod_01_F_mtp", "bipod_01_F_snd", "B_Kitbag_rgr"]
+```
+
+#### Export to Arsenal
+This option will export the current inventory SQF. However, this time it will use the Arsenal functions and all inventory items will be limitless available.
+
+```
+if !(local this) exitWith {};
+
+[this, ["FirstAidKit", "Binocular", "Laserdesignator", "optic_Holosight", "optic_Hamr", "optic_SOS", "optic_NVS", "optic_tws", "acc_flashlight", "Medikit", "ToolKit", "MineDetector", "bipod_01_F_blk", "bipod_01_F_mtp", "bipod_01_F_snd"], true, true, 1, 0] call BIS_fnc_addVirtualItemCargo;
+
+[this, ["arifle_MX_F", "arifle_MX_GL_F", "arifle_MX_SW_F", "srifle_EBR_F", "srifle_LRR_F", "srifle_DMR_02_F", "launch_NLAW_F"], true, true, 1, 1] call BIS_fnc_addVirtualItemCargo;
+
+[this, ["30Rnd_65x39_caseless_mag", "100Rnd_65x39_caseless_mag", "20Rnd_762x51_Mag", "7Rnd_408_Mag", "10Rnd_338_Mag", "1Rnd_HE_Grenade_shell", "3Rnd_HE_Grenade_shell", "1Rnd_Smoke_Grenade_shell", "1Rnd_SmokeGreen_Grenade_shell", "Chemlight_green", "NLAW_F", "Laserbatteries", "HandGrenade", "MiniGrenade", "SmokeShell", "SmokeShellGreen", "UGL_FlareWhite_F", "UGL_FlareGreen_F"], true, true, 1, 2] call BIS_fnc_addVirtualItemCargo;
+
+[this, ["B_Kitbag_rgr"], true, true, 1, 3] call BIS_fnc_addVirtualItemCargo;
+```
+
+### Inventory
+#### Virtual
+Switches current inventory from being virtual (Arsenal) to none virtual (simple ammo box).
+
+#### Reset Loadout
+This will reset the inventory to the default inventory defined in config of the given ammobox or vehicle.
+
+#### +1 / -1
+These options will increase or decrease the amount of the currently selected item by one.
+
+#### Empty
+Clears the inventory.
+
+#### Virtual Arsenal
+This option turns the inventory into a Virtual Arsenal and automatically adds all items of the selected addon to the box. The addon can be selected in the drop down menu left of the search.
+
+#### Sort by...
+Sorts the inventory.
+
+### Filter
+This menu contains all available filters. Only items that fit the selected filter will be shown in the left list.
+
+## Templates
+#### Show Templates
+This option will display all previously saved templates. Templates are persistent across game sessions.
+
+#### Create Template
+A new UI will open up asking for a title and a description. The current inventory will be saved to the templates list once *Ok* is pressed
+
+#### Delete
+Deletes the selected template.
+
+#### Preview
+This will preview the currently selected template in the inventory list. Changes are only applied after pressing *Save*.
+
+### Help
+#### Documention
+Links to this page.
+
+## Left List
+This list shows all items available with given filter and addon. It will also display the templates if *Show Templates* is selected.
+
+## Right List
+This list shows all items in the inventory.
+
+## Search and mod filter
+Underneath the left list is the search and the mod filter. Type into the edit box to perform a real time search.
+Upon clicking on the arrow left of the box a drop down menu will open that lists all addons/mods. Select a addon/mod to show only these items.
+
+## Save
+Upon pressing this button the current inventory will be saved. There is no way to revert back. When closing the UI you will be prompted to save or discard the changes.
+
+## Close
+Closes the UI.
+
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/VIM.jpg">
 </p>
