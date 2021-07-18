@@ -109,8 +109,10 @@ The CfgSentences Browser is an advanced tool. In case you want to add voice acti
 # Create Object
 This GUI is very useful if you want to create an object or a marker that is not available in Eden Editor through the Asset Browser.
 1. Select the type of entity you want to create
-2. Paste its classname into the edit field
-3. Press OK to create the object.
+2. Select the class from the list
+3. Press *Create* to create the object.
+
+**Keep in mind that most of these classes are not meant to be created and therefore can cause errors!**
 
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/createObject.jpg">
