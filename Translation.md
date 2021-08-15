@@ -11,4 +11,5 @@ You can help us by adding more translations for this modification. Read below to
 * Create a pull request
 
 
-# [Translation Progress](https://github.com/R3voA3/3den-Enhanced/issues/86#issue-591961839 )
+# [Translation Progress](https://github.com/R3voA3/3den-Enhanced/issues/86#issue-591961839)
+# [Submit a request to change a specific translation](https://github.com/R3voA3/3den-Enhanced/issues/new?assignees=&labels=translation&template=translation_correction.yml)
