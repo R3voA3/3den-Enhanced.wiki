@@ -393,7 +393,7 @@ All addons you have previously selected will now be removed for this Zeus module
 
 ### Notes
 * If you want to add all the addons you have previously exported you have to set _Default addons_ in the _Game Master_ module to _None_ and change the _Mode_ in the _Manage Addons_ module to _Add_!
-* Selection will be saved when the GUI is closed**
+* Selection will be saved when the GUI is closed
 
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/zeusAddons.jpg">
