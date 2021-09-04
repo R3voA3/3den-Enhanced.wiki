@@ -47,7 +47,7 @@ A quick way to lookup shortcuts instead of searching through the menu strip or c
 ***
 
 # Add Action Creator
-This GUI allows beginners to quickly create an _addAction_. The content will be exported to the clipboard. For a documention of the command click the **?**.
+This GUI allows beginners to quickly create an [action](https://community.bistudio.com/wiki/addAction). Pressing *OK* will open another GUI for easy exporting. Click on the *COMMUNITY WIKI* button to open the documentation of the command.
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/addActionCreator.jpg">
 </p>
