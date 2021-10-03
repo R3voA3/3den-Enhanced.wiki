@@ -16,6 +16,7 @@ _Should you find yourself missing entirely or any information is incorrect, feel
 | dardothemaster |
 | dixon13 |
 | GhostJumper | German Translation |
+| Hypoxic | Scripting |
 | IllidanS4 |
 | Jason Bert |
 | KiritoKun223 |
