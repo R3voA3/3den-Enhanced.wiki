@@ -16,7 +16,7 @@ Since 3den Enhanced v5.7 it is possible to remove custom attributes from Eden Ed
 The userconfig file has to be located in `C:\<WHERE_STEAM_IS_INSTALLED>\Steam\steamapps\common\Arma 3\userconfig` and has to be named `ENH_Config.hpp`.
 
 ## Content
-See [ENH_Config.hpp](https://github.com/R3voA3/3den-Enhanced/blob/1c7ebfc39ad03d73312e61cd5c6faa988d620d24/userconfig/ENH_Config.hpp) for an up-to-date version.
+See [ENH_Config.hpp](https://github.com/R3voA3/3den-Enhanced/blob/5b6b989fbabbc514a5c9af610f66f3b7f0bd58bc/userconfig/ENH_Config.hpp) for an up-to-date version.
 
 ## Setup
 1. Copy the content above into a text file
