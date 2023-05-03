@@ -23,6 +23,7 @@ See [ENH_Config.hpp](https://github.com/R3voA3/3den-Enhanced/blob/5b6b989fbabbc5
 2. Rename the text file to `ENH_Config.hpp` (**Make sure file extensions are showing and you are not renaming the file to `ENH_Config.hpp.txt`)**
 3. Copy the file into the path mentioned above
 4. Change `//#define` to `#define` to hide an attribute
+5. Enable File-Patching in the Arma 3 Launcher
 
 ### Show an attribute
 `//#define ENH_HIDE_FORCEWALK`
