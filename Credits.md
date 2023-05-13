@@ -35,3 +35,4 @@ _Should you find yourself missing entirely or any information is incorrect, feel
 | Theassassinzz |
 | XerXesCZ | Czech Translation |
 | zagor64bz | Italian Translation |
+| genjonakasone | Polish Translation |
