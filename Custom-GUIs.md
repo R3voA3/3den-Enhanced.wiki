@@ -1,6 +1,5 @@
 <p align=center>
   <b>Content</b><br>
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#3den-camera-positions">3DEN Camera Positions</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#3den-radio">3DEN Radio</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#3den-shortcuts">3DEN Shortcuts</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#add-action-creator">Add Action Creator</a> |
@@ -21,14 +20,6 @@
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#vehicle-inventory-manager-vim">Vehicle Inventory Manager (VIM)</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#zeus-addons">Zeus Addons</a>
 </p>
-
-# 3DEN Camera Positions
-The 3DEN Camera Positions GUI can be used to save points of interest for later reference.
-<p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/3denCameraPositions.jpg">
-</p>
-
-***
 
 # 3DEN Radio
 3DEN Radio can be used to preview music tracks. Press CTRL + C to copy a class name of a music track while it is selected. Furthermore, music tracks can be added to the playlist in order to play them while editing. A track will be selected randomly from the playlist once the previously played one ends.
