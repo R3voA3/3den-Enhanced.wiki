@@ -17,7 +17,7 @@
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#scenario-attributes-manager">Scenario Attributes Manager</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#texture-finder">Texture Finder</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#variable-viewer">Variable Viewer</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#vehicle-inventory-manager-vim">Vehicle Inventory Manager (VIM)</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#equipment-storage-editor-vim">Equipment Storage Editor</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#zeus-addons">Zeus Addons</a>
 </p>
 
@@ -251,10 +251,10 @@ This GUI can be used to find variables in various different namespaces. It is al
 
 ***
 
-# Vehicle Inventory Manager (VIM)
+# Equipment Storage Editor
 This is probably one of the most anticipated tools by the 3den Enhanced community. While the default inventory attribute of Eden Editor is very clumsy to use, this GUI makes editing vehicle and ammobox inventories a breeze.
 Inventories can also be saved as templates to apply them easily the next time you need them.
-This UI is the Vehicle Inventory Manager. It uses the vanilla inventory attribute but allows for more customization and an easier setup.
+It uses the vanilla inventory attribute but allows for more customization and an easier setup.
 
 ## Menu Strip
 ### Export
@@ -353,7 +353,7 @@ Upon pressing this button the current inventory will be saved. There is no way t
 Closes the UI.
 
 <p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/VIM.jpg">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/ESE.jpg">
 </p>
 
 ***
