@@ -351,7 +351,7 @@ Upon pressing this button the current inventory will be saved. There is no way t
 Closes the UI.
 
 <p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/ESE.jpg">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/534d9d0e1a53b932f4576225c77b1505e6a0c45f/wiki/ESE.png">
 </p>
 
 ***
