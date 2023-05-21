@@ -17,7 +17,7 @@
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#scenario-attributes-manager">Scenario Attributes Manager</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#texture-finder">Texture Finder</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#variable-viewer">Variable Viewer</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#equipment-storage-editor-vim">Equipment Storage Editor</a> |
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#equipment-storage-editor">Equipment Storage Editor</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#zeus-addons">Zeus Addons</a>
 </p>
 
@@ -320,8 +320,6 @@ Sorts the inventory.
 This menu contains all available filters. Only items that fit the selected filter will be shown in the left list.
 
 ## Templates
-#### Show Templates
-This option will display all previously saved templates. Templates are persistent across game sessions.
 
 #### Create Template
 A new UI will open up asking for a title and a description. The current inventory will be saved to the templates list once *Ok* is pressed
