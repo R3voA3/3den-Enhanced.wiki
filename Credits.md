@@ -4,7 +4,7 @@ _Should you find yourself missing entirely or any information is incorrect, feel
 
 |Name | Field of Action|
 --- | --- |
-| ConnorAU, shukari | Scripting, Hypoxic |
+| ConnorAU, shukari, linkion, Hypoxic | Scripting |
 | mihuan-0 | Chinese Translation |
 | XerXesCZ | Czech Translation |
 | Poslovitch | French Translation |
