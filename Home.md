@@ -21,14 +21,6 @@
 </p>
 
 <p align="center">
-  <b>General</b><br>
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Dependencies">Dependencies</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/blob/master/CONTRIBUTORS.md">Credits</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/blob/master/CHANGELOG.md>Changelog</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/blob/master/CONTRIBUTING.md">Contribute/Translate</a>
-</p>
-
-<p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/wikiLogo.png">
 </p>
 
