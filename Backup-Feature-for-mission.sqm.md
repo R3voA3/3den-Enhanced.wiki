@@ -1,6 +1,6 @@
 Version 7.7.9 introduced a system that will auto-backup your mission.sqm every time you save your scenario (CTRL+S) or the game creates an autosave.
 
-# Get it to work
+## Get it to work
 1. Get the Pythia modification from the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1751569185)
 **Pythia**, as well as **3den Enhanced** will not created any dependencies!
 
