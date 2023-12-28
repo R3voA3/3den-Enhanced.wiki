@@ -3,19 +3,6 @@
 </p>
 
 <p align="center">
-  <b>Interface & Tools</b><br>
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Menu-Strip">Menu Strip</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu">Context Menu</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs">Custom GUIs</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Customisation">Customisation</a>
-</p>
-
-<p align="center">
-  <b>Attributes</b><br>
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes">Attributes: General</a>
-</p>
-
-<p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/wikiLogo.png">
 </p>
 
