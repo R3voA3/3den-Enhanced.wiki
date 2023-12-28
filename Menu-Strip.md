@@ -7,7 +7,7 @@
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Menu-Strip#loadout-tools">Loadout Tools</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Menu-Strip#miscellaneous-tools">Miscellaneous Tools</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Menu-Strip#placement-tools">Placement Tools</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Menu-Strip#utilities">Utilities</a> 
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Menu-Strip#utilities">Utilities</a>
 </p>
 
 _**Number of added entries: 84**_
@@ -149,7 +149,7 @@ Description: Copies loadout of all selected entities.
 Action: ```'copy' call ENH_fnc_loadoutTool```
 
 ## Export Loadout (CfgRespawnInventory)
-Description: Exports loadout in CfgRespawnInventory format. 
+Description: Exports loadout in CfgRespawnInventory format.
 
 Action: ```false call ENH_fnc_exportLoadout```
 
@@ -427,4 +427,3 @@ Action: ```[] execVM 'A3\Functions_F\Debug\Utilities\utility_scriptCommands.sqf'
 Description: Opens the Texture Finder. See GUI documentation for detailed information.
 
 Action: ```findDisplay 313 createDisplay 'ENH_TextureFinder'```
-

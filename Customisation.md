@@ -47,7 +47,7 @@ While **Attributes** can be hidden with the help of a userconfig, the **Menu Str
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/menuStripEntries.jpg">
 </p>
 
-To remove an entry from the **Menu Strip** uncheck the entry in the list. Unchecking folders (no indentation) will also remove all sub-entries inside that folder. 
+To remove an entry from the **Menu Strip** uncheck the entry in the list. Unchecking folders (no indentation) will also remove all sub-entries inside that folder.
 
 4. Press *OK*
 5. Restart Eden Editor

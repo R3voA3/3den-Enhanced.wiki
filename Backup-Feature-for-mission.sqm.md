@@ -9,9 +9,3 @@ Version 7.7.9 introduced a system that will auto-backup your mission.sqm every t
 
 3. Done. A backup of your mission.sqm will now be created automatically
 ![](https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/backupMissionSQM_2.jpg)
-
-
-
-
-
-

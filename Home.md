@@ -12,12 +12,7 @@
 
 <p align="center">
   <b>Attributes</b><br>
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-General">Attributes: General</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Environment">Attributes: Environment</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Multiplayer">Attributes: Multiplayer</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Object">Attributes: Object</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Group">Attributes: Group</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes:-Preferences">Attributes: Preferences</a>
+  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Attributes">Attributes: General</a>
 </p>
 
 <p align="center">
@@ -27,4 +22,3 @@
 <p align="center">
 This modification adds new functionalities to the Eden Editor without creating any dependencies for players. That means, scenario editors can use this mod to make their life easier without making the life of the players harder, by forcing them to download an additional modification.
 </p>
-

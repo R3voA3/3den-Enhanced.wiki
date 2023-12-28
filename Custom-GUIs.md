@@ -3,10 +3,8 @@
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#3den-radio">3DEN Radio</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#3den-shortcuts">3DEN Shortcuts</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#add-action-creator">Add Action Creator</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#batch-replace">Batch Replace</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#briefing-editor">Briefing Editor</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#cfgsentences-browser">CfgSentences Browser</a> |
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#create-object">Create Object</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#export-gui-base-classes">Export GUI Base Classes</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#functions-viewer">Functions Viewer</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#garrison">Garrison</a> |
@@ -41,14 +39,6 @@ A quick way to lookup shortcuts instead of searching through the menu strip or c
 This GUI allows beginners to quickly create an [action](https://community.bistudio.com/wiki/addAction). Pressing *OK* will open another GUI for easy exporting. Click on the *COMMUNITY WIKI* button to open the documentation of the command.
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/addActionCreator.jpg">
-</p>
-
-***
-
-# Batch Replace
-Batch Replace allows you to quickly replace existing entities with the provided types. Want to quickly downgrade all T-80s to T-72s? Just select all T-80s and add the class name of the T-72 into the edit box and press _Replace_.
-<p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/batchReplace.jpg">
 </p>
 
 ***
@@ -93,20 +83,6 @@ Short example test.
 The CfgSentences Browser is an advanced tool. In case you want to add voice acting to your scenario you can use it to browse through CfgSentences and preview already existing conversations. Pressing the copy button will export all relevant data needed for scripting to your clipboard.
 <p align="center">
   <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/cfgSentencesBrowser.jpg">
-</p>
-
-***
-
-# Create Object
-This GUI is very useful if you want to create an object or a marker that is not available in Eden Editor through the Asset Browser.
-1. Select the type of entity you want to create
-2. Select the class from the list
-3. Press *Create* to create the object.
-
-**Keep in mind that most of these classes are not meant to be created and therefore can cause errors!**
-
-<p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/createObject.jpg">
 </p>
 
 ***
@@ -357,10 +333,10 @@ Closes the UI.
 ***
 
 # Zeus Addons
-This GUI allows you to quickly pick which addons will be available to Zeus. 
+This GUI allows you to quickly pick which addons will be available to Zeus.
 
 ### CfgPatches
-* Tick the entries you want Zeus to access/not to access. Whether or not the selected entries will be available or removed from Zeus depends on the module's setting. See _Module Setup_. 
+* Tick the entries you want Zeus to access/not to access. Whether or not the selected entries will be available or removed from Zeus depends on the module's setting. See _Module Setup_.
 
 ### Content
 * Upon selecting an entry on the left, this list will show all entities available in the currently selected patch.
@@ -370,7 +346,7 @@ This GUI allows you to quickly pick which addons will be available to Zeus.
 
 ### Module Setup
 The value you have copied to your clipboard alone won't do much. In order to define which addons are available to Zeus further steps are required.
-* Place a _Game Master Module (ModuleCurator_F)_ 
+* Place a _Game Master Module (ModuleCurator_F)_
 * Set the _Variable Name_ of this module to _Module_Zeus_1_
 * Place a _Manage Addons (ModuleCuratorAddAddons_F)_ module
 * Set _Assigned Zeus_ to _Module_Zeus_1_
