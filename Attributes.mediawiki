@@ -1,0 +1,1357 @@
+'''Total number of Attributes: 165'''
+
+= Scenario Attributes =
+== Misc ==
+=== Editable Objects (Zeus) ===
+Description: Checks all alive objects (except logics) every 60 seconds and makes them available for editing for all curators.
+If no curators are in game, the attribute will not work.
+
+Property: ''ENH_AddObjectsToZeus''
+
+Default Value: 
+```sqf
+false
+```
+
+=== Map Indicators ===
+Property: ''ENH_mapIndicators''
+
+
+Default Value: 
+```sqf
+[false, false, false, false]
+```
+
+=== Airdrop Subcategory ===
+Description: Creates an airdrop. Units with given classes and side are dropped once the condition returns true. The created units are stored in 'ENH_Airdrop_Units' variable which is available on the server machine.
+==== Airdrop ====
+Property: ''ENH_Airdrop''
+
+
+Default Value: 
+```sqf
+[[], [0, 0, 0], 'false', 500, 200, west]
+```
+
+=== Ambient Flyby Subcategory ===
+Description: Spawns an air unit that moves from point A to point B, never engaging nor being engaged. It is set as captive and will despawn once it reaches its destination. Flybys can be stopped by setting 'ENH_AmbientFlyby_Enabled' to false on the server machine.
+==== Ambient Flyby ====
+Property: ''ENH_ambientFlyby''
+
+
+Default Value: 
+```sqf
+[[], [0, 0, 0], [0, 0, 0], 500, 'normal', west, 300]
+```
+
+=== Briefing Subcategory ===
+Description: BLUFOR
+==== Situation ====
+Property: ''ENH_Briefing_BLUFOR_Situation''
+
+
+Default Value: 
+```sqf
+''
+```
+
+==== Mission ====
+Property: ''ENH_Briefing_BLUFOR_Mission''
+
+
+Default Value: 
+```sqf
+''
+```
+
+==== Execution ====
+Property: ''ENH_Briefing_BLUFOR_Execution''
+
+
+Default Value: 
+```sqf
+''
+```
+
+==== Signal ====
+Property: ''ENH_Briefing_BLUFOR_Signal''
+
+
+Default Value: 
+```sqf
+''
+```
+
+==== Situation ====
+Property: ''ENH_Briefing_OPFOR_Situation''
+
+
+Default Value: 
+```sqf
+''
+```
+
+==== Mission ====
+Property: ''ENH_Briefing_OPFOR_Mission''
+
+
+Default Value: 
+```sqf
+''
+```
+
+==== Execution ====
+Property: ''ENH_Briefing_OPFOR_Execution''
+
+
+Default Value: 
+```sqf
+''
+```
+
+==== Signal ====
+Property: ''ENH_Briefing_OPFOR_Signal''
+
+
+Default Value: 
+```sqf
+''
+```
+
+==== Situation ====
+Property: ''ENH_Briefing_Independent_Situation''
+
+
+Default Value: 
+```sqf
+''
+```
+
+==== Mission ====
+Property: ''ENH_Briefing_Independent_Mission''
+
+
+Default Value: 
+```sqf
+''
+```
+
+==== Execution ====
+Property: ''ENH_Briefing_Independent_Execution''
+
+
+Default Value: 
+```sqf
+''
+```
+
+==== Signal ====
+Property: ''ENH_Briefing_Independent_Signal''
+
+
+Default Value: 
+```sqf
+''
+```
+
+==== Situation ====
+Property: ''ENH_Briefing_Civilian_Situation''
+
+
+Default Value: 
+```sqf
+''
+```
+
+==== Mission ====
+Property: ''ENH_Briefing_Civilian_Mission''
+
+
+Default Value: 
+```sqf
+''
+```
+
+==== Execution ====
+Property: ''ENH_Briefing_Civilian_Execution''
+
+
+Default Value: 
+```sqf
+''
+```
+
+==== Signal ====
+Property: ''ENH_Briefing_Civilian_Signal''
+
+
+Default Value: 
+```sqf
+''
+```
+
+=== Establishing Shot Subcategory ===
+Description: Plays a fake UAV observational sequence which serves as an establishing shot.
+==== Establishing Shot ====
+Property: ''ENH_establisingShot''
+
+
+Default Value: 
+```sqf
+[[0, 0, 0], getText (configfile >> 'CfgWorlds' >> worldName >> 'description'), 500, 200, 60, 0]
+```
+
+=== Intro Text Subcategory ===
+Description: Shows an animated text. Can be used to display mission name.
+==== Intro Text ====
+Property: ''ENH_introText''
+
+
+Default Value: 
+```sqf
+[0, briefingName, 'by ' + profileName, [daytime, 'HH:MM'] call BIS_fnc_TimeToString, 0]
+```
+
+=== Mission Ending (Casualties) Subcategory ===
+Description: Ends the mission with custom ending if a certain count of entities of given side was killed. Can be used to fail mission for civilian casualties. In Multiplayer, the mission will be ended for all clients. Custom briefing have to be define in mission config.
+==== Mission Ending (Casualties) ====
+Property: ''ENH_missionEnding_casualties''
+
+
+Default Value: 
+```sqf
+[5, 'enddefault', false, civilian]
+```
+
+== Music, Sound & Radio Settings ==
+==== Volume (Sound) ====Property: ''ENH_soundVolume''
+
+Default Value: 
+```sqf
+1
+```
+
+==== Volume (Music) ====
+Property: ''ENH_musicVolume''
+
+
+Default Value: 
+```sqf
+1
+```
+
+==== Volume (Radio) ====
+Property: ''ENH_radioVolume''
+
+
+Default Value: 
+```sqf
+1
+```
+
+==== Volume (Environment) ====
+Property: ''ENH_environmentVolume''
+
+
+Default Value: 
+```sqf
+1
+```
+
+==== Random Music ====
+Property: ''ENH_randomMusic''
+
+
+Default Value: 
+```sqf
+[]
+```
+
+=== Single Player Respawn Subcategory ===
+Description: Enables player and AI to respawn in single player scenarios. Only units with Single Player Respawn enabled in their attributes are affected. For multiplayer scenarios use the multiplayer respawn system.
+==== Single Player Respawn ====
+Property: ''ENH_SPR''
+
+
+Default Value: 
+```sqf
+[0, 20, false, false, '']
+```
+
+= Intel Attributes =
+== Date ==
+=== Time Multiplier ===
+Description: Sets how fast the time will pass.
+
+Property: ''ENH_timeMultiplier''
+
+Default Value: 
+```sqf
+1
+```
+
+== Visual Settings ==
+=== View Distance ===
+Description: Defines the view distance in meters. Keep in mind that this setting can be limited by either the server or the player's visual settings.
+
+Property: ''ENH_viewDistance''
+
+Default Value: 
+```sqf
+-1
+```
+
+=== Object View Distance ===
+Property: ''ENH_objViewDistance''
+
+
+Default Value: 
+```sqf
+-1
+```
+
+=== Terrain Detail ===
+Property: ''ENH_terrainDetail''
+
+
+Default Value: 
+```sqf
+-1
+```
+
+= Multiplayer Attributes =
+== Respawn ==
+=== Respawn Tickets BLUFOR ===Property: ''ENH_respawnTickets_west''
+
+Default Value: 
+```sqf
+0
+```
+
+=== Respawn Tickets OPFOR ===
+Property: ''ENH_respawnTickets_east''
+
+
+Default Value: 
+```sqf
+0
+```
+
+=== Respawn Tickets Independent ===
+Property: ''ENH_respawnTickets_independent''
+
+
+Default Value: 
+```sqf
+0
+```
+
+=== Respawn Tickets Civilian ===
+Property: ''ENH_respawnTickets_civilian''
+
+
+Default Value: 
+```sqf
+0
+```
+
+=== Save Loadout ===
+Property: ''ENH_saveLoadout''
+
+
+Default Value: 
+```sqf
+false
+```
+
+== Dynamic Groups ==
+=== Enable ===
+Description: Enable the Dynamic Groups system.
+
+Property: ''ENH_dynamicGroups''
+
+Default Value: 
+```sqf
+false
+```
+
+=== Dynamic AI Skill Settings Subcategory ===
+Description: Calculates AI skill based on player count and set base values. Skill will be dynamically changed when a player connects or disconnects. Works for up to four players only!
+==== Dynamic AI Skill Settings ====
+Property: ''ENH_dynamicSkill''
+
+
+Default Value: 
+```sqf
+[false, 0.5, 0.3, 0.8, 0.5, 0.5, 0.3, 0.8, 0.5, 0.5, 0.3, 0.8, 0.5]
+```
+
+= Preferences Attributes =
+== Saving ==
+=== Backup mission.sqm ===
+Description: If enabled, a backup of the mission.sqm will be created when the scenario is saved or autosaved.
+The backups are saved within the scenario folder.
+
+For this backup mechanism to work the Pythia modification is required.
+
+Make sure to make a backup of your scenario before enabling this option for the first time!
+
+Property: ''ENH_BackupMissionSQM''
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_BackupMissionSQM', false]
+```
+
+=== Path for mission backups ===
+Property: ''ENH_BackupMissionSQMPath''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_BackupMissionSQMPath', '']
+```
+
+== Camera ==
+=== Enable Dynamic View Distance ===
+Description: View distance and object view distance will be changed according to camera height. This option might cause performance issues on weak systems.
+
+Property: ''ENH_DynamicViewDistance''
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DynamicViewDistance', false]
+```
+
+== Interface ==
+=== Collapse Asset Browser on Start ===Property: ''ENH_CollapseAssetBrowser''
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_Interface_CollapseAssetBrowser', false]
+```
+
+=== Collapse Entity List on Start ===
+Property: ''ENH_CollapseEntityList''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_Interface_CollapseEntityList', false]
+```
+
+=== Show Left Panel on Start ===
+Property: ''ENH_ShowPanelLeft''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_Interface_ShowPanelLeft', true]
+```
+
+=== Show Right Panel on Start ===
+Property: ''ENH_ShowPanelRight''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_Interface_ShowPanelRight', true]
+```
+
+=== Enable Minimap ===
+Property: ''ENH_MinimapEnabled''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_Interface_MinimapEnabled', false]
+```
+
+=== Minimap Size ===
+Property: ''ENH_MinimapSize''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_Interface_MinimapSize', 2]
+```
+
+=== Minimap Scale Multiplier ===
+Property: ''ENH_MinimapScaleMultiplier''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_Interface_MinimapScaleMultiplier', 1]
+```
+
+=== Show Entity Counter ===
+Property: ''ENH_Statusbar_EntityCounter''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_Interface_ShowPanelLeft', true]
+```
+
+=== Menu Strip Entries ===
+Property: ''ENH_MenuStrip_Blacklist''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_Interface_ShowPanelLeft', true]
+```
+
+=== Debug Options Subcategory ===
+Description: These settings help you test your scenarios during preview. They will not be saved in the mission.sqm so they won't effect your scenario when you publish it. Disabled in multiplayer.
+==== Enable Arsenal ====
+Property: ''ENH_DebugOptions_Arsenal''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_Arsenal', false]
+```
+
+==== Enable Virtual Garage ====
+Property: ''ENH_DebugOptions_Garage''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_Garage', false]
+```
+
+==== Kill Units (BLUFOR) ====
+Property: ''ENH_DebugOptions_KillBLUFOR''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_KillBLUFOR', false]
+```
+
+==== Kill Units (OPFOR) ====
+Property: ''ENH_DebugOptions_KillOPFOR''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_KillOPFOR', false]
+```
+
+==== Kill Units (Independent) ====
+Property: ''ENH_DebugOptions_KillIndependent''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_KillIndependent', false]
+```
+
+==== Kill Units (Civilian) ====
+Property: ''ENH_DEBUGOPTIONS_KILLCIVILIAN''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_KillCivilian', false]
+```
+
+==== Kill Cursor Target ====
+Property: ''ENH_DebugOptions_KillCursor''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_KillCursor', false]
+```
+
+==== Delete Corpses ====
+Property: ''ENH_DebugOptions_DeleteCorpse''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_DeleteCorpse', false]
+```
+
+==== Teleport ====
+Property: ''ENH_DebugOptions_Teleport''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_Teleport', false]
+```
+
+==== Variable Viewer ====
+Property: ''ENH_DebugOptions_VariableViewer''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_Arsenal', false]
+```
+
+==== Log active Scripts ====
+Property: ''ENH_DebugOptions_ActiveScripts''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_ActiveScripts', false]
+```
+
+==== Enable Invulnerability ====
+Property: ''ENH_DebugOptions_Invulnerability''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_Invulnerability', false]
+```
+
+==== Enable Captive Mode ====
+Property: ''ENH_DebugOptions_Captive''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_Captive', false]
+```
+
+==== Disable Stamina ====
+Property: ''ENH_DebugOptions_Stamina''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_Stamina', false]
+```
+
+==== Enable Bullet Tracking ====
+Property: ''ENH_DebugOptions_BulletTracking''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_BulletTracking', false]
+```
+
+==== Enable Zeus ====
+Property: ''ENH_DebugOptions_Zeus''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_Zeus', false]
+```
+
+==== Disable Weapon Recoil ====
+Property: ''ENH_DebugOptions_NoRecoil''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_NoRecoil', false]
+```
+
+==== Disable Weapon Sway ====
+Property: ''ENH_DebugOptions_NoSway''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_NoSway', false]
+```
+
+==== Enable Unlimited Ammunition ====
+Property: ''ENH_DebugOptions_UnlimitedAmmo''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_UnlimitedAmmo', false]
+```
+
+==== Disable Reload Time ====
+Property: ''ENH_DebugOptions_NoReload''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_NoReload', false]
+```
+
+==== Show FPS ====
+Property: ''ENH_DebugOptions_FPS''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_FPS', false]
+```
+
+==== Draw View Direction ====
+Property: ''ENH_DebugOptions_DrawViewDirection''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_DrawViewDirection', false]
+```
+
+==== Dynamic Simulation ====
+Property: ''ENH_DebugOptions_DynSimDebug''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_DynSimDebug', false]
+```
+
+==== Show Groups ====
+Property: ''ENH_DebugOptions_ShowGroups''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_ShowGroups', false]
+```
+
+==== Draw Trigger Areas ====
+Property: ''ENH_DebugOptions_DrawTriggers''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_DrawTriggers', false]
+```
+
+==== Debug Path ====
+Property: ''ENH_DebugOptions_DebugPath''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_DebugPath', 0]
+```
+
+==== Skip Time ====
+Property: ''ENH_DebugOptions_SkipTime''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_SkipTime', false]
+```
+
+==== Time Multiplier ====
+Property: ''ENH_DebugOptions_TimeMultiplier''
+
+
+Default Value: 
+```sqf
+profileNamespace getVariable ['ENH_EditorPreferences_DebugOptions_TimeMultiplier', false]
+```
+
+= Object Attributes =
+== Transformation ==
+=== Scale ===
+Description: Scales the size of the object. Only works for objects without simulation. Disabled in multiplayer.
+
+Property: ''ENH_objectScaling''
+
+Default Value: 
+```sqf
+1
+```
+
+=== Unladen Weight ===
+Property: ''ENH_setMass''
+
+
+Default Value: 
+```sqf
+1
+```
+
+== States ==
+=== Visibility ===
+Description: Defines the visibility of the object.
+
+Property: ''ENH_featureTypeNew''
+
+Default Value: 
+```sqf
+
+```
+
+=== Add Flag ===
+Property: ''ENH_forceFlag''
+
+
+Default Value: 
+```sqf
+''
+```
+
+== Special States ==
+=== Enable Captive Mode ===
+Description: The unit will not be attacked and will join the civilian side. The unit will still attack enemies!
+
+Property: ''ENH_setCaptive''
+
+Default Value: 
+```sqf
+false
+```
+
+=== Allow Sprinting ===
+Property: ''ENH_allowSprint''
+
+
+Default Value: 
+```sqf
+true
+```
+
+=== Force Walking ===
+Property: ''ENH_forceWalk''
+
+
+Default Value: 
+```sqf
+false
+```
+
+=== Make Hostage ===
+Property: ''ENH_makeHostage''
+
+
+Default Value: 
+```sqf
+false
+```
+
+=== Start in Parachute ===
+Property: ''ENH_parachute''
+
+
+Default Value: 
+```sqf
+false
+```
+
+=== Enable Headlights ===
+Property: ''ENH_enableHeadlights''
+
+
+Default Value: 
+```sqf
+false
+```
+
+=== Forbid Disembarking ===
+Property: ''ENH_allowCrewInImmobile''
+
+
+Default Value: 
+```sqf
+false
+```
+
+=== Engine on/off ===
+Property: ''ENH_engineOn''
+
+
+Default Value: 
+```sqf
+false
+```
+
+=== Disable NVG Equipment ===
+Property: ''ENH_disableNVGEquipment''
+
+
+Default Value: 
+```sqf
+false
+```
+
+=== Disable Thermal Optics ===
+Property: ''ENH_disableTIEquipment''
+
+
+Default Value: 
+```sqf
+false
+```
+
+=== Speed Limit ===
+Property: ''ENH_limitSpeed''
+
+
+Default Value: 
+```sqf
+-1
+```
+
+=== Stay on position ===
+Property: ''ENH_doStop''
+
+
+Default Value: 
+```sqf
+false
+```
+
+=== Disable Deletion on Death ===
+Property: ''ENH_removeFromRemainsCollector''
+
+
+Default Value: 
+```sqf
+false
+```
+
+=== Single Player Respawn Tickets ===
+Property: ''ENH_SPR_Tickets''
+
+
+Default Value: 
+```sqf
+0
+```
+
+== Equipment Storage ==
+=== Add Gun Light ===
+Description: Forces unit to have gun light turned on.
+
+Property: ''ENH_addGunLight''
+
+Default Value: 
+```sqf
+false
+```
+
+=== Arsenal ===
+Property: ''ENH_virtualArsenal''
+
+
+Default Value: 
+```sqf
+false
+```
+
+=== Advanced Damage Subcategory ===
+Description: Allows to add damage to all available hit points of this entity. Some hitpoints might not have an effect!
+==== Advanced Damage ====
+Property: ''ENH_AdvancedDamage''
+
+
+Default Value: 
+```sqf
+if (getAllHitPointsDamage _this isNotEqualTo []) then {str [getAllHitPointsDamage _this # 0, getAllHitPointsDamage _this # 2]} else {str [[], []]}
+```
+
+=== Ambient Animations Subcategory ===
+Description: Plays a selected animation set. The gear needs to be set up manually.
+==== Ambient Animations ====
+Property: ''ENH_AmbientAnimations''
+
+
+Default Value: 
+```sqf
+['', [], false, false]
+```
+
+=== AI Subcategory ===
+Description: Skill
+==== Aiming Shake ====
+Property: ''ENH_aimingShake''
+
+
+Default Value: 
+```sqf
+0.5
+```
+
+==== Aiming Speed ====
+Property: ''ENH_aimingSpeed''
+
+
+Default Value: 
+```sqf
+0.5
+```
+
+==== Aiming Accuracy ====
+Property: ''ENH_aimingAccuracy''
+
+
+Default Value: 
+```sqf
+0.5
+```
+
+==== Commanding ====
+Property: ''ENH_commanding''
+
+
+Default Value: 
+```sqf
+0.5
+```
+
+==== Courage ====
+Property: ''ENH_courage''
+
+
+Default Value: 
+```sqf
+0.5
+```
+
+==== General ====
+Property: ''enh_general''
+
+
+Default Value: 
+```sqf
+0.5
+```
+
+==== Reload Speed ====
+Property: ''ENH_reloadingSpeed''
+
+
+Default Value: 
+```sqf
+0.5
+```
+
+==== Spot Distance ====
+Property: ''ENH_spotDistance''
+
+
+Default Value: 
+```sqf
+0.5
+```
+
+==== Spot Time ====
+Property: ''ENH_spotTime''
+
+
+Default Value: 
+```sqf
+0.5
+```
+
+==== Fleeing Coefficient ====
+Property: ''ENH_allowFleeing''
+
+
+Default Value: 
+```sqf
+0.5
+```
+
+==== All Features ====
+Property: ''ENH_disableAI_all''
+
+
+Default Value: 
+```sqf
+false
+```
+
+==== Move ====
+Property: ''ENH_disableAI_move''
+
+
+Default Value: 
+```sqf
+false
+```
+
+==== Target ====
+Property: ''ENH_disableAI_target''
+
+
+Default Value: 
+```sqf
+false
+```
+
+==== Cover ====
+Property: ''ENH_disableAI_cover''
+
+
+Default Value: 
+```sqf
+false
+```
+
+==== Autotarget ====
+Property: ''ENH_disableAI_autotarget''
+
+
+Default Value: 
+```sqf
+false
+```
+
+==== Animation ====
+Property: ''ENH_disableAI_anim''
+
+
+Default Value: 
+```sqf
+false
+```
+
+==== FSM ====
+Property: ''ENH_disableAI_FSM''
+
+
+Default Value: 
+```sqf
+false
+```
+
+==== Aiming Error ====
+Property: ''ENH_disableAI_aimingError''
+
+
+Default Value: 
+```sqf
+false
+```
+
+==== Team Switch ====
+Property: ''ENH_disableAI_teamswitch''
+
+
+Default Value: 
+```sqf
+false
+```
+
+==== Suppression ====
+Property: ''ENH_disableAI_suppression''
+
+
+Default Value: 
+```sqf
+false
+```
+
+==== Raycasts ====
+Property: ''ENH_disableAI_checkVisible''
+
+
+Default Value: 
+```sqf
+false
+```
+
+==== Autocombat ====
+Property: ''ENH_disableAI_autocombat''
+
+
+Default Value: 
+```sqf
+false
+```
+
+==== Path ====
+Property: ''ENH_disableAI_path''
+
+
+Default Value: 
+```sqf
+false
+```
+
+==== Mine Detection ====
+Property: ''ENH_disableAI_mineDetection''
+
+
+Default Value: 
+```sqf
+false
+```
+
+==== Weapon Aim ====
+Property: ''ENH_disableAI_weaponAim''
+
+
+Default Value: 
+```sqf
+false
+```
+
+==== Night Vision Goggles ====
+Property: ''ENH_disableAI_NVG''
+
+
+Default Value: 
+```sqf
+false
+```
+
+==== Lights ====
+Property: ''ENH_disableAI_lights''
+
+
+Default Value: 
+```sqf
+false
+```
+
+==== Radio Protocol ====
+Property: ''ENH_disableAI_radioProtocol''
+
+
+Default Value: 
+```sqf
+false
+```
+
+== Unit Traits ==
+==== Is Medic? ====
+Description: Defines whether the unit can fully heal other units.
+
+Property: ''ENH_unitTraits_medic''
+
+Default Value: 
+```sqf
+_this getUnitTrait 'Medic'
+```
+
+==== Is Engineer? ====
+Property: ''ENH_unitTraits_engineer''
+
+
+Default Value: 
+```sqf
+_this getUnitTrait 'Engineer'
+```
+
+==== Is Explosive Specialist? ====
+Property: ''ENH_unitTrait_explosiveSpecialist''
+
+
+Default Value: 
+```sqf
+_this getUnitTrait 'ExplosiveSpecialist'
+```
+
+==== Is UAV Hacker? ====
+Property: ''ENH_unitTrait_UAVHacker''
+
+
+Default Value: 
+```sqf
+_this getUnitTrait 'UAVHacker'
+```
+
+==== Camouflage Coefficent ====
+Property: ''ENH_unitTraits_camouflage''
+
+
+Default Value: 
+```sqf
+1
+```
+
+==== Audible Coefficient ====
+Property: ''ENH_unitTraits_audibleCoef''
+
+
+Default Value: 
+```sqf
+1
+```
+
+==== Load Coefficient ====
+Property: ''ENH_unitTraits_loadCoef''
+
+
+Default Value: 
+```sqf
+1
+```
+
+=== Hold Action Subcategory ===
+Description: Adds a hold action to this entity. Once the action was completed it is removed for all clients.
+==== Hold Action ====
+Property: ''ENH_HoldAction''
+
+
+Default Value: 
+```sqf
+['', '\a3\ui_f\data\IGUI\Cfg\holdactions\holdAction_revive_ca.paa', '\a3\ui_f\data\IGUI\Cfg\holdactions\holdAction_revive_ca.paa', 'true', 'true', '', '', '', '', 10, 1000, false, true]
+```
+
+= Group Attributes =
+== State ==
+=== Patrol ===
+Description: Makes the group of the selected unit patrol an area. The value defines the max. distance between two patrol waypoints.
+
+0 deactivates the patrol.
+
+Property: ''ENH_TaskPatrol''
+
+Default Value: 
+```sqf
+0
+```
+
+=== Group Marker Subcategory ===
+Description: Shows the groups position on the map. The position is updated every second. If the group becomes empty, the marker gets deleted. The update process can be paused by setting the variable 'ENH_GroupMarker_Update' in the group's namespace to false.
+==== Group Marker ====
+Property: ''ENH_groupMarker''
+
+
+Default Value: 
+```sqf
+['', 'Default', '', true, true]
+```
+
+= Marker Attributes =
+== Transformation ==
+=== Priority ===
+Description: Sets marker draw priority. Higher priority markers are drawn on top. Default priority is 0.
+
+Property: ''ENH_markerDrawPriority''
+
+Default Value: 
+```sqf
+0
+```
+
+== Hide on Start ==
+=== Hide on Start ===
+Description: Hides the marker at the start of the mission.
+
+Property: ''ENH_markerHideOnStart''
+
+Default Value: 
+```sqf
+false
+```
+
+=== Condition ===
+Property: ''ENH_markerShowOnCondition''
+
+
+Default Value: 
+```sqf
+''
+```
+
