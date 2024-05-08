@@ -225,21 +225,6 @@ Description: Will toggle all AI features (Inverse their state).
 
 Action: ```call ENH_fnc_toggleAIFeatures```
 
-## Toggle Drawing of Building Positions
-Description: Draws building positions of nearby buildings.
-
-Action: ```call ENH_fnc_toggleDrawBuildingPositions```
-
-## Toggle Drawing of DLC Icons
-Description: Draws DLC icons of all nearby entities.
-
-Action: ```call ENH_fnc_toggleDrawDLCIcons```
-
-## Toggle Drawing of Vehicle Hitpoints
-Description: Draws hitpoints of selected entity.
-
-Action: ```call ENH_fnc_toggleDrawHitpoints```
-
 ## Toggle Dynamic Simulation
 Description: Toggles dynamic simulation of all selected entities.
 
