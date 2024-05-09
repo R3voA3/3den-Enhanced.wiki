@@ -1,6 +1,5 @@
 <p align=center>
   <b>Content</b><br>
-  <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu#create-extraction">Create Extraction</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu#delete-crew">Delete Crew</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu#garrison-buildings">Garrison Buildings</a> |
   <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Context-Menu#log-faction-names-to-clipboard">Log Faction Names to Clipboard</a> |
@@ -18,9 +17,6 @@
 
 _**Number of added entries: 14**_
 ___
-
-# Create Extraction
-**Description:** Creates a simple extraction setup with the selected vehicle (car, tank, helicopter, boat). The GUI allows further settings. See GUI documentation on this wiki.
 
 # Delete Crew
 **Description:** Deletes the crew of all selected vehicle entities.
