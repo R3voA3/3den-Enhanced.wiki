@@ -2,7 +2,6 @@
 	<b>Content</b><br>
 	<a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#3den-radio">3DEN Radio</a> |
 	<a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#3den-shortcuts">3DEN Shortcuts</a> |
-	<a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#add-action-creator">Add Action Creator</a> |
 	<a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#briefing-editor">Briefing Editor</a> |
 	<a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#cfgsentences-browser">CfgSentences Browser</a> |
 	<a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#export-gui-base-classes">Export GUI Base Classes</a> |
@@ -31,14 +30,6 @@
 A quick way to lookup shortcuts instead of searching through the menu strip or context menu.
 <p align="center">
 	<img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/3DENShortcuts.jpg">
-</p>
-
-***
-
-# Add Action Creator
-This GUI allows beginners to quickly create an [action](https://community.bistudio.com/wiki/addAction). Pressing *OK* will open another GUI for easy exporting. Click on the *COMMUNITY WIKI* button to open the documentation of the command.
-<p align="center">
-	<img src="https://github.com/R3voA3/3den-Enhanced/blob/master/wiki/addActionCreator.jpg">
 </p>
 
 ***
