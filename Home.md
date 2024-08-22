@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/wikiLogo.png">
+  <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/wikilogo.png">
 </p>
 
 <p align="center">
