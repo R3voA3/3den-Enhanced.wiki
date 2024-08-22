@@ -21,8 +21,7 @@
 # 3DEN Radio
 3DEN Radio can be used to preview music tracks. Press CTRL + C to copy a class name of a music track while it is selected. Furthermore, music tracks can be added to the playlist in order to play them while editing. A track will be selected randomly from the playlist once the previously played one ends.
 <p align="center">
-    <!-- <img src="https://github.com/R3voA3/3den-Enhanced.wiki/blob/master/images/3denRadio.jpg"> -->
-    <img src="/images/3denRadio.jpg">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/3denRadio.jpg">
 </p>
 
 ***
