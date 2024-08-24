@@ -4,37 +4,43 @@
     <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#3den-shortcuts">3DEN Shortcuts</a> |
     <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#briefing-editor">Briefing Editor</a> |
     <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#cfgsentences-browser">CfgSentences Browser</a> |
+    <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#equipment-storage-editor">Equipment Storage Editor</a> |
     <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#export-gui-base-classes">Export GUI Base Classes</a> |
     <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#functions-viewer">Functions Viewer</a> |
     <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#garrison">Garrison</a> |
+    <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#mini-map">Mini Map</a> |
     <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#module-information">Module Information</a> |
+    <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#move-to-layer">Move to Layer</a> |
     <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#name-objects">Name Objects</a> |
     <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#placement-tools">Placement Tools</a> |
     <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#rpt-viewer">RPT Viewer</a> |
     <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#scenario-attributes-manager">Scenario Attributes Manager</a> |
+    <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#search-attributes">Search Attributes</a> |
     <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#texture-finder">Texture Finder</a> |
     <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#variable-viewer">Variable Viewer</a> |
-    <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#equipment-storage-editor">Equipment Storage Editor</a> |
     <a href="https://github.com/R3voA3/3den-Enhanced/wiki/Custom-GUIs#zeus-addons">Zeus Addons</a>
 </p>
 
 # 3DEN Radio
-3DEN Radio can be used to preview music tracks. Press CTRL + C to copy a class name of a music track while it is selected. Furthermore, music tracks can be added to the playlist in order to play them while editing. A track will be selected randomly from the playlist once the previously played one ends.
 <p align="center">
     <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/3denradio.png">
 </p>
+3DEN Radio can be used to preview music tracks. Press CTRL + C to copy a class name of a music track while it is selected. Furthermore, music tracks can be added to the playlist in order to play them while editing. A track will be selected randomly from the playlist once the previously played one ends.
 
 ***
 
 # 3DEN Shortcuts
-A quick way to lookup shortcuts instead of searching through the menu strip or context menu.
 <p align="center">
     <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/3denshortcuts.png">
 </p>
+A quick way to lookup shortcuts instead of searching through the menu strip or context menu.
 
 ***
 
 # Briefing Editor
+<p align="center">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/briefingeditor.png">
+</p>
 Always wanted to have a nicely formatted **briefing** or **task description**? Then the Briefing Editor is the tool for you. Just add the text and select the TAG you would like to add to the text.
 
 ## Adding a TAG
@@ -52,7 +58,7 @@ Visit [BI Wiki](https://community.bistudio.com/wiki/createDiaryRecord) and click
 
 ## Export the briefing
 Upon pressing the *Export* button a new window will open. The content of the window may look like this:
-```
+```sqf
 //Code (SQF)
 
 player createDiaryRecord ["Diary", ["Situation", "Short example test."], taskNull, "", true];
@@ -64,43 +70,42 @@ Short example test.
 * The *code* is supposed to be executed
 * The *raw text* can be placed inside the *3den Enhanced Briefing Attribute*, the *Create Diary Record* module, the *Create Task* module and the *Set Task Description* module
 
-<p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/briefingeditor.png">
-</p>
-
 ***
 
 # CfgSentences Browser
-The CfgSentences Browser is an advanced tool. In case you want to add voice acting to your scenario you can use it to browse through CfgSentences and preview already existing conversations. Pressing the copy button will export all relevant data needed for scripting to your clipboard.
 <p align="center">
     <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/cfgsentencesbrowser.png">
 </p>
+The CfgSentences Browser is an advanced tool. In case you want to add voice acting to your scenario you can use it to browse through CfgSentences and preview already existing conversations. Pressing the copy button will export all relevant data needed for scripting to your clipboard.
 
 ***
 
 # Export GUI Base Classes
-If you work on GUIs regularily, this will come in handy. Just select the classes you would like to export and the way you want them to be exported.
-The function will also include some files which might be of interest to you. Output looks like
 <p align="center">
     <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/exportguibaseclasses.png">
 </p>
+If you work on GUIs regularily, this will come in handy. Just select the classes you would like to export and the way you want them to be exported.
+The function will also include some files which might be of interest to you. Output looks like
 
 ***
 
 # Functions Viewer
+<p align="center">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/functionsviewer.png">
+</p>
 The Functions Viewer is an essential tool for everyone who does scripting. Compared to the vanilla Functions Viewer, the enhanced version comes with the following additional features:
 * Incremental search. Get immediate results while typing
 * You can view .hpp and .inc files which can be very useful to check the content of "macro files"
 * The left panel can be collapsed to get a better view on the function
 * Line numbers are displayed
 * A button to quickly open the official documentation of supported functions
-<p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/functionsviewer.png">
-</p>
 
 ***
 
 # Garrison
+<p align="center">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/garrison.png">
+</p>
 Fill buildings quickly with Eden editor entities. By default all entities are supported except markers.
 
 ### Black- / Whitelist
@@ -131,30 +136,46 @@ Values can also be separated by ",".
 ### Cover Map Module
 * The Cover Map module serves as a helper module. All buildings inside its area are affected. You can use the area scaling widget to change its rotation and size. Buildings which fit the criteria (Blacklist/Whitelist) are also drawn in 3D. If you preview the scenario while the GUI is still opened, this module will not get deleted. Just delete it manually when you return to the editor environment.
 
+
+***
+
+# Mini Map
 <p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/garrison_new.png">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/minimap.png">
 </p>
+The mini map shows you the current location of your camera on the map and helps you to navigate. The minimap can be configured and also disabled in the editor preferences.
 
 ***
 
 # Module Information
-This UI can be accessed from the context menu if a module is selected. It will show all available information about this module, even those the vanilla module description won't.
 <p align="center">
     <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/moduleinformation.png">
 </p>
+This UI can be accessed from the context menu if a module is selected. It will show all available information about this module, even those the vanilla module description won't.
+
+***
+
+# Move to Layer
+<p align="center">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/movetolayer.png">
+</p>
+This UI can be used to quickly move all selected entities to a specific layer. This is useful when you have a lot of layers.
 
 ***
 
 # Name Objects
-Name objects allows you to quickly name multiple objects. Just select all objects you want to name. Set a prefix and define the start index. The name will look like that:
-`PREFIX_INDEX`
 <p align="center">
     <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/nameobjects.png">
 </p>
+Name objects allows you to quickly name multiple objects. Just select all objects you want to name. Set a prefix and define the start index. The name will look like that:
+`PREFIX_INDEX`
 
 ***
 
 # Placement Tools
+<p align="center">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/placementtools.png">
+</p>
 The Placement Tools allow you to precisely place all selected objects. The following functionalities are available:
 
 ### Cicular Pattern
@@ -165,7 +186,6 @@ The Placement Tools allow you to precisely place all selected objects. The follo
 
 ### Grid Pattern
 * Places all selected objects in a grid. Spaceing in X and Y direction can be defined as well as the number of columns. Number of rows is automatically set
-
 
 ### Fill Area
 * Will randomly place all selected objects in a rectangular area. Size A and B can be changed on the fly
@@ -178,47 +198,62 @@ The Placement Tools allow you to precisely place all selected objects. The follo
 
 * By default, the center of every pattern is the center of your screen. To re-center click the button with the crosshair.
 
-<p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/placementtools.png">
-</p>
-
 ***
 
 # RPT Viewer
-Allows you to quickly view the latest .rpt file inside Eden Editor.
 <p align="center">
     <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/rptviewer.png">
 </p>
+Allows you to quickly view the latest .rpt file inside Eden Editor.
 
 ***
 
 # Scenario Attributes Manager
-This GUI can be used to save scenario attribute values into a template. This template can then be loaded very easily when you start working on a new scenario. You can also apply single attribute values.
 <p align="center">
     <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/scenarioattributesmanager.png">
 </p>
+This GUI can be used to save scenario attribute values into a template. This template can then be loaded very easily when you start working on a new scenario. You can also apply single attribute values.
+
+***
+
+# Search Attributes
+<p align="center">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/searchattributes.png">
+</p>
+This UI allows you to quickly search all text attributes of all entities. This is helpful if you need to check if an object has code in a init attribute for example.
+
+***
+
+# Selection Filter
+<p align="center">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/selectionfilter.png">
+</p>
+This UI allows you to filter the current selected entities. It's available through the context menu -> Edit -> Selection Filter
 
 ***
 
 # Texture Finder
-The Texture Viewer is a very useful tool if you are working on GUIs or other projects which you need some special icons or textures for. It scans through the complete config file and shows all used textures. Press CTRL+C to copy path of the selected item to your clipboard.
-
-**Naturally scanning the config file will take some time. The GUI will keep searching even when it is closed. Once the seach was finished, the textures are cached until the game is restarted.**
 <p align="center">
     <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/texturefinder.png">
 </p>
+The Texture Viewer is a very useful tool if you are working on GUIs or other projects which you need some special icons or textures for. It scans through the complete config file and shows all used textures. Press CTRL+C to copy path of the selected item to your clipboard.
+
+**Naturally scanning the config file will take some time. The GUI will keep searching even when it is closed. Once the seach was finished, the textures are cached until the game is restarted.**
 
 ***
 
 # Variable Viewer
-This GUI can be used to find variables in various different namespaces. It is also available during scenario preview if the **Debug Option** is enabled.
 <p align="center">
     <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/variableviewer.png">
 </p>
+This GUI can be used to find variables in various different namespaces. It is also available during scenario preview if the **Debug Option** is enabled.
 
 ***
 
 # Equipment Storage Editor
+<p align="center">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/534d9d0e1a53b932f4576225c77b1505e6a0c45f/wiki/ESE.png">
+</p>
 This is probably one of the most anticipated tools by the 3den Enhanced community. While the default inventory attribute of Eden Editor is very clumsy to use, this GUI makes editing vehicle and ammobox inventories a breeze.
 Inventories can also be saved as templates to apply them easily the next time you need them.
 It uses the vanilla inventory attribute but allows for more customization and an easier setup.
@@ -227,7 +262,7 @@ It uses the vanilla inventory attribute but allows for more customization and an
 ### Export
 #### Export to SQF
 This option exports the current inventory in SQF format. The exported script looks like this. You can easier place this directly into an entities init field or use it in a script. Don't forget to replace *this* if you use it inside a script.
-```
+```sqf
 if !(local this) exitWith {};
 
 clearWeaponCargoGlobal this;
@@ -252,7 +287,7 @@ This option exports the current inventory in ACE Arsenal format. Read [ACE Docum
 #### Export to Arsenal
 This option will export the current inventory SQF. However, this time it will use the Arsenal functions and all inventory items will be limitless available.
 
-```
+```sqf
 if !(local this) exitWith {};
 
 [this, ["FirstAidKit", "Binocular", "Laserdesignator", "optic_Holosight", "optic_Hamr", "optic_SOS", "optic_NVS", "optic_tws", "acc_flashlight", "Medikit", "ToolKit", "MineDetector", "bipod_01_F_blk", "bipod_01_F_mtp", "bipod_01_F_snd"], true, true, 1, 0] call BIS_fnc_addVirtualItemCargo;
@@ -317,13 +352,13 @@ Upon pressing this button the current inventory will be saved. There is no way t
 ## Close
 Closes the UI.
 
-<p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/534d9d0e1a53b932f4576225c77b1505e6a0c45f/wiki/ESE.png">
-</p>
-
 ***
 
 # Zeus Addons
+<p align="center">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/zeusaddons.png">
+</p>
+
 This GUI allows you to quickly pick which addons will be available to Zeus.
 
 ### CfgPatches
@@ -350,9 +385,5 @@ All addons you have previously selected will now be removed for this Zeus module
 ### Notes
 * If you want to add all the addons you have previously exported you have to set _Default addons_ in the _Game Master_ module to _None_ and change the _Mode_ in the _Manage Addons_ module to _Add_!
 * Selection will be saved when the GUI is closed
-
-<p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/zeusaddons.png">
-</p>
 
 ***
