@@ -21,7 +21,7 @@
 # 3DEN Radio
 3DEN Radio can be used to preview music tracks. Press CTRL + C to copy a class name of a music track while it is selected. Furthermore, music tracks can be added to the playlist in order to play them while editing. A track will be selected randomly from the playlist once the previously played one ends.
 <p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/3denradio.jpg">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/3denradio.png">
 </p>
 
 ***
@@ -29,7 +29,7 @@
 # 3DEN Shortcuts
 A quick way to lookup shortcuts instead of searching through the menu strip or context menu.
 <p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/3denshortcuts.jpg">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/3denshortcuts.png">
 </p>
 
 ***
@@ -65,7 +65,7 @@ Short example test.
 * The *raw text* can be placed inside the *3den Enhanced Briefing Attribute*, the *Create Diary Record* module, the *Create Task* module and the *Set Task Description* module
 
 <p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/briefingeditor.jpg">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/briefingeditor.png">
 </p>
 
 ***
@@ -73,7 +73,7 @@ Short example test.
 # CfgSentences Browser
 The CfgSentences Browser is an advanced tool. In case you want to add voice acting to your scenario you can use it to browse through CfgSentences and preview already existing conversations. Pressing the copy button will export all relevant data needed for scripting to your clipboard.
 <p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/cfgsentencesbrowser.jpg">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/cfgsentencesbrowser.png">
 </p>
 
 ***
@@ -82,7 +82,7 @@ The CfgSentences Browser is an advanced tool. In case you want to add voice acti
 If you work on GUIs regularily, this will come in handy. Just select the classes you would like to export and the way you want them to be exported.
 The function will also include some files which might be of interest to you. Output looks like
 <p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/exportguibaseclasses.jpg">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/exportguibaseclasses.png">
 </p>
 
 ***
@@ -95,7 +95,7 @@ The Functions Viewer is an essential tool for everyone who does scripting. Compa
 * Line numbers are displayed
 * A button to quickly open the official documentation of supported functions
 <p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/functionsviewer.jpg">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/functionsviewer.png">
 </p>
 
 ***
@@ -132,7 +132,7 @@ Values can also be separated by ",".
 * The Cover Map module serves as a helper module. All buildings inside its area are affected. You can use the area scaling widget to change its rotation and size. Buildings which fit the criteria (Blacklist/Whitelist) are also drawn in 3D. If you preview the scenario while the GUI is still opened, this module will not get deleted. Just delete it manually when you return to the editor environment.
 
 <p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/garrison_new.jpg">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/garrison_new.png">
 </p>
 
 ***
@@ -140,7 +140,7 @@ Values can also be separated by ",".
 # Module Information
 This UI can be accessed from the context menu if a module is selected. It will show all available information about this module, even those the vanilla module description won't.
 <p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/moduleinformation.jpg">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/moduleinformation.png">
 </p>
 
 ***
@@ -149,7 +149,7 @@ This UI can be accessed from the context menu if a module is selected. It will s
 Name objects allows you to quickly name multiple objects. Just select all objects you want to name. Set a prefix and define the start index. The name will look like that:
 `PREFIX_INDEX`
 <p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/nameobjects.jpg">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/nameobjects.png">
 </p>
 
 ***
@@ -179,7 +179,7 @@ The Placement Tools allow you to precisely place all selected objects. The follo
 * By default, the center of every pattern is the center of your screen. To re-center click the button with the crosshair.
 
 <p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/placementtools.jpg">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/placementtools.png">
 </p>
 
 ***
@@ -187,7 +187,7 @@ The Placement Tools allow you to precisely place all selected objects. The follo
 # RPT Viewer
 Allows you to quickly view the latest .rpt file inside Eden Editor.
 <p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/rptviewer.jpg">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/rptviewer.png">
 </p>
 
 ***
@@ -195,7 +195,7 @@ Allows you to quickly view the latest .rpt file inside Eden Editor.
 # Scenario Attributes Manager
 This GUI can be used to save scenario attribute values into a template. This template can then be loaded very easily when you start working on a new scenario. You can also apply single attribute values.
 <p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/scenarioattributesmanager.jpg">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/scenarioattributesmanager.png">
 </p>
 
 ***
@@ -205,7 +205,7 @@ The Texture Viewer is a very useful tool if you are working on GUIs or other pro
 
 **Naturally scanning the config file will take some time. The GUI will keep searching even when it is closed. Once the seach was finished, the textures are cached until the game is restarted.**
 <p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/texturefinder.jpg">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/texturefinder.png">
 </p>
 
 ***
@@ -213,7 +213,7 @@ The Texture Viewer is a very useful tool if you are working on GUIs or other pro
 # Variable Viewer
 This GUI can be used to find variables in various different namespaces. It is also available during scenario preview if the **Debug Option** is enabled.
 <p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/variableviewer.jpg">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/variableviewer.png">
 </p>
 
 ***
@@ -352,7 +352,7 @@ All addons you have previously selected will now be removed for this Zeus module
 * Selection will be saved when the GUI is closed
 
 <p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/zeusaddons.jpg">
+    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/zeusaddons.png">
 </p>
 
 ***
