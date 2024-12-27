@@ -1,0 +1,1 @@
+Since version 8.1.0 attributes can be removed by moving pbos located in the **optionals** folder into the **addons** folder.
