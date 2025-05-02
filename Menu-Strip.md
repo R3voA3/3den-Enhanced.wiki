@@ -13,7 +13,7 @@ Description: Shows a collection of other editor extensions.
 Weblink: https://steamcommunity.com/sharedfiles/filedetails/?id=1774491737
 # Adjust Minimap Size
 
-Description: 
+Description:
 
 Action: ```'AdjustSizeFromMenu' call ENH_fnc_3DENMinimap```
 # AI Compilation List by Gunter Severloh
@@ -125,7 +125,7 @@ Action: ```'copy' call (uiNamespace getVariable 'ENH_fnc_VHCTools')```
 
 Description: Creates a trigger which covers exactly the whole map.
 
-Action: ```private _trigger = create3DENEntity ['Trigger', 'EmptyDetectorArea10x10', [worldSize / 2, worldSize / 2, 0]]; _trigger set3DENAttribute ['size3', [worldSize / 2, worldSize / 2, 0]]; ['ENH_ActionPerformed'] call BIS_fnc_3DENNotification```
+Action: ```private _trigger = create3DENEntity ['Trigger', 'EmptyDetectorArea10x10', [worldSize / 2, worldSize / 2, 0]]; _trigger set3DENAttribute ['size3', [worldSize / 2, worldSize / 2, 0]]; ['ENH_ActionPerformed'] call ENH_fnc_3DENNotificationQueue```
 # Credits
 
 Description: Shows all contributors.
@@ -383,7 +383,7 @@ Description: Changes the marker alpha of markers to 1. That way they can be sele
 Action: ```call ENH_fnc_toggleMarkerAlpha```
 # Toggle Minimap
 
-Description: 
+Description:
 
 Action: ```'toggleFromMenu' call ENH_fnc_3DENMinimap```
 # Toggle Playable State
