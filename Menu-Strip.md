@@ -125,7 +125,7 @@ Action: ```'copy' call (uiNamespace getVariable 'ENH_fnc_VHCTools')```
 
 Description: Creates a trigger which covers exactly the whole map.
 
-Action: ```private _trigger = create3DENEntity ['Trigger', 'EmptyDetectorArea10x10', [worldSize / 2, worldSize / 2, 0]]; _trigger set3DENAttribute ['size3', [worldSize / 2, worldSize / 2, 0]]; ['ENH_ActionPerformed'] call ENH_fnc_3DENNotificationQueue```
+Action: ```private _trigger = create3DENEntity ['Trigger', 'EmptyDetectorArea10x10', [worldSize / 2, worldSize / 2, 0]]; _trigger set3DENAttribute ['size3', [worldSize / 2, worldSize / 2, 0]]; ['ENH_ActionPerformed'] call BIS_fnc_3DENNotification```
 # Credits
 
 Description: Shows all contributors.
