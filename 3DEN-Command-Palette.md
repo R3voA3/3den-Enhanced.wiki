@@ -1,7 +1,7 @@
 The **3DEN Command Palette** gives you quick access to all commands from the **Menu Strip**, commands only available through the Eden Editor interface such as Layer commands, and enables you to define own commands or snippets in a global file.
 
 > [!TIP]
-> The 3DEN Command Palette can be opend with **ALT + SPACE**.
+> The 3DEN Command Palette can be opened with **ALT + SPACE**.
 
 <p align="center">
     <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/3dencommandpalette.png">
