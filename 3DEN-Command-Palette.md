@@ -77,7 +77,7 @@ Commands can also be defined in a .json file. The path to the file is defined in
 > Commands added here are available globally.
 
 An example Path could be:
-`C:\Users\<USERNAMER>\Dokumente\Arma 3 - Other Profiles\<PROFILENAME>\ENH_Command_Palette_Commands.json`
+`C:\ENH_Command_Palette_Commands.json`
 
 > [!IMPORTANT]
 > For the JSON file to work you need the Pythia Extention. 
