@@ -29,14 +29,6 @@
 
 ***
 
-# 3DEN Shortcuts
-<p align="center">
-    <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/3denshortcuts.png">
-</p>
-A quick way to lookup shortcuts instead of searching through the menu strip or context menu.
-
-***
-
 # Briefing Editor
 <p align="center">
     <img src="https://github.com/R3voA3/3den-Enhanced/blob/master/images/briefingeditor.png">
