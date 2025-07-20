@@ -2,7 +2,7 @@ Since **3den Enhanced 8.0.0** event scripts are available for almost all 3DEN ev
 
 These scripts are automatically **called** upon certain events. For more information visit [Eden Editor Event Handlers](https://community.bistudio.com/wiki/Arma_3:_Eden_Editor_Event_Handlers).
 
-3den Enhanced will look for the script files inside **mission root folder/.enh_eventScripts/<EVENT>.sqf**.
+3den Enhanced will look for the script files inside `missionRoot/.enh_eventScripts/<EVENT>.sqf`.
 
 ## Naming Scheme
 The files follow a very simple naming scheme
