@@ -124,3 +124,6 @@ All three options share the same properties.
 - copyToClipboard: INTEGER - If enabled, the **action** string will just be copied to the clipboard, useful for snippets
     - 1 - Enabled
     - 0 - Disabled
+
+## Command Priority
+Commands in the palette are sorted first by their priority (how often they have been used) and then alphabetically. In order to reset the priority navigate to **Menu Strip** >> **Tools** >> **Reset Command Priority**. Of course you can also access this through the **Command Palette** directly.
