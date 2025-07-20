@@ -1,10 +1,17 @@
-The 3DEN Command Palette can be opend with **ALT + SPACE**. It gives you quick access to all commands from the **Menu Strip**, commands only available through the Eden Editor interface such as Layer commands, and enabled you to define own commands or snippets in a global file.
+The 3DEN Command Palette gives you quick access to all commands from the **Menu Strip**, commands only available through the Eden Editor interface such as Layer commands, and enables you to define own commands or snippets in a global file.
+
+> [!TIP]
+> The 3DEN Command Palette can be opend with **ALT + SPACE**.
 
 # Adding Commands
-There are various ways to add custom commands to the command palette.
-## Cfg3DEN - Mod
+There are three ways to add custom commands to the command palette.
+
+## Cfg3DEN
 Custom commands can be defined in **Cfg3DEN** >> **ENH_3DENCommandPalette_Commands**.
 By default 3den Enhanced comes with on base class that all commands should inherit from to prevent issues.
+
+> [!NOTE]
+> Commands added there are available globally.
 
 Example:
 ```c++
@@ -25,9 +32,12 @@ class Cfg3DEN
 };
 ```
 
-## description.ext - Scenario
+## description.ext
 Custom commands can be defined the *description.ext** >> **ENH_3DENCommandPalette_Commands**. Commands added here are available only in the current scenario.
 By default 3den Enhanced comes with on base class that all commands should inherit from to prevent issues.
+
+> [!NOTE]
+> Commands added there are available only in the current scenario.
 
 Example:
 ```c++
@@ -57,14 +67,17 @@ class ENH_3DENCommandPalette_Commands
 };
 ```
 
-## JSON-File - Global
+## JSON-File
 Commands can also be defined in a .json file. These commands are available **globally**. The path to the file is defined in the **Eden Editor Preferences** >> **Interface** >> **Command Palette Path**
+
+> [!NOTE]
+> Commands added there are available globally.
 
 An example Path could be:
 > C:\Users\<USERNAMER>\Dokumente\Arma 3 - Other Profiles\<PROFILENAME>\ENH_Command_Palette_Commands.json
 
 > [!IMPORTANT]
-> For the JSON file to work you need the Pythia Extensen. You can get it here [https://steamcommunity.com/sharedfiles/filedetails/?id=1751569185 Steam Workshop]
+> For the JSON file to work you need the Pythia Extention. You can get it here [https://steamcommunity.com/sharedfiles/filedetails/?id=1751569185 Steam Workshop]
 
 Example:
 ```json
@@ -89,3 +102,21 @@ Example:
   }
 }
 ```
+
+## Properties
+All three options share the same properties.
+
+* action - A string defining the action or the text that is copied.
+* description - A short description of the command, displayed underneath the title and in the tooltip. It's automatically set if empty.
+* opensNewWindow - Appends "..." to the command title indicating that this will open a new window.
+** 1 - Enabled
+** 0 - Disabled
+* Picture: An icon displayed in front of the command title.
+
+> [!IMPORTANT]
+> In the JSON file, the backslashes need to be escaped with a second backslash **\\**
+
+* text - A string defining the name of the command
+* copyToClipboard - If enabled, the **action** string will just be copied to the clipboard, useful for snippets
+** 1 - Enabled
+** 0 - Disabled
