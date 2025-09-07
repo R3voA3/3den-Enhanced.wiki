@@ -3,7 +3,7 @@
 
 There are multiple ways to adjust the AI difficulty in a scenario from within the editor.
 
-= Vanilla AI skill unit attribute = 
-2. 3den Enhanced's AI skill settings in the unit attributes 
-3. 3den Enhanced's Dynamic AI skill attribute in the multiplayer attributes section
+# Vanilla AI skill unit attribute
+# 3den Enhanced's AI skill settings
+# 3den Enhanced's Dynamic AI skill
 
