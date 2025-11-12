@@ -13,7 +13,7 @@ Description: Shows a collection of other editor extensions.
 Weblink: https://steamcommunity.com/sharedfiles/filedetails/?id=1774491737
 # Adjust Minimap Size
 
-Description: 
+Description:
 
 Action: ```'AdjustSizeFromMenu' call ENH_fnc_3DENMinimap```
 # AI Compilation List by Gunter Severloh
@@ -370,7 +370,7 @@ Action: ```[['Object', 'Group'], ['dynamicSimulation']] call ENH_fnc_toggleAttri
 
 Description: Hides grass in Eden Editor.
 
-Action: ```0 spawn ENH_fnc_toggleGrass```
+Action: ```spawn ENH_fnc_toggleGrass```
 # Toggle Local Object
 
 Description: Toggles the local only attribute of all selected entities.
@@ -383,7 +383,7 @@ Description: Changes the marker alpha of markers to 1. That way they can be sele
 Action: ```call ENH_fnc_toggleMarkerAlpha```
 # Toggle Minimap
 
-Description: 
+Description:
 
 Action: ```'toggleFromMenu' call ENH_fnc_3DENMinimap```
 # Toggle Playable State

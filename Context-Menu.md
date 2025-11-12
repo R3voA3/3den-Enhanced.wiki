@@ -60,7 +60,7 @@ Action: ```'VARNAMES' call ENH_fnc_3DENLog```
 
 Description: Allows the measuring between two points, both in 2D and 3D.
 
-Action: ```0 spawn ENH_fnc_measureDistance```
+Action: ```spawn ENH_fnc_measureDistance```
 # Module Information
 
 Description: Shows informationa about selected system entity. Useful for modules that have no eden editor description.
